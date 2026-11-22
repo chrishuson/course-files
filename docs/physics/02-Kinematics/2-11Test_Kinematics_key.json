@@ -1,0 +1,1087 @@
+[
+ {
+  "problem_number": 1,
+  "total_marks": 4,
+  "source_page_index": 0,
+  "answer_box_top_frac": 0.15,
+  "answer_box_bottom_frac": 0.79,
+  "topic_codes": [
+   "measure.sig_figs",
+   "measure.rounding",
+   "measure.sci_notation",
+   "units.metric",
+   "kinematics.rate"
+  ],
+  "scoring_policy_version": "physics-test-v2 (2026-11-21)",
+  "scoring_policy": "PHYSICS SCORING POLICY. This is a 9th-grade algebra-based physics test, not IB Mathematics. This policy and the part notes TAKE PRECEDENCE over the general grading method in the prompt: there are no M/A method marks, the 3-significant-figure accuracy rule does not apply (each part states its rounding), and a correct bare answer is not marked down. UNITS: each part is worth its 'marks' (usually 1) for the quantity asked for; a table part is worth 3 marks under the TABLE RULE in its tolerance. MARK 1 when the quantity is correct: the value within the part's stated rounding, with the sign or direction where the question asks for one. Accept a value consistent with the student's own rounded intermediate (student_error premature_rounding). Accept a correct follow-through from the student's own earlier wrong value when the later operation is valid (see follow_through), and START THE RATIONALE WITH 'FT:' whenever the mark is earned by follow-through. MARK 0 for a wrong value, a missing sign or direction where the sign is part of the answer (sign_direction), an answer missing something this part asks for, including a requested explanation (missing_component), or a blank (answer_given blank, student_error no_attempt). Where the part notes say a format IS the skill (rounding, scientific notation, units when the question says 'give the units', a show-that), the format is required for the mark. HABITS ARE RECORDED, NOT PENALIZED, wherever the format is incidental: a correct value with no unit, with a WRONG unit (e.g. m/s written for an acceleration, s for a zero acceleration), with the wrong final number of figures, rounded OR truncated (1.8 for 1.857..., 1.28 for 1.2857...), with no supporting working, or carried from the student's own intermediate rounded or truncated to at least 2 significant figures, still earns the mark. The unit is REQUIRED (wrong or missing unit earns 0, student_error wrong_unit or missing_unit) only where the part's tolerance says 'Unit required'. Record every habit you see, on any part, by STARTING THE FEEDBACK FIELD WITH '[habits: tag; tag]' using only these tags: missing_unit, wrong_unit, final_sig_figs, show_the_working, premature_rounding, not_one_chain. Leave student_error empty on a full-credit part unless it is premature_rounding, show_the_working, write_in_the_requested_form or answer_in_later_part. On a part that lost marks, student_error names the physics error, not a habit, and only when the work shows it; if the cause is unclear use unclear_error rather than guessing. Students did not work in order: look at the whole crop, and credit an answer written under another part (answer_in_later_part). The crop may overlap a neighbouring problem; score only this problem's parts. Ignore printed text and anything crossed out.",
+  "parts": [
+   {
+    "label": "a",
+    "printed": "Q1(a)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "How many significant figures are in 0.06080 kg?",
+    "expected": {
+     "answer": "4"
+    },
+    "tolerance": "The number alone.",
+    "notes": "Likely errors: leading_zeros_counted (counting the zeros before the first nonzero digit), trailing_zero_dropped (not counting a final zero after the decimal point). Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "measure.sig_figs",
+    "topic_codes": [
+     "measure.sig_figs"
+    ]
+   },
+   {
+    "label": "b",
+    "printed": "Q1(b)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Round the speed of light, 299 792 458 m/s, to three significant figures, in scientific notation.",
+    "expected": {
+     "answer": "3.00 x 10^8 m/s"
+    },
+    "tolerance": "Requires 3.00 x 10^8 (three figures, in scientific notation). Rounding is the skill tested here, so 3 x 10^8 or 3.0 x 10^8 earns 0, tag rounding_error (not final_sig_figs). 300 000 000 (not in scientific notation) earns 0, tag not_scientific_notation. Missing unit: 1, record missing_unit in [habits].",
+    "notes": "Likely errors: rounding_error (3 x 10^8, 2.99 x 10^8), not_scientific_notation (300,000,000), exponent_error (3.00 x 10^9). Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "measure.rounding",
+    "topic_codes": [
+     "measure.rounding",
+     "measure.sci_notation"
+    ]
+   },
+   {
+    "label": "c",
+    "printed": "Q1(c)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "The Sun is 149 600 000 km from Earth. Write the distance in meters, in scientific notation, rounded to three significant figures.",
+    "expected": {
+     "answer": "1.50 x 10^11 m"
+    },
+    "tolerance": "Unit required: meters (the km-to-m change is part of the skill). Requires 1.50 x 10^11 m. 1.496 x 10^11 m (correct, not rounded to three figures) earns 0, tag rounding_error, since rounding is the skill asked. 1.50 x 10^8 (km not converted) earns 0, tag conversion_wrong_factor. 1.5 x 10^11 earns 0, rounding_error.",
+    "notes": "Likely errors: conversion_wrong_factor (stayed in km: 1.50 x 10^8, or x100), rounding_error (1.496, 1.5), exponent_error (1.50 x 10^10 or 10^12), not_scientific_notation. Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "measure.rounding",
+    "topic_codes": [
+     "measure.rounding",
+     "measure.sci_notation",
+     "units.metric"
+    ]
+   },
+   {
+    "label": "d",
+    "printed": "Q1(d)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "How many seconds does light from the Sun take to reach Earth? Use full precision (1.496 x 10^11 m and 299 792 458 m/s), round the final result to 3 significant figures.",
+    "expected": {
+     "answer": "499 s (499.01...)"
+    },
+    "tolerance": "Unit required: seconds. Accept 499 s, or 499.0... written with an ellipsis then 499. 500 s (from the rounded 1.50 x 10^11 and 3.00 x 10^8) earns 0, tag full_precision_not_used, because the question explicitly asks for full precision. 0.499 s (km left in) earns 0, conversion_wrong_factor. 8.3 min instead of seconds earns 0, wrong_unit.",
+    "notes": "Likely errors: full_precision_not_used (500 s), conversion_wrong_factor (0.499 s), rate_wrong_operation (multiplied d x v), exponent_error.",
+    "primary_skill": "kinematics.rate",
+    "topic_codes": [
+     "kinematics.rate"
+    ],
+    "follow_through": "Uses the distance and speed from parts (b) and (c). Dividing the full-precision values correctly earns the mark; using the student's own rounded (b)/(c) answers gives 500 s and earns 0 (full_precision_not_used), because full precision is required."
+   }
+  ]
+ },
+ {
+  "problem_number": 2,
+  "total_marks": 1,
+  "source_page_index": 0,
+  "answer_box_top_frac": 0.745,
+  "topic_codes": [
+   "units.speed"
+  ],
+  "scoring_policy_version": "physics-test-v2 (2026-11-21)",
+  "scoring_policy": "PHYSICS SCORING POLICY. This is a 9th-grade algebra-based physics test, not IB Mathematics. This policy and the part notes TAKE PRECEDENCE over the general grading method in the prompt: there are no M/A method marks, the 3-significant-figure accuracy rule does not apply (each part states its rounding), and a correct bare answer is not marked down. UNITS: each part is worth its 'marks' (usually 1) for the quantity asked for; a table part is worth 3 marks under the TABLE RULE in its tolerance. MARK 1 when the quantity is correct: the value within the part's stated rounding, with the sign or direction where the question asks for one. Accept a value consistent with the student's own rounded intermediate (student_error premature_rounding). Accept a correct follow-through from the student's own earlier wrong value when the later operation is valid (see follow_through), and START THE RATIONALE WITH 'FT:' whenever the mark is earned by follow-through. MARK 0 for a wrong value, a missing sign or direction where the sign is part of the answer (sign_direction), an answer missing something this part asks for, including a requested explanation (missing_component), or a blank (answer_given blank, student_error no_attempt). Where the part notes say a format IS the skill (rounding, scientific notation, units when the question says 'give the units', a show-that), the format is required for the mark. HABITS ARE RECORDED, NOT PENALIZED, wherever the format is incidental: a correct value with no unit, with a WRONG unit (e.g. m/s written for an acceleration, s for a zero acceleration), with the wrong final number of figures, rounded OR truncated (1.8 for 1.857..., 1.28 for 1.2857...), with no supporting working, or carried from the student's own intermediate rounded or truncated to at least 2 significant figures, still earns the mark. The unit is REQUIRED (wrong or missing unit earns 0, student_error wrong_unit or missing_unit) only where the part's tolerance says 'Unit required'. Record every habit you see, on any part, by STARTING THE FEEDBACK FIELD WITH '[habits: tag; tag]' using only these tags: missing_unit, wrong_unit, final_sig_figs, show_the_working, premature_rounding, not_one_chain. Leave student_error empty on a full-credit part unless it is premature_rounding, show_the_working, write_in_the_requested_form or answer_in_later_part. On a part that lost marks, student_error names the physics error, not a habit, and only when the work shows it; if the cause is unclear use unclear_error rather than guessing. Students did not work in order: look at the whole crop, and credit an answer written under another part (answer_in_later_part). The crop may overlap a neighbouring problem; score only this problem's parts. Ignore printed text and anything crossed out.",
+  "parts": [
+   {
+    "label": "a",
+    "printed": "Q2",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Convert 65 mi/h (fastest measured cheetah run) to m/s as one chain of unit factors.",
+    "expected": {
+     "answer": "29 m/s (65 x 1609 / 3600 = 29.05...)"
+    },
+    "tolerance": " Final answer to 2 significant figures (the least precise input); a correct value with other rounding earns 1; record final_sig_figs in [habits]. Unit required: m/s (the conversion is the skill). Accept a chain through km/h using 1 m/s = 3.6 km/h. The question asks for one chain: a correct answer reached in separate conversions earns 1 with student_error write_in_the_requested_form, and record not_one_chain in [habits].",
+    "notes": "Likely errors: conversion_inverted (time factor upside down, giving about 3.8 x 10^8), conversion_wrong_factor (60 for 3600, or 1000 for 1609), arithmetic_slip.",
+    "primary_skill": "units.speed",
+    "topic_codes": [
+     "units.speed"
+    ]
+   }
+  ]
+ },
+ {
+  "problem_number": 3,
+  "total_marks": 2,
+  "source_page_index": 1,
+  "answer_box_top_frac": 0.115,
+  "answer_box_bottom_frac": 0.49,
+  "topic_codes": [
+   "kinematics.rate",
+   "units.time"
+  ],
+  "scoring_policy_version": "physics-test-v2 (2026-11-21)",
+  "scoring_policy": "PHYSICS SCORING POLICY. This is a 9th-grade algebra-based physics test, not IB Mathematics. This policy and the part notes TAKE PRECEDENCE over the general grading method in the prompt: there are no M/A method marks, the 3-significant-figure accuracy rule does not apply (each part states its rounding), and a correct bare answer is not marked down. UNITS: each part is worth its 'marks' (usually 1) for the quantity asked for; a table part is worth 3 marks under the TABLE RULE in its tolerance. MARK 1 when the quantity is correct: the value within the part's stated rounding, with the sign or direction where the question asks for one. Accept a value consistent with the student's own rounded intermediate (student_error premature_rounding). Accept a correct follow-through from the student's own earlier wrong value when the later operation is valid (see follow_through), and START THE RATIONALE WITH 'FT:' whenever the mark is earned by follow-through. MARK 0 for a wrong value, a missing sign or direction where the sign is part of the answer (sign_direction), an answer missing something this part asks for, including a requested explanation (missing_component), or a blank (answer_given blank, student_error no_attempt). Where the part notes say a format IS the skill (rounding, scientific notation, units when the question says 'give the units', a show-that), the format is required for the mark. HABITS ARE RECORDED, NOT PENALIZED, wherever the format is incidental: a correct value with no unit, with a WRONG unit (e.g. m/s written for an acceleration, s for a zero acceleration), with the wrong final number of figures, rounded OR truncated (1.8 for 1.857..., 1.28 for 1.2857...), with no supporting working, or carried from the student's own intermediate rounded or truncated to at least 2 significant figures, still earns the mark. The unit is REQUIRED (wrong or missing unit earns 0, student_error wrong_unit or missing_unit) only where the part's tolerance says 'Unit required'. Record every habit you see, on any part, by STARTING THE FEEDBACK FIELD WITH '[habits: tag; tag]' using only these tags: missing_unit, wrong_unit, final_sig_figs, show_the_working, premature_rounding, not_one_chain. Leave student_error empty on a full-credit part unless it is premature_rounding, show_the_working, write_in_the_requested_form or answer_in_later_part. On a part that lost marks, student_error names the physics error, not a habit, and only when the work shows it; if the cause is unclear use unclear_error rather than guessing. Students did not work in order: look at the whole crop, and credit an answer written under another part (answer_in_later_part). The crop may overlap a neighbouring problem; score only this problem's parts. Ignore printed text and anything crossed out.",
+  "parts": [
+   {
+    "label": "s1",
+    "printed": "Q3 Step 1",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Step 1: time in seconds for a ride of 12.5 km at 4.6 m/s.",
+    "expected": {
+     "answer": "2717.39... s"
+    },
+    "tolerance": "Unit required: seconds. Intermediate value: accept the full display, an ellipsis, or any reasonable rounding (2 or more figures); do not record final_sig_figs here. Must be in seconds: the km must have been changed to m (or km/s used consistently).",
+    "notes": "Likely errors: rate_wrong_operation (d x v, or v / d), conversion_wrong_factor (km left as km, giving a value 1000 times too small), arithmetic_slip.",
+    "primary_skill": "kinematics.rate",
+    "topic_codes": [
+     "kinematics.rate"
+    ]
+   },
+   {
+    "label": "s2",
+    "printed": "Q3 Step 2",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Step 2: convert the time to minutes.",
+    "expected": {
+     "answer": "45 min (45.28...)"
+    },
+    "tolerance": " Final answer to 2 significant figures (the least precise input); a correct value with other rounding earns 1; record final_sig_figs in [habits]. Unit required: minutes.",
+    "notes": "Likely errors: conversion_inverted (multiplied by 60), conversion_wrong_factor (divided by 3600 giving hours, or by 100), decimal_as_minutes (writing 45.28 min as 45 min 28 s is fine only if correctly converted).",
+    "primary_skill": "units.time",
+    "topic_codes": [
+     "units.time"
+    ],
+    "follow_through": "Award 1 for a correct conversion of the student's own Step 1 time."
+   }
+  ]
+ },
+ {
+  "problem_number": 4,
+  "total_marks": 6,
+  "source_page_index": 1,
+  "answer_box_top_frac": 0.445,
+  "topic_codes": [
+   "kinematics.speed_velocity"
+  ],
+  "scoring_policy_version": "physics-test-v2 (2026-11-21)",
+  "scoring_policy": "PHYSICS SCORING POLICY. This is a 9th-grade algebra-based physics test, not IB Mathematics. This policy and the part notes TAKE PRECEDENCE over the general grading method in the prompt: there are no M/A method marks, the 3-significant-figure accuracy rule does not apply (each part states its rounding), and a correct bare answer is not marked down. UNITS: each part is worth its 'marks' (usually 1) for the quantity asked for; a table part is worth 3 marks under the TABLE RULE in its tolerance. MARK 1 when the quantity is correct: the value within the part's stated rounding, with the sign or direction where the question asks for one. Accept a value consistent with the student's own rounded intermediate (student_error premature_rounding). Accept a correct follow-through from the student's own earlier wrong value when the later operation is valid (see follow_through), and START THE RATIONALE WITH 'FT:' whenever the mark is earned by follow-through. MARK 0 for a wrong value, a missing sign or direction where the sign is part of the answer (sign_direction), an answer missing something this part asks for, including a requested explanation (missing_component), or a blank (answer_given blank, student_error no_attempt). Where the part notes say a format IS the skill (rounding, scientific notation, units when the question says 'give the units', a show-that), the format is required for the mark. HABITS ARE RECORDED, NOT PENALIZED, wherever the format is incidental: a correct value with no unit, with a WRONG unit (e.g. m/s written for an acceleration, s for a zero acceleration), with the wrong final number of figures, rounded OR truncated (1.8 for 1.857..., 1.28 for 1.2857...), with no supporting working, or carried from the student's own intermediate rounded or truncated to at least 2 significant figures, still earns the mark. The unit is REQUIRED (wrong or missing unit earns 0, student_error wrong_unit or missing_unit) only where the part's tolerance says 'Unit required'. Record every habit you see, on any part, by STARTING THE FEEDBACK FIELD WITH '[habits: tag; tag]' using only these tags: missing_unit, wrong_unit, final_sig_figs, show_the_working, premature_rounding, not_one_chain. Leave student_error empty on a full-credit part unless it is premature_rounding, show_the_working, write_in_the_requested_form or answer_in_later_part. On a part that lost marks, student_error names the physics error, not a habit, and only when the work shows it; if the cause is unclear use unclear_error rather than guessing. Students did not work in order: look at the whole crop, and credit an answer written under another part (answer_in_later_part). The crop may overlap a neighbouring problem; score only this problem's parts. Ignore printed text and anything crossed out.",
+  "parts": [
+   {
+    "label": "arrows",
+    "printed": "Q4 arrows",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Draw each displacement as an arrow above the number line (12 m east in 5.0 s, then 26 m west in 13.0 s).",
+    "expected": {
+     "answer": "+12 m arrow from 0 to 12, then -26 m arrow from 12 to -14"
+    },
+    "tolerance": "Both arrows with the right lengths and directions, the second starting where the first ends. Approximate drawing is fine (within about 1 m). A blank number line earns 0, no_attempt.",
+    "notes": "Likely errors: sign_direction (an arrow pointing the wrong way), arrows_from_origin (both arrows drawn from 0), graph_misread (wrong length). Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "kinematics.speed_velocity",
+    "topic_codes": [
+     "kinematics.speed_velocity"
+    ]
+   },
+   {
+    "label": "a",
+    "printed": "Q4(a)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Walk: 12 m east in 5.0 s, then 26 m west in 13.0 s. East positive, origin at the bus stop. Where does the student end up?",
+    "expected": {
+     "answer": "-14 m (14 m west of the bus stop)"
+    },
+    "tolerance": "Accept the signed value, or the magnitude with 'west'. A magnitude with no sign and no direction earns 0, sign_direction.",
+    "notes": "Likely errors: sign_direction, distance_displacement (gave the total distance). Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "kinematics.speed_velocity",
+    "topic_codes": [
+     "kinematics.speed_velocity"
+    ]
+   },
+   {
+    "label": "b",
+    "printed": "Q4(b)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Total distance walked.",
+    "expected": {
+     "answer": "38 m"
+    },
+    "tolerance": "A positive distance.",
+    "notes": "Likely errors: distance_displacement (gave 14 m, the displacement), arithmetic_slip.",
+    "primary_skill": "kinematics.speed_velocity",
+    "topic_codes": [
+     "kinematics.speed_velocity"
+    ]
+   },
+   {
+    "label": "c",
+    "printed": "Q4(c)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Net displacement.",
+    "expected": {
+     "answer": "-14 m (14 m west)"
+    },
+    "tolerance": "Accept the signed value, or the magnitude with 'west'. The magnitude alone with no sign or direction earns 0, sign_direction.",
+    "notes": "Likely errors: sign_direction, distance_displacement (gave the total distance).",
+    "primary_skill": "kinematics.speed_velocity",
+    "topic_codes": [
+     "kinematics.speed_velocity"
+    ]
+   },
+   {
+    "label": "d_speed",
+    "printed": "Q4(d_speed)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Average speed for the whole walk (total time 18.0 s).",
+    "expected": {
+     "answer": "2.1 m/s (38 / 18.0 = 2.11...)"
+    },
+    "tolerance": " Final answer to 2 significant figures (the least precise input); a correct value with other rounding earns 1; record final_sig_figs in [habits].",
+    "notes": "Likely errors: distance_displacement (0.78 (displacement used for speed)), time_wrong (used one leg's time), arithmetic_slip.",
+    "primary_skill": "kinematics.speed_velocity",
+    "topic_codes": [
+     "kinematics.speed_velocity"
+    ],
+    "follow_through": "Award 1 for the student's own distance divided by the correct total time."
+   },
+   {
+    "label": "d_velocity",
+    "printed": "Q4(d_velocity)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Average velocity for the whole walk.",
+    "expected": {
+     "answer": "-0.78 m/s, i.e. 0.78 m/s west (-14 / 18.0 = -0.777...)"
+    },
+    "tolerance": " Final answer to 2 significant figures (the least precise input); a correct value with other rounding earns 1; record final_sig_figs in [habits]. The sign or the word west is required: magnitude alone earns 0, sign_direction.",
+    "notes": "Likely errors: velocity_as_speed (used the distance), sign_direction, arithmetic_slip.",
+    "primary_skill": "kinematics.speed_velocity",
+    "topic_codes": [
+     "kinematics.speed_velocity"
+    ],
+    "follow_through": "Award 1 for the student's own displacement divided by the correct total time."
+   }
+  ]
+ },
+ {
+  "problem_number": 5,
+  "total_marks": 3,
+  "source_page_index": 2,
+  "answer_box_top_frac": 0.138,
+  "answer_box_bottom_frac": 0.555,
+  "topic_codes": [
+   "kinematics.acceleration",
+   "kinematics.const_accel",
+   "reasoning.compare"
+  ],
+  "scoring_policy_version": "physics-test-v2 (2026-11-21)",
+  "scoring_policy": "PHYSICS SCORING POLICY. This is a 9th-grade algebra-based physics test, not IB Mathematics. This policy and the part notes TAKE PRECEDENCE over the general grading method in the prompt: there are no M/A method marks, the 3-significant-figure accuracy rule does not apply (each part states its rounding), and a correct bare answer is not marked down. UNITS: each part is worth its 'marks' (usually 1) for the quantity asked for; a table part is worth 3 marks under the TABLE RULE in its tolerance. MARK 1 when the quantity is correct: the value within the part's stated rounding, with the sign or direction where the question asks for one. Accept a value consistent with the student's own rounded intermediate (student_error premature_rounding). Accept a correct follow-through from the student's own earlier wrong value when the later operation is valid (see follow_through), and START THE RATIONALE WITH 'FT:' whenever the mark is earned by follow-through. MARK 0 for a wrong value, a missing sign or direction where the sign is part of the answer (sign_direction), an answer missing something this part asks for, including a requested explanation (missing_component), or a blank (answer_given blank, student_error no_attempt). Where the part notes say a format IS the skill (rounding, scientific notation, units when the question says 'give the units', a show-that), the format is required for the mark. HABITS ARE RECORDED, NOT PENALIZED, wherever the format is incidental: a correct value with no unit, with a WRONG unit (e.g. m/s written for an acceleration, s for a zero acceleration), with the wrong final number of figures, rounded OR truncated (1.8 for 1.857..., 1.28 for 1.2857...), with no supporting working, or carried from the student's own intermediate rounded or truncated to at least 2 significant figures, still earns the mark. The unit is REQUIRED (wrong or missing unit earns 0, student_error wrong_unit or missing_unit) only where the part's tolerance says 'Unit required'. Record every habit you see, on any part, by STARTING THE FEEDBACK FIELD WITH '[habits: tag; tag]' using only these tags: missing_unit, wrong_unit, final_sig_figs, show_the_working, premature_rounding, not_one_chain. Leave student_error empty on a full-credit part unless it is premature_rounding, show_the_working, write_in_the_requested_form or answer_in_later_part. On a part that lost marks, student_error names the physics error, not a habit, and only when the work shows it; if the cause is unclear use unclear_error rather than guessing. Students did not work in order: look at the whole crop, and credit an answer written under another part (answer_in_later_part). The crop may overlap a neighbouring problem; score only this problem's parts. Ignore printed text and anything crossed out.",
+  "parts": [
+   {
+    "label": "a",
+    "printed": "Q5(a)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Jet from rest at 2.50 m/s^2, lifts off at 78.0 m/s. Time to reach lift-off speed.",
+    "expected": {
+     "answer": "31.2 s"
+    },
+    "tolerance": " Final answer to 3 significant figures (the least precise input); a correct value with other rounding earns 1; record final_sig_figs in [habits].",
+    "notes": "Likely errors: wrong_equation (v x a, or a / v), arithmetic_slip.",
+    "primary_skill": "kinematics.acceleration",
+    "topic_codes": [
+     "kinematics.acceleration"
+    ]
+   },
+   {
+    "label": "b",
+    "printed": "Q5(b)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Distance along the runway before lift-off.",
+    "expected": {
+     "answer": "1220 m (1216.8; accept 1.22 km)"
+    },
+    "tolerance": " Final answer to 3 significant figures (the least precise input); a correct value with other rounding earns 1; record final_sig_figs in [habits]. Any valid route: average velocity x time, v^2 = 2a(x - x0), or (1/2)at^2.",
+    "notes": "Likely errors: avg_velocity_used_final (2430 m (78.0 x 31.2, final speed used as the average)), wrong_equation (missing the 2 in v^2 = 2ad gives the same doubled value), freefall_missing_half (dropped the 1/2 in (1/2)at^2), arithmetic_slip.",
+    "primary_skill": "kinematics.const_accel",
+    "topic_codes": [
+     "kinematics.const_accel"
+    ],
+    "follow_through": "Award 1 for a valid method using the student's own time from (a)."
+   },
+   {
+    "label": "c",
+    "printed": "Q5(c)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "The runway is about 7000 ft (2130 m). Is it long enough? Explain.",
+    "expected": {
+     "answer": "Yes: the jet needs about the distance found in (b), less than 2130 m (about 900 m to spare)"
+    },
+    "tolerance": "Needs a decision and a comparison of two distances (numbers or words). Yes/No alone earns 0, missing_component.",
+    "notes": "Likely errors: missing_component (no comparison), conversion_wrong_factor (compared with 7000 as if meters).",
+    "primary_skill": "reasoning.compare",
+    "topic_codes": [
+     "reasoning.compare"
+    ],
+    "follow_through": "A decision consistent with the student's own (b), with the comparison stated, earns 1."
+   }
+  ]
+ },
+ {
+  "problem_number": 6,
+  "total_marks": 6,
+  "source_page_index": 2,
+  "answer_box_top_frac": 0.51,
+  "topic_codes": [
+   "kinematics.freefall",
+   "kinematics.acceleration",
+   "kinematics.const_accel"
+  ],
+  "scoring_policy_version": "physics-test-v2 (2026-11-21)",
+  "scoring_policy": "PHYSICS SCORING POLICY. This is a 9th-grade algebra-based physics test, not IB Mathematics. This policy and the part notes TAKE PRECEDENCE over the general grading method in the prompt: there are no M/A method marks, the 3-significant-figure accuracy rule does not apply (each part states its rounding), and a correct bare answer is not marked down. UNITS: each part is worth its 'marks' (usually 1) for the quantity asked for; a table part is worth 3 marks under the TABLE RULE in its tolerance. MARK 1 when the quantity is correct: the value within the part's stated rounding, with the sign or direction where the question asks for one. Accept a value consistent with the student's own rounded intermediate (student_error premature_rounding). Accept a correct follow-through from the student's own earlier wrong value when the later operation is valid (see follow_through), and START THE RATIONALE WITH 'FT:' whenever the mark is earned by follow-through. MARK 0 for a wrong value, a missing sign or direction where the sign is part of the answer (sign_direction), an answer missing something this part asks for, including a requested explanation (missing_component), or a blank (answer_given blank, student_error no_attempt). Where the part notes say a format IS the skill (rounding, scientific notation, units when the question says 'give the units', a show-that), the format is required for the mark. HABITS ARE RECORDED, NOT PENALIZED, wherever the format is incidental: a correct value with no unit, with a WRONG unit (e.g. m/s written for an acceleration, s for a zero acceleration), with the wrong final number of figures, rounded OR truncated (1.8 for 1.857..., 1.28 for 1.2857...), with no supporting working, or carried from the student's own intermediate rounded or truncated to at least 2 significant figures, still earns the mark. The unit is REQUIRED (wrong or missing unit earns 0, student_error wrong_unit or missing_unit) only where the part's tolerance says 'Unit required'. Record every habit you see, on any part, by STARTING THE FEEDBACK FIELD WITH '[habits: tag; tag]' using only these tags: missing_unit, wrong_unit, final_sig_figs, show_the_working, premature_rounding, not_one_chain. Leave student_error empty on a full-credit part unless it is premature_rounding, show_the_working, write_in_the_requested_form or answer_in_later_part. On a part that lost marks, student_error names the physics error, not a habit, and only when the work shows it; if the cause is unclear use unclear_error rather than guessing. Students did not work in order: look at the whole crop, and credit an answer written under another part (answer_in_later_part). The crop may overlap a neighbouring problem; score only this problem's parts. Ignore printed text and anything crossed out.",
+  "parts": [
+   {
+    "label": "a_vel",
+    "printed": "Q6(a_vel)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Ball thrown up at 14.7 m/s, up positive. Velocity at the highest point.",
+    "expected": {
+     "answer": "0 m/s"
+    },
+    "tolerance": "0 or zero, unit optional.",
+    "notes": "Likely errors: concept_error (gave the launch speed or g). Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "kinematics.freefall",
+    "topic_codes": [
+     "kinematics.freefall"
+    ]
+   },
+   {
+    "label": "a_acc",
+    "printed": "Q6(a_acc)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Acceleration at the highest point.",
+    "expected": {
+     "answer": "-9.80 m/s^2 (9.80 m/s^2 downward)"
+    },
+    "tolerance": "Accept -9.80, -9.8, or 9.80/9.8/g with 'down'. Positive 9.80 with no direction earns 0, sign_direction. 0 earns 0, a_zero_at_top.",
+    "notes": "Likely errors: a_zero_at_top (the key misconception), sign_direction. Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "kinematics.freefall",
+    "topic_codes": [
+     "kinematics.freefall"
+    ]
+   },
+   {
+    "label": "b",
+    "printed": "Q6(b)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Time to reach the highest point.",
+    "expected": {
+     "answer": "1.50 s"
+    },
+    "tolerance": " Final answer to 3 significant figures (the least precise input); a correct value with other rounding earns 1; record final_sig_figs in [habits].",
+    "notes": "Likely errors: wrong_equation, sign_direction giving a negative time, arithmetic_slip.",
+    "primary_skill": "kinematics.acceleration",
+    "topic_codes": [
+     "kinematics.acceleration",
+     "kinematics.freefall"
+    ]
+   },
+   {
+    "label": "c",
+    "printed": "Q6(c)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Maximum height.",
+    "expected": {
+     "answer": "11.0 m (11.025)"
+    },
+    "tolerance": " Final answer to 3 significant figures (the least precise input); a correct value with other rounding earns 1; record final_sig_figs in [habits]. Any valid route: average velocity x time, v^2 = v0^2 + 2a(y - y0), or v0 t + (1/2)at^2.",
+    "notes": "Likely errors: avg_velocity_used_final or freefall_missing_half (22.1 m (14.7 x 1.50, or the 1/2 dropped); tag by the working shown), sign_direction (negative height), arithmetic_slip.",
+    "primary_skill": "kinematics.const_accel",
+    "topic_codes": [
+     "kinematics.const_accel"
+    ],
+    "follow_through": "Award 1 for a valid method using the student's own time from (b)."
+   },
+   {
+    "label": "d_time",
+    "printed": "Q6(d_time)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "When does the ball come back to the hand?",
+    "expected": {
+     "answer": "3.00 s"
+    },
+    "tolerance": " Final answer to 3 significant figures (the least precise input); a correct value with other rounding earns 1; record final_sig_figs in [habits].",
+    "notes": "Likely errors: half_trip_only (gave the time to the top), arithmetic_slip.",
+    "primary_skill": "kinematics.freefall",
+    "topic_codes": [
+     "kinematics.freefall"
+    ],
+    "follow_through": "Twice the student's own time from (b) earns 1."
+   },
+   {
+    "label": "d_vel",
+    "printed": "Q6(d_vel)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Velocity when the ball comes back to the hand.",
+    "expected": {
+     "answer": "-14.7 m/s"
+    },
+    "tolerance": "Sign or 'downward' required: the magnitude alone earns 0, sign_direction.",
+    "notes": "Likely errors: sign_direction (positive value), concept_error (0 m/s).",
+    "primary_skill": "kinematics.freefall",
+    "topic_codes": [
+     "kinematics.freefall"
+    ]
+   }
+  ]
+ },
+ {
+  "problem_number": 7,
+  "total_marks": 7,
+  "source_page_index": 3,
+  "answer_box_top_frac": 0.115,
+  "topic_codes": [
+   "graph.read",
+   "graph.slope",
+   "graph.interpret"
+  ],
+  "scoring_policy_version": "physics-test-v2 (2026-11-21)",
+  "scoring_policy": "PHYSICS SCORING POLICY. This is a 9th-grade algebra-based physics test, not IB Mathematics. This policy and the part notes TAKE PRECEDENCE over the general grading method in the prompt: there are no M/A method marks, the 3-significant-figure accuracy rule does not apply (each part states its rounding), and a correct bare answer is not marked down. UNITS: each part is worth its 'marks' (usually 1) for the quantity asked for; a table part is worth 3 marks under the TABLE RULE in its tolerance. MARK 1 when the quantity is correct: the value within the part's stated rounding, with the sign or direction where the question asks for one. Accept a value consistent with the student's own rounded intermediate (student_error premature_rounding). Accept a correct follow-through from the student's own earlier wrong value when the later operation is valid (see follow_through), and START THE RATIONALE WITH 'FT:' whenever the mark is earned by follow-through. MARK 0 for a wrong value, a missing sign or direction where the sign is part of the answer (sign_direction), an answer missing something this part asks for, including a requested explanation (missing_component), or a blank (answer_given blank, student_error no_attempt). Where the part notes say a format IS the skill (rounding, scientific notation, units when the question says 'give the units', a show-that), the format is required for the mark. HABITS ARE RECORDED, NOT PENALIZED, wherever the format is incidental: a correct value with no unit, with a WRONG unit (e.g. m/s written for an acceleration, s for a zero acceleration), with the wrong final number of figures, rounded OR truncated (1.8 for 1.857..., 1.28 for 1.2857...), with no supporting working, or carried from the student's own intermediate rounded or truncated to at least 2 significant figures, still earns the mark. The unit is REQUIRED (wrong or missing unit earns 0, student_error wrong_unit or missing_unit) only where the part's tolerance says 'Unit required'. Record every habit you see, on any part, by STARTING THE FEEDBACK FIELD WITH '[habits: tag; tag]' using only these tags: missing_unit, wrong_unit, final_sig_figs, show_the_working, premature_rounding, not_one_chain. Leave student_error empty on a full-credit part unless it is premature_rounding, show_the_working, write_in_the_requested_form or answer_in_later_part. On a part that lost marks, student_error names the physics error, not a habit, and only when the work shows it; if the cause is unclear use unclear_error rather than guessing. Students did not work in order: look at the whole crop, and credit an answer written under another part (answer_in_later_part). The crop may overlap a neighbouring problem; score only this problem's parts. Ignore printed text and anything crossed out.",
+  "parts": [
+   {
+    "label": "a",
+    "printed": "Q7(a)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Velocity-time graph (0,0) to (5,15), flat to (9,15), down to (15,0). Velocity at t = 2.0 s.",
+    "expected": {
+     "answer": "6 m/s"
+    },
+    "tolerance": " Values read from the graph: accept any equivalent form (3, 3.0); do not record final_sig_figs.",
+    "notes": "Likely errors: graph_misread (read the wrong axis or the wrong time). Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "graph.read",
+    "topic_codes": [
+     "graph.read"
+    ]
+   },
+   {
+    "label": "b",
+    "printed": "Q7(b)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Acceleration from 0 to 5.0 s, with units.",
+    "expected": {
+     "answer": "3.0 m/s^2"
+    },
+    "tolerance": " Values read from the graph: accept any equivalent form (3, 3.0); do not record final_sig_figs. Unit required (the question asks for units): a correct number with no unit earns 0, missing_unit; with a wrong unit (e.g. m/s) earns 0, wrong_unit.",
+    "notes": "Likely errors: slope_inverted (run over rise), slope_point_not_change (gave the velocity), missing_unit, arithmetic_slip.",
+    "primary_skill": "graph.slope",
+    "topic_codes": [
+     "graph.slope"
+    ]
+   },
+   {
+    "label": "c",
+    "printed": "Q7(c)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Acceleration from 5.0 s to 9.0 s.",
+    "expected": {
+     "answer": "0 (zero) m/s^2"
+    },
+    "tolerance": "Zero, unit optional.",
+    "notes": "Likely errors: velocity_as_acceleration (gave the constant velocity as the acceleration). Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "graph.slope",
+    "topic_codes": [
+     "graph.slope"
+    ]
+   },
+   {
+    "label": "d",
+    "printed": "Q7(d)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "What is the car doing from 5.0 s to 9.0 s?",
+    "expected": {
+     "answer": "Moving at a constant velocity (15 m/s)"
+    },
+    "tolerance": "Accept constant/steady speed or velocity; the number is optional.",
+    "notes": "Likely errors: flat_means_stopped (says the car has stopped or is not moving), concept_error. Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "graph.interpret",
+    "topic_codes": [
+     "graph.interpret"
+    ]
+   },
+   {
+    "label": "e_value",
+    "printed": "Q7(e_value)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Acceleration from 9.0 s to 15.0 s.",
+    "expected": {
+     "answer": "-2.5 m/s^2"
+    },
+    "tolerance": " Values read from the graph: accept any equivalent form (3, 3.0); do not record final_sig_figs. The negative sign is required: magnitude alone earns 0, sign_direction. Missing unit: 1, record missing_unit in [habits].",
+    "notes": "Likely errors: sign_direction, slope_inverted, slope_point_not_change, arithmetic_slip.",
+    "primary_skill": "graph.slope",
+    "topic_codes": [
+     "graph.slope"
+    ]
+   },
+   {
+    "label": "e_meaning",
+    "printed": "Q7(e_meaning)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "What does the sign of that acceleration tell you?",
+    "expected": {
+     "answer": "The car is slowing down: the acceleration is opposite to its (positive) velocity"
+    },
+    "tolerance": "Accept slowing down, decelerating, braking.",
+    "notes": "Likely errors: negative_slope_means_backward (says the car moves backward), concept_error. Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "graph.interpret",
+    "topic_codes": [
+     "graph.interpret"
+    ],
+    "follow_through": "Credit a correct reading of the sign the student found."
+   },
+   {
+    "label": "f",
+    "printed": "Q7(f)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Does the car ever move backward? How can you tell from the graph?",
+    "expected": {
+     "answer": "No: the velocity is never negative (the line never goes below the t-axis)"
+    },
+    "tolerance": "Needs 'no' and a reason based on the sign of v (line above or on the axis). 'No' alone earns 0, missing_component.",
+    "notes": "Likely errors: negative_slope_means_backward (says yes, because the line goes down), missing_component. Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "graph.interpret",
+    "topic_codes": [
+     "graph.interpret"
+    ]
+   }
+  ]
+ },
+ {
+  "problem_number": 8,
+  "total_marks": 13,
+  "source_page_index": 4,
+  "answer_box_top_frac": 0.138,
+  "topic_codes": [
+   "graph.read",
+   "kinematics.freefall",
+   "graph.interpret",
+   "graph.slope"
+  ],
+  "scoring_policy_version": "physics-test-v2 (2026-11-21)",
+  "scoring_policy": "PHYSICS SCORING POLICY. This is a 9th-grade algebra-based physics test, not IB Mathematics. This policy and the part notes TAKE PRECEDENCE over the general grading method in the prompt: there are no M/A method marks, the 3-significant-figure accuracy rule does not apply (each part states its rounding), and a correct bare answer is not marked down. UNITS: each part is worth its 'marks' (usually 1) for the quantity asked for; a table part is worth 3 marks under the TABLE RULE in its tolerance. MARK 1 when the quantity is correct: the value within the part's stated rounding, with the sign or direction where the question asks for one. Accept a value consistent with the student's own rounded intermediate (student_error premature_rounding). Accept a correct follow-through from the student's own earlier wrong value when the later operation is valid (see follow_through), and START THE RATIONALE WITH 'FT:' whenever the mark is earned by follow-through. MARK 0 for a wrong value, a missing sign or direction where the sign is part of the answer (sign_direction), an answer missing something this part asks for, including a requested explanation (missing_component), or a blank (answer_given blank, student_error no_attempt). Where the part notes say a format IS the skill (rounding, scientific notation, units when the question says 'give the units', a show-that), the format is required for the mark. HABITS ARE RECORDED, NOT PENALIZED, wherever the format is incidental: a correct value with no unit, with a WRONG unit (e.g. m/s written for an acceleration, s for a zero acceleration), with the wrong final number of figures, rounded OR truncated (1.8 for 1.857..., 1.28 for 1.2857...), with no supporting working, or carried from the student's own intermediate rounded or truncated to at least 2 significant figures, still earns the mark. The unit is REQUIRED (wrong or missing unit earns 0, student_error wrong_unit or missing_unit) only where the part's tolerance says 'Unit required'. Record every habit you see, on any part, by STARTING THE FEEDBACK FIELD WITH '[habits: tag; tag]' using only these tags: missing_unit, wrong_unit, final_sig_figs, show_the_working, premature_rounding, not_one_chain. Leave student_error empty on a full-credit part unless it is premature_rounding, show_the_working, write_in_the_requested_form or answer_in_later_part. On a part that lost marks, student_error names the physics error, not a habit, and only when the work shows it; if the cause is unclear use unclear_error rather than guessing. Students did not work in order: look at the whole crop, and credit an answer written under another part (answer_in_later_part). The crop may overlap a neighbouring problem; score only this problem's parts. Ignore printed text and anything crossed out.",
+  "parts": [
+   {
+    "label": "a",
+    "printed": "Q8(a) table",
+    "marks": 3,
+    "mark_codes": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "description": "baseball parabola (y = 30t - 5t^2, v = 30 - 10t): read the time and height of each labelled point into the table.",
+    "expected": {
+     "answer": "A (0 s, 0 m), B (1 s, 25 m), C (3 s, 45 m), D (5 s, 25 m), E (6 s, 0 m)"
+    },
+    "tolerance": "TABLE RULE (Chris, 2026-11-21): 3 marks if every entry is right; 2 marks for one or two wrong entries; 1 mark for three or four wrong entries; 0 for five or more, or blank. Count wrong or missing entries. Swapping the rows (t and y reversed) counts as ONE error. Tag the main error type whenever a mark is lost. The table has 10 entries (t and y for A to E).",
+    "notes": "Likely errors: graph_misread (a value off by a grid line, or t and y swapped). Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "graph.read",
+    "topic_codes": [
+     "graph.read"
+    ]
+   },
+   {
+    "label": "b_point",
+    "printed": "Q8(b) which point",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Which point is the top?",
+    "expected": {
+     "answer": "C"
+    },
+    "tolerance": "The letter C (or the top point described).",
+    "notes": "Likely errors: graph_misread. Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "graph.read",
+    "topic_codes": [
+     "graph.read"
+    ]
+   },
+   {
+    "label": "b_vel",
+    "printed": "Q8(b) velocity",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Velocity at the top.",
+    "expected": {
+     "answer": "0 m/s"
+    },
+    "tolerance": "Zero, unit optional.",
+    "notes": "Likely errors: concept_error (gives the launch speed, or g). Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "kinematics.freefall",
+    "topic_codes": [
+     "kinematics.freefall"
+    ]
+   },
+   {
+    "label": "b_acc",
+    "printed": "Q8(b) acceleration",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Acceleration at the top.",
+    "expected": {
+     "answer": "-10 m/s^2 (g downward)"
+    },
+    "tolerance": "Accept -10, -9.8, -9.80, or 10/g with 'down'. Positive with no direction earns 0, sign_direction. 0 earns 0, a_zero_at_top.",
+    "notes": "Likely errors: a_zero_at_top, sign_direction. Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "kinematics.freefall",
+    "topic_codes": [
+     "kinematics.freefall"
+    ]
+   },
+   {
+    "label": "c",
+    "printed": "Q8(c)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Between which points is it going up, and coming down? How does the graph show it?",
+    "expected": {
+     "answer": "Up from A to C, down from C to E; the height increases then decreases (positive then negative slope)"
+    },
+    "tolerance": "Needs both intervals and a reason. Intervals without any reason earn 0, missing_component.",
+    "notes": "Likely errors: missing_component, graph_misread. Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "graph.interpret",
+    "topic_codes": [
+     "graph.interpret"
+    ]
+   },
+   {
+    "label": "d_slope",
+    "printed": "Q8(d) slope",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Draw the chord from A to C and find its slope.",
+    "expected": {
+     "answer": "15 m/s (45 m / 3 s)"
+    },
+    "tolerance": " Values in this problem are exact (g = 10 m/s^2): do not apply significant-figure rules or record final_sig_figs. Missing unit: 1, record missing_unit in [habits]. The chord need not be drawn if the slope is right.",
+    "notes": "Likely errors: slope_inverted, slope_point_not_change (gave a height or a time), graph_misread.",
+    "primary_skill": "graph.slope",
+    "topic_codes": [
+     "graph.slope"
+    ]
+   },
+   {
+    "label": "d_meaning",
+    "printed": "Q8(d) meaning",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "What does that slope tell you?",
+    "expected": {
+     "answer": "The average velocity on the way up, from A to C (half of 30 m/s)"
+    },
+    "tolerance": "Accept average velocity, or average speed on the way up. Instantaneous velocity at C or at any point earns 0, chord_as_instantaneous.",
+    "notes": "Likely errors: chord_as_instantaneous, concept_error. Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "graph.interpret",
+    "topic_codes": [
+     "graph.interpret"
+    ]
+   },
+   {
+    "label": "e_B",
+    "printed": "Q8(e) velocity at B",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Velocity at B.",
+    "expected": {
+     "answer": "+20 m/s"
+    },
+    "tolerance": " Values in this problem are exact (g = 10 m/s^2): do not apply significant-figure rules or record final_sig_figs. B is going up, so a positive value written without a sign is fine; a negative value earns 0, sign_direction. Accept a tangent slope read from the graph within about 10 percent. Missing unit: 1, record missing_unit in [habits].",
+    "notes": "Likely errors: sign_direction, concept_error (used a height, or the average velocity), arithmetic_slip.",
+    "primary_skill": "kinematics.freefall",
+    "topic_codes": [
+     "kinematics.freefall"
+    ]
+   },
+   {
+    "label": "e_D",
+    "printed": "Q8(e) velocity at D",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Velocity at D.",
+    "expected": {
+     "answer": "-20 m/s"
+    },
+    "tolerance": " Values in this problem are exact (g = 10 m/s^2): do not apply significant-figure rules or record final_sig_figs. The negative sign or 'down' is required: the magnitude alone earns 0, sign_direction. Accept a tangent slope read from the graph within about 10 percent.",
+    "notes": "Likely errors: sign_direction (same sign as B), concept_error, arithmetic_slip.",
+    "primary_skill": "kinematics.freefall",
+    "topic_codes": [
+     "kinematics.freefall"
+    ]
+   },
+   {
+    "label": "e_compare",
+    "printed": "Q8(e) alike and different",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "How are the two velocities alike and how are they different?",
+    "expected": {
+     "answer": "Same speed (20 m/s), opposite directions: B going up, D coming down"
+    },
+    "tolerance": "Needs both: same speed/magnitude AND opposite direction.",
+    "notes": "Likely errors: missing_component (only one of alike/different), concept_error. Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "kinematics.freefall",
+    "topic_codes": [
+     "kinematics.freefall"
+    ],
+    "follow_through": "A comparison consistent with the student's own e_B and e_D values, stating both alike and different, earns 1."
+   },
+   {
+    "label": "f",
+    "printed": "Q8(f)",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Velocity at E.",
+    "expected": {
+     "answer": "-30 m/s"
+    },
+    "tolerance": " Values in this problem are exact (g = 10 m/s^2): do not apply significant-figure rules or record final_sig_figs. Sign or 'downward' required: magnitude alone earns 0, sign_direction.",
+    "notes": "Likely errors: sign_direction, velocity_zero_at_ground (says 0 because the height is 0).",
+    "primary_skill": "kinematics.freefall",
+    "topic_codes": [
+     "kinematics.freefall"
+    ]
+   }
+  ]
+ },
+ {
+  "problem_number": 9,
+  "total_marks": 15,
+  "source_page_index": 5,
+  "answer_box_top_frac": 0.115,
+  "topic_codes": [
+   "algebra.substitute",
+   "kinematics.const_accel",
+   "algebra.evaluate",
+   "graph.plot",
+   "graph.interpret",
+   "kinematics.freefall",
+   "graph.slope"
+  ],
+  "scoring_policy_version": "physics-test-v2 (2026-11-21)",
+  "scoring_policy": "PHYSICS SCORING POLICY. This is a 9th-grade algebra-based physics test, not IB Mathematics. This policy and the part notes TAKE PRECEDENCE over the general grading method in the prompt: there are no M/A method marks, the 3-significant-figure accuracy rule does not apply (each part states its rounding), and a correct bare answer is not marked down. UNITS: each part is worth its 'marks' (usually 1) for the quantity asked for; a table part is worth 3 marks under the TABLE RULE in its tolerance. MARK 1 when the quantity is correct: the value within the part's stated rounding, with the sign or direction where the question asks for one. Accept a value consistent with the student's own rounded intermediate (student_error premature_rounding). Accept a correct follow-through from the student's own earlier wrong value when the later operation is valid (see follow_through), and START THE RATIONALE WITH 'FT:' whenever the mark is earned by follow-through. MARK 0 for a wrong value, a missing sign or direction where the sign is part of the answer (sign_direction), an answer missing something this part asks for, including a requested explanation (missing_component), or a blank (answer_given blank, student_error no_attempt). Where the part notes say a format IS the skill (rounding, scientific notation, units when the question says 'give the units', a show-that), the format is required for the mark. HABITS ARE RECORDED, NOT PENALIZED, wherever the format is incidental: a correct value with no unit, with a WRONG unit (e.g. m/s written for an acceleration, s for a zero acceleration), with the wrong final number of figures, rounded OR truncated (1.8 for 1.857..., 1.28 for 1.2857...), with no supporting working, or carried from the student's own intermediate rounded or truncated to at least 2 significant figures, still earns the mark. The unit is REQUIRED (wrong or missing unit earns 0, student_error wrong_unit or missing_unit) only where the part's tolerance says 'Unit required'. Record every habit you see, on any part, by STARTING THE FEEDBACK FIELD WITH '[habits: tag; tag]' using only these tags: missing_unit, wrong_unit, final_sig_figs, show_the_working, premature_rounding, not_one_chain. Leave student_error empty on a full-credit part unless it is premature_rounding, show_the_working, write_in_the_requested_form or answer_in_later_part. On a part that lost marks, student_error names the physics error, not a habit, and only when the work shows it; if the cause is unclear use unclear_error rather than guessing. Students did not work in order: look at the whole crop, and credit an answer written under another part (answer_in_later_part). The crop may overlap a neighbouring problem; score only this problem's parts. Ignore printed text and anything crossed out.",
+  "parts": [
+   {
+    "label": "a_y",
+    "printed": "Q9(a) height",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Show that y = 8t - 5t^2 (v0 = 8 m/s, a = -10 m/s^2, y0 = 0).",
+    "expected": {
+     "answer": "y = y0 + v0 t + (1/2)at^2 with the values substituted, simplifying to y = 8t - 5t^2"
+    },
+    "tolerance": "Show that (answer given): the mark needs the general equation WITH the values substituted. Restating the given result, or writing only the general equation with no values, earns 0, show_the_working.",
+    "notes": "Likely errors: show_the_working (bare restatement), sign_direction (a = +10), freefall_missing_half.",
+    "primary_skill": "algebra.substitute",
+    "topic_codes": [
+     "algebra.substitute",
+     "kinematics.const_accel"
+    ]
+   },
+   {
+    "label": "a_v",
+    "printed": "Q9(a) velocity",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Show that v = 8 - 10t.",
+    "expected": {
+     "answer": "v = v0 + at with the values substituted, giving v = 8 - 10t"
+    },
+    "tolerance": "Show that (answer given): the general equation WITH the values substituted. Restating the given result, or writing only the general equation with no values, earns 0, show_the_working.",
+    "notes": "Likely errors: show_the_working, sign_direction.",
+    "primary_skill": "algebra.substitute",
+    "topic_codes": [
+     "algebra.substitute",
+     "kinematics.const_accel"
+    ]
+   },
+   {
+    "label": "b_y",
+    "printed": "Q9(b) y row",
+    "marks": 3,
+    "mark_codes": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "description": "Table: y at t = 0, 0.2, 0.4, 0.6, 0.8, 1.0, 1.2, 1.4, 1.6 s.",
+    "expected": {
+     "answer": "0, 1.4, 2.4, 3.0, 3.2, 3.0, 2.4, 1.4, 0 m"
+    },
+    "tolerance": " Values in this problem are exact (g = 10 m/s^2): do not apply significant-figure rules or record final_sig_figs. TABLE RULE (Chris, 2026-11-21): 3 marks if every entry is right; 2 marks for one or two wrong entries; 1 mark for three or four wrong entries; 0 for five or more, or blank. Count wrong or missing entries. Swapping the rows (t and y reversed) counts as ONE error. Tag the main error type whenever a mark is lost. This row has 9 y entries; 0.6 for 0.60 is fine.",
+    "notes": "Likely errors: decimal_square_place only when the working or the pattern of values shows it (at 0.2 s: 1.6 - 0.4 = 1.2 (0.2^2 taken as 0.4) - decimal_square_place); otherwise arithmetic_slip or unclear_error.",
+    "primary_skill": "algebra.evaluate",
+    "topic_codes": [
+     "algebra.evaluate"
+    ]
+   },
+   {
+    "label": "b_v",
+    "printed": "Q9(b) v row",
+    "marks": 3,
+    "mark_codes": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "description": "Table: v at t = 0, 0.2, 0.4, 0.6, 0.8, 1.0, 1.2, 1.4, 1.6 s.",
+    "expected": {
+     "answer": "8, 6, 4, 2, 0, -2, -4, -6, -8 m/s"
+    },
+    "tolerance": " Values in this problem are exact (g = 10 m/s^2): do not apply significant-figure rules or record final_sig_figs. TABLE RULE (Chris, 2026-11-21): 3 marks if every entry is right; 2 marks for one or two wrong entries; 1 mark for three or four wrong entries; 0 for five or more, or blank. Count wrong or missing entries. Swapping the rows (t and y reversed) counts as ONE error. Tag the main error type whenever a mark is lost. This row has 9 v entries; values after the top must be negative (a missing sign is a wrong entry).",
+    "notes": "Likely errors: sign_direction (no negative values), arithmetic_slip.",
+    "primary_skill": "algebra.evaluate",
+    "topic_codes": [
+     "algebra.evaluate"
+    ]
+   },
+   {
+    "label": "c_pos",
+    "printed": "Q9(c) position graph",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Plot y against t and join with a smooth curve.",
+    "expected": {
+     "answer": "Points plotted at the table values, joined by one smooth parabola peaking at the top point"
+    },
+    "tolerance": "Points within about half a small square of the right place and a smooth curve. Straight segments between points earn 0, curve_not_smooth. A blank grid earns 0, no_attempt.",
+    "notes": "Likely errors: curve_not_smooth, graph_misread (point misplotted), axes_scale_error.",
+    "primary_skill": "graph.plot",
+    "topic_codes": [
+     "graph.plot"
+    ],
+    "follow_through": "Plotting the student's own table values correctly, as a smooth curve, earns 1."
+   },
+   {
+    "label": "c_vel",
+    "printed": "Q9(c) velocity graph",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Plot v against t and join with a ruler.",
+    "expected": {
+     "answer": "A straight line from (0, 8 m/s) to (1.6 s, -8 m/s)"
+    },
+    "tolerance": "Points within about half a small square and a straight line. A blank grid earns 0, no_attempt.",
+    "notes": "Likely errors: graph_misread (point misplotted), sign_direction (no negative values plotted), axes_scale_error.",
+    "primary_skill": "graph.plot",
+    "topic_codes": [
+     "graph.plot"
+    ],
+    "follow_through": "Plotting the student's own table values correctly earns 1."
+   },
+   {
+    "label": "d_time",
+    "printed": "Q9(d) when",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "When is the ball highest?",
+    "expected": {
+     "answer": "0.8 s"
+    },
+    "tolerance": " Values in this problem are exact (g = 10 m/s^2): do not apply significant-figure rules or record final_sig_figs.",
+    "notes": "Likely errors: graph_misread. Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "graph.interpret",
+    "topic_codes": [
+     "graph.interpret"
+    ],
+    "follow_through": "Consistent with the student's own table or graph earns 1."
+   },
+   {
+    "label": "d_height",
+    "printed": "Q9(d) how high",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "How high does it go?",
+    "expected": {
+     "answer": "3.2 m"
+    },
+    "tolerance": " Values in this problem are exact (g = 10 m/s^2): do not apply significant-figure rules or record final_sig_figs. Missing unit: 1, record missing_unit in [habits].",
+    "notes": "Likely errors: graph_misread. Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "graph.interpret",
+    "topic_codes": [
+     "graph.interpret"
+    ],
+    "follow_through": "Consistent with the student's own table or graph earns 1."
+   },
+   {
+    "label": "d_vel",
+    "printed": "Q9(d) velocity",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Velocity at that moment.",
+    "expected": {
+     "answer": "0 m/s"
+    },
+    "tolerance": "Zero, unit optional.",
+    "notes": "Likely errors: concept_error. Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "kinematics.freefall",
+    "topic_codes": [
+     "kinematics.freefall"
+    ]
+   },
+   {
+    "label": "e_slope",
+    "printed": "Q9(e) slope",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "Slope of the velocity graph, with units.",
+    "expected": {
+     "answer": "-10 m/s^2 (e.g. (-8 - 8) / 1.6)"
+    },
+    "tolerance": " Values in this problem are exact (g = 10 m/s^2): do not apply significant-figure rules or record final_sig_figs. Unit required (the question asks for units): no unit earns 0, missing_unit; a wrong unit earns 0, wrong_unit. The sign is required.",
+    "notes": "Likely errors: sign_direction, slope_inverted, missing_unit, arithmetic_slip.",
+    "primary_skill": "graph.slope",
+    "topic_codes": [
+     "graph.slope"
+    ],
+    "follow_through": "The slope of the student's own straight line, read correctly, earns 1."
+   },
+   {
+    "label": "e_meaning",
+    "printed": "Q9(e) quantity",
+    "marks": 1,
+    "mark_codes": [
+     "A1"
+    ],
+    "description": "What quantity is the slope?",
+    "expected": {
+     "answer": "The acceleration (of gravity, g, downward)"
+    },
+    "tolerance": "Accept acceleration, g, gravity's acceleration.",
+    "notes": "Likely errors: concept_error (says velocity or speed). Read-off answer: no working is needed, so never record show_the_working.",
+    "primary_skill": "graph.interpret",
+    "topic_codes": [
+     "graph.interpret"
+    ]
+   }
+  ]
+ }
+]
