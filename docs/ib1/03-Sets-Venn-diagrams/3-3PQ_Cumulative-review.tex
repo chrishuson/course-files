@@ -1,0 +1,207 @@
+\documentclass[12pt, twoside]{article}
+\input{../preamble}
+
+\fancyhead[LO]{La Scuola d'Italia / Dr.\ Huson / IB Math 11 \\* 30 November 2026}
+\fancyhead[RO]{\fbox{\begin{minipage}{6cm}\footnotesize Nickname:\\[0.5cm]\end{minipage}}}
+\fancyfoot[C]{\thepage}
+
+\begin{document}
+\subsubsection*{3.3 Pre-Quiz: Cumulative Review}
+
+A calculator is allowed. When a question asks for an exact answer or a
+particular form, show the algebra that leads to it.
+
+\begin{enumerate}[itemsep=0.15cm]
+
+%--- Problem 1: Venn diagrams and set notation: shade four regions; write expressions for three shaded regions; place elements of U = {1..12}; list two sets; n(A' u B) [13 marks] ---
+%--- Source: Original (Haese Core Topics SL 2C-2F; prior learning for 4.5-4.6); follows 3-1CW_Sets-Venn-review P5-P7 with new regions ---
+\item[1.]
+\begin{enumerate}[itemsep=0.1cm]
+  \item Shade the region described under each Venn diagram.
+\end{enumerate}
+
+\vspace{-0.2cm}
+\begin{center}
+\begin{tabular}{cccc}
+\begin{venndiagram2sets}[tikzoptions={scale=0.68}]\end{venndiagram2sets} &
+\begin{venndiagram2sets}[tikzoptions={scale=0.68}]\end{venndiagram2sets} &
+\begin{venndiagram3sets}[tikzoptions={scale=0.6}]\end{venndiagram3sets} &
+\begin{venndiagram3sets}[tikzoptions={scale=0.6}]\end{venndiagram3sets} \\
+(i) $(A \cap B)'$ & (ii) $A' \cup B$ & (iii) $A \cap (B \cup C)$ & (iv) $(A \cap B) \cup C$
+\end{tabular}
+\end{center}
+
+\vspace{-0.2cm}
+\begin{enumerate}[itemsep=0.1cm]
+  \item[(b)] Write an expression, using $\cap$, $\cup$ and $'$, for each
+  shaded region.
+\end{enumerate}
+
+\vspace{-0.2cm}
+\begin{center}
+\begin{tabular}{ccc}
+\begin{venndiagram2sets}[tikzoptions={scale=0.68}]\fillACapB\fillNotAorB\end{venndiagram2sets} &
+\begin{venndiagram3sets}[tikzoptions={scale=0.6}]\fillACapBNotC\end{venndiagram3sets} &
+\begin{venndiagram3sets}[tikzoptions={scale=0.6}]\fillACapC\fillBCapC\end{venndiagram3sets} \\[0.1cm]
+(i) \rule{3.2cm}{0.4pt} & (ii) \rule{3.2cm}{0.4pt} & (iii) \rule{3.2cm}{0.4pt}
+\end{tabular}
+\end{center}
+
+$U = \{1, 2, 3, \dots, 12\}$, \ $A = \{\text{factors of } 12\}$ and
+$B = \{\text{odd numbers}\}$.
+
+\noindent
+\begin{minipage}[t]{0.45\linewidth}
+\vspace{0pt}
+\begin{venndiagram2sets}[labelA=$A$, labelB=$B$, tikzoptions={scale=1.15}]
+\end{venndiagram2sets}
+\end{minipage}%
+\begin{minipage}[t]{0.53\linewidth}
+\vspace{0pt}
+\begin{enumerate}[itemsep=0.1cm, leftmargin=0.9cm]
+  \item[(c)] Write each element of $U$ in the correct region of the Venn
+  diagram.
+  \item[(d)] List the elements of
+  \begin{enumerate}[label=(\roman*), itemsep=0cm]
+    \item $A \cap B'$;
+    \item $(A \cup B)'$.
+  \end{enumerate}
+  \item[(e)] Find $n(A' \cup B)$.
+\end{enumerate}
+\end{minipage}
+
+\medskip
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,4.8);
+  \foreach \y in {1,2,3,4} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 2: Set and probability formulas in n( ) notation: union from neither; intersection by the addition formula; Venn; n of complements; P(S'); P(N|S); independence; mutually exclusive [15 marks] ---
+%--- Source: Original; notation-heavy parallel of 3-2PQ_Sets+review P2 covering every 4.5-4.6 formula-booklet identity ---
+\item[2.]
+A survey asked $200$ households which streaming services they pay for.
+The universal set $U$ is the set of the $200$ households, and
+\[
+N = \{\text{households that pay for Netflix}\}, \qquad
+S = \{\text{households that pay for Spotify}\}.
+\]
+\[
+n(N) = 118, \qquad n(S) = 85, \qquad n\big((N \cup S)'\big) = 32.
+\]
+
+\vspace{-0.4cm}
+\begin{enumerate}[itemsep=0.1cm]
+  \item Find $n(N \cup S)$.
+  \item Use the addition formula, written with $n(\;)$ in place of
+  $\mathrm{P}(\;)$, to find $n(N \cap S)$.
+  \item Draw a Venn diagram showing the number of households in each region.
+  \item Write down
+  \begin{enumerate}[label=(\roman*), itemsep=0cm]
+    \item $n(N \cap S')$;
+    \item $n(N')$.
+  \end{enumerate}
+  \item A household is chosen at random. Find
+  \begin{enumerate}[label=(\roman*), itemsep=0cm]
+    \item $\mathrm{P}(S')$;
+    \item $\mathrm{P}(N \mid S)$, the probability that the household pays
+    for Netflix, given that it pays for Spotify.
+  \end{enumerate}
+  \item Determine whether the events $N$ and $S$ are independent. Justify
+  your answer.
+  \item Explain why $N$ and $S$ are not mutually exclusive.
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,10.2);
+  \foreach \y in {1,2,...,10} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 3: Lines on a grid: gradient from two points; ax + by + d = 0; intercepts; perpendicular line through C; intersection by solving; parallel line through C [15 marks] ---
+%--- Source: Original (AA SL 2.1, prior learning); exam style of AA SL P1 straight-line questions; replaces the 3-2PQ word-problem system ---
+\item[3.]
+\begin{minipage}[t]{0.5\linewidth}
+The line $L_1$ passes through the points $A(-4, 9)$ and $B(4, -3)$, as
+shown on the grid. The point $C$ has coordinates $(1, 8)$.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Find the gradient of $L_1$.
+  \item Find the equation of $L_1$. Give your answer in the form
+  $ax + by + d = 0$, where $a, b, d \in \mathbb{Z}$.
+  \item Write down the $x$-intercept and the $y$-intercept of $L_1$.
+\end{enumerate}
+\end{minipage}%
+\begin{minipage}[t]{0.48\linewidth}
+\vspace{0pt}
+\begin{flushright}
+\begin{tikzpicture}
+\begin{axis}[
+  width=7.2cm, height=8.2cm,
+  axis lines=middle,
+  xmin=-6.5, xmax=6.5, ymin=-4.5, ymax=10.5,
+  xtick={-6,-4,...,6}, ytick={-4,-2,...,10},
+  minor xtick={-6,...,6}, minor ytick={-4,...,10},
+  grid=both, grid style={line width=0.2pt, draw=gray!40},
+  major grid style={line width=0.3pt, draw=gray!60},
+  xlabel={$x$}, ylabel={$y$},
+  xlabel style={anchor=west}, ylabel style={anchor=south},
+  tick label style={font=\footnotesize},
+  axis equal image,
+  clip=false]
+  \addplot[thick, domain=-5:5, samples=2] {-1.5*x + 3};
+  \node[font=\small, anchor=west] at (axis cs:-4.9,10.6) {$L_1$};
+  \fill (axis cs:-4,9) circle (2.2pt);
+  \node[font=\small, anchor=east] at (axis cs:-4.2,9) {$A$};
+  \fill (axis cs:4,-3) circle (2.2pt);
+  \node[font=\small, anchor=south west] at (axis cs:4.1,-2.9) {$B$};
+  \fill (axis cs:1,8) circle (2.2pt);
+  \node[font=\small, anchor=west] at (axis cs:1.2,8) {$C$};
+\end{axis}
+\end{tikzpicture}
+\end{flushright}
+\end{minipage}
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item[(d)] The line $L_2$ is perpendicular to $L_1$ and passes through $C$.
+  Find the equation of $L_2$.
+  \item[(e)] $L_1$ and $L_2$ meet at the point $D$. Find the coordinates of
+  $D$.
+  \item[(f)] The line $L_3$ is parallel to $L_1$ and passes through $C$.
+  Find the equation of $L_3$.
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,11.6);
+  \foreach \y in {1,2,...,11} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 4: Surds and exponents: simplify a surd sum; rationalise to a + b root 5; simplify a power expression; equation with root 2 and powers of 2; quadratic in 3^x with 3^(x+2), u = 9, 81 [16 marks] ---
+%--- Source: Original (AA SL 1.5, 1.7, prior learning surds); in the style of 3-2PQ_Sets+review P4(c)-(d) and 2-10CW P4-P5 ---
+\item[4.]
+In this question, give every answer in exact form.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Write $\sqrt{48} + \sqrt{75} - \sqrt{27}$ in the form $k\sqrt{3}$,
+  where $k \in \mathbb{Z}$.
+  \item Write $\dfrac{8}{3 - \sqrt{5}}$ in the form $a + b\sqrt{5}$, where
+  $a, b \in \mathbb{Z}$.
+  \item Simplify $\dfrac{\left(2x^{3}y^{-2}\right)^{3}}{4x^{-1}y}$. Write
+  your answer with positive exponents only.
+  \item Solve the equation $\sqrt{2} \times 4^{x} = 8^{x - 1}$.
+  \item By letting $u = 3^{x}$, solve the equation
+  $3^{2x} - 10\left(3^{x + 2}\right) + 729 = 0$.
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,15.6);
+  \foreach \y in {1,2,...,15} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\end{enumerate}
+\end{document}

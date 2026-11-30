@@ -1,0 +1,268 @@
+\documentclass[12pt, twoside]{article}
+\input{../preamble}
+
+\fancyhead[LE]{\thepage}
+\fancyhead[RO]{Markscheme}
+\fancyhead[LO]{La Scuola d'Italia / Dr.\ Huson / IB Math 11 \\* 30 November 2026}
+
+\begin{document}
+\subsubsection*{3.3 Pre-Quiz: Cumulative Review --- Markscheme}
+
+\emph{Total: 58 marks.}
+
+\begin{enumerate}[itemsep=0.2cm]
+
+%--- Problem 1: Venn diagrams and set notation: shade four regions; write expressions for three shaded regions; place elements of U = {1..12}; list two sets; n(A' u B) [13 marks] ---
+\item[1.] [Maximum mark: 13]
+
+\textbf{(a)} \hfill \textbf{A1A1A1A1}
+
+\begin{center}
+\begin{tabular}{cccc}
+\begin{venndiagram2sets}[tikzoptions={scale=0.68}]\fillNotAorNotB\end{venndiagram2sets} &
+\begin{venndiagram2sets}[tikzoptions={scale=0.68}]\fillNotA\fillB\end{venndiagram2sets} &
+\begin{venndiagram3sets}[tikzoptions={scale=0.6}]\fillACapB\fillACapC\end{venndiagram3sets} &
+\begin{venndiagram3sets}[tikzoptions={scale=0.6}]\fillACapB\fillC\end{venndiagram3sets} \\
+(i) $(A \cap B)'$ & (ii) $A' \cup B$ & (iii) $A \cap (B \cup C)$ & (iv) $(A \cap B) \cup C$
+\end{tabular}
+\end{center}
+
+\emph{A1 for each diagram with exactly the right regions shaded. Common
+errors: (i) shading $A' \cap B'$, the outside region only; (ii) shading
+$A' \cap B$, the overlap of the two sets only; (iii) shading
+$(A \cap B) \cup C$ or $A \cap B \cap C$.}
+
+\textbf{(b)} (i) $(A \cap B) \cup (A \cup B)'$ \hfill \textbf{A1}
+
+\emph{Accept $(A \cap B) \cup (A' \cap B')$, or
+$\big((A \cap B') \cup (A' \cap B)\big)'$.}
+
+(ii) $A \cap B \cap C'$ \hfill \textbf{A1}
+
+\emph{Accept $(A \cap B) \cap C'$ or $(A \cap B) \cap (C')$.}
+
+(iii) $(A \cup B) \cap C$ \hfill \textbf{A1}
+
+\emph{Accept $(A \cap C) \cup (B \cap C)$. Wrong method:
+$A \cap B \cap C$ is the centre region only: A0.}
+
+\noindent
+\begin{minipage}[t]{0.5\linewidth}
+\vspace{0pt}
+\textbf{(c)} $A = \{1, 2, 3, 4, 6, 12\}$,\\ $B = \{1, 3, 5, 7, 9, 11\}$
+
+\smallskip
+All twelve elements correct \hfill \textbf{A2}
+
+\smallskip
+
+\emph{A1 for one or two elements misplaced. Common errors: leaving out $1$
+(it is a factor of $12$ and odd); putting $1$ or $3$ in $A$ only.}
+\end{minipage}%
+\begin{minipage}[t]{0.5\linewidth}
+\vspace{0pt}
+\begin{flushright}
+\begin{venndiagram2sets}[labelA=$A$, labelB=$B$,
+  labelOnlyA={\small $2, 4, 6, 12$}, labelAB={\small $1, 3$},
+  labelOnlyB={\small $5, 7, 9, 11$}, labelNotAB={$8, 10$},
+  tikzoptions={scale=1.05}]
+\end{venndiagram2sets}
+\end{flushright}
+\end{minipage}
+
+\textbf{(d)} (i) $A \cap B' = \{2, 4, 6, 12\}$ \qquad (ii) $(A \cup B)' = \{8, 10\}$ \hfill \textbf{A1A1}
+
+\emph{FT from their diagram in (c).}
+
+\textbf{(e)} $A' \cup B$ is every region except $A$ only:
+$12 - 4$ \hfill \textbf{M1}
+
+$= 8$ \hfill \textbf{A1}
+
+\emph{Accept counting the elements $1, 3, 5, 7, 8, 9, 10, 11$. Accept
+$n(A') + n(B) - n(A' \cap B) = 6 + 6 - 4$. Wrong method:
+$n(A') + n(B) = 12$ counts $A' \cap B$ twice: M0A0. FT from (c).}
+
+\newpage
+
+%--- Problem 2: Set and probability formulas in n( ) notation [15 marks] ---
+\item[2.] [Maximum mark: 15]
+
+\textbf{(a)} $n(N \cup S) = n(U) - n\big((N \cup S)'\big) = 200 - 32$ \hfill \textbf{M1}
+
+$= 168$ \hfill \textbf{A1}
+
+\textbf{(b)} $n(N \cup S) = n(N) + n(S) - n(N \cap S)$
+
+$168 = 118 + 85 - n(N \cap S)$ \hfill \textbf{M1}
+
+$n(N \cap S) = 35$ \hfill \textbf{A1}
+
+\emph{FT from (a). Accept $118 + 85 + 32 - 200 = 35$.}
+
+\noindent
+\begin{minipage}[t]{0.55\linewidth}
+\vspace{0pt}
+\textbf{(c)}
+
+\smallskip
+$83$ and $50$ in the ``one service only'' regions \hfill \textbf{A1}
+
+$35$ in the overlap and $32$ outside the circles \hfill \textbf{A1}
+
+\emph{FT from (b). Common error: $118$ and $85$ written in the ``only''
+regions: A0 for those regions.}
+\end{minipage}%
+\begin{minipage}[t]{0.45\linewidth}
+\vspace{0pt}
+\begin{flushright}
+\begin{venndiagram2sets}[labelA=$N$, labelB=$S$, labelOnlyA={$83$},
+  labelAB={$35$}, labelOnlyB={$50$}, labelNotAB={$32$},
+  tikzoptions={scale=0.9}]
+\end{venndiagram2sets}
+\end{flushright}
+\end{minipage}
+
+\textbf{(d)} (i) $n(N \cap S') = 83$ \qquad (ii) $n(N') = 200 - 118 = 82$ \hfill \textbf{A1A1}
+
+\emph{(ii) is the counting form of $\mathrm{P}(N) + \mathrm{P}(N') = 1$.
+Accept $50 + 32$. Wrong method: $50$ ($S$ only) leaves out the households
+with neither service: A0. FT from (c).}
+
+\textbf{(e)} (i) $\mathrm{P}(S') = 1 - \dfrac{85}{200} = \dfrac{115}{200}
+= \dfrac{23}{40}$ \ $(0.575)$ \hfill \textbf{A1}
+
+(ii) $\mathrm{P}(N \mid S) = \dfrac{n(N \cap S)}{n(S)} = \dfrac{35}{85}$
+\hfill \textbf{M1}
+
+$= \dfrac{7}{17}$ \ $(0.412)$ \hfill \textbf{A1}
+
+\emph{Accept $\dfrac{0.175}{0.425}$. Wrong methods: $\dfrac{35}{118}$ is
+$\mathrm{P}(S \mid N)$ (M0A0); $\dfrac{35}{200}$ is
+$\mathrm{P}(N \cap S)$ (M0A0). FT from (b).}
+
+\textbf{(f)} $\mathrm{P}(N) \times \mathrm{P}(S) = \frac{118}{200} \times \frac{85}{200}$ \hfill \textbf{M1}
+
+$= 0.251$ \ $(0.25075)$, \quad $\mathrm{P}(N \cap S) = \frac{35}{200} = 0.175$ \hfill \textbf{A1}
+
+$0.251 \ne 0.175$, so $N$ and $S$ are not independent \hfill \textbf{R1}
+
+\emph{Accept $\mathrm{P}(N \mid S) = 0.412 \ne \mathrm{P}(N) = 0.59$, so
+not independent. The R1 needs the comparison of two values, not only the
+conclusion. FT from (b).}
+
+\textbf{(g)} $n(N \cap S) = 35 \ne 0$: some households pay for both
+services \hfill \textbf{R1}
+
+\emph{Accept $\mathrm{P}(N \cap S) \ne 0$, or
+$\mathrm{P}(N) + \mathrm{P}(S) = 1.015 > 1$, or
+$n(N \cup S) = 168 \ne n(N) + n(S) = 203$.}
+
+\newpage
+
+%--- Problem 3: Lines on a grid [14 marks] ---
+\item[3.] [Maximum mark: 14]
+
+\textbf{(a)} $m = \dfrac{-3 - 9}{4 - (-4)} = \dfrac{-12}{8}$ \hfill \textbf{M1}
+
+$= -\dfrac{3}{2}$ \hfill \textbf{A1}
+
+\textbf{(b)} $y - 9 = -\dfrac{3}{2}(x + 4)$ \hfill \textbf{M1}
+
+$3x + 2y - 6 = 0$ \hfill \textbf{A1}
+
+\emph{Accept any integer multiple, e.g.\ $-3x - 2y + 6 = 0$. Accept
+$y + 3 = -\frac{3}{2}(x - 4)$ for the M1. A0 for $y = -\frac{3}{2}x + 3$
+alone (not in the required form). FT from (a).}
+
+\textbf{(c)} $x$-intercept $2$, \quad $y$-intercept $3$ \hfill \textbf{A1A1}
+
+\emph{Accept $(2, 0)$ and $(0, 3)$. Accept values read from the grid. FT
+from (b).}
+
+\textbf{(d)} $m_{2} = \dfrac{2}{3}$ \hfill \textbf{A1}
+
+$y - 8 = \dfrac{2}{3}(x - 1)$ \hfill \textbf{M1A1}
+
+\emph{Accept $y = \frac{2}{3}x + \frac{22}{3}$ or $2x - 3y + 22 = 0$. M1
+for substituting $C$ into a line with their perpendicular gradient. Wrong
+methods: gradient $\frac{3}{2}$ ($-m$) or $-\frac{2}{3}$ ($\frac{1}{m}$):
+A0, then M1A0. FT from (a).}
+
+\textbf{(e)} $3x + 2y = 6$ and $2x - 3y = -22$; \
+$9x + 6y = 18$, \ $4x - 6y = -44$ \hfill \textbf{M1}
+
+$13x = -26$
+
+$D(-2, 6)$ \hfill \textbf{A1A1}
+
+\emph{M1 for any valid method of solving the two equations together:
+elimination, substitution, equating $y$, or a GDC. Accept $x = -2$,
+$y = 6$. FT from (b) and (d).}
+
+\textbf{(f)} $y - 8 = -\dfrac{3}{2}(x - 1)$ \hfill \textbf{M1}
+
+$y = -\dfrac{3}{2}x + \dfrac{19}{2}$ \hfill \textbf{A1}
+
+\emph{Accept $3x + 2y - 19 = 0$, or the unsimplified point-gradient form
+for both marks. Wrong method: gradient $\frac{2}{3}$ (the perpendicular
+gradient again): M0A0. FT from (a).}
+
+\newpage
+
+%--- Problem 4: Surds and exponents [16 marks] ---
+\item[4.] [Maximum mark: 16]
+
+\textbf{(a)} $4\sqrt{3} + 5\sqrt{3} - 3\sqrt{3}$ \hfill \textbf{M1}
+
+$= 6\sqrt{3}$ \hfill \textbf{A1}
+
+\emph{M1 for at least two of the three surds written as multiples of
+$\sqrt{3}$. Wrong method: $\sqrt{48 + 75 - 27} = \sqrt{96}$: M0A0.}
+
+\textbf{(b)} $\dfrac{8}{3 - \sqrt{5}} \times \dfrac{3 + \sqrt{5}}{3 + \sqrt{5}}
+= \dfrac{8\left(3 + \sqrt{5}\right)}{9 - 5}$ \hfill \textbf{M1}
+
+$= \dfrac{8\left(3 + \sqrt{5}\right)}{4}$ \hfill \textbf{A1}
+
+$= 6 + 2\sqrt{5}$ \hfill \textbf{A1}
+
+\emph{Wrong methods: multiplying by $\frac{3 - \sqrt{5}}{3 - \sqrt{5}}$
+(M0A0A0); denominator $9 + 5 = 14$ (M1A0A0).}
+
+\textbf{(c)} $\left(2x^{3}y^{-2}\right)^{3} = 8x^{9}y^{-6}$ \hfill \textbf{M1}
+
+$\dfrac{8x^{9}y^{-6}}{4x^{-1}y} = 2x^{10}y^{-7}$ \hfill \textbf{A1}
+
+$= \dfrac{2x^{10}}{y^{7}}$ \hfill \textbf{A1}
+
+\emph{M1 for cubing each factor, including $2^{3} = 8$. Second A1 for the
+answer with positive exponents only. Wrong methods: $(x^{3})^{3} = x^{6}$;
+$2^{3} = 6$; $x^{9} \div x^{-1} = x^{8}$.}
+
+\textbf{(d)} $2^{\frac{1}{2}} \times 2^{2x} = 2^{3(x - 1)}$ \hfill \textbf{M1}
+
+$\dfrac{1}{2} + 2x = 3x - 3$ \hfill \textbf{M1}
+
+$x = \dfrac{7}{2}$ \hfill \textbf{A1}
+
+\emph{First M1 for all three factors as powers of $2$. Second M1 for
+equating exponents, with the exponents of the product added. Accept
+$x = 3.5$. Wrong methods: leaving out $\sqrt{2}$ gives $x = 3$
+(M0M1A0); $\sqrt{2} = 2^{2}$ gives $x = 5$ (M0M1A0).}
+
+\textbf{(e)} $3^{2x} = u^{2}$, \quad $3^{x + 2} = 9u$ \hfill \textbf{M1}
+
+$u^{2} - 90u + 729 = 0$ \hfill \textbf{A1}
+
+$(u - 9)(u - 81) = 0$, \quad $u = 9$ or $u = 81$ \hfill \textbf{A1}
+
+$3^{x} = 9$, \ $x = 2$; \quad $3^{x} = 81$, \ $x = 4$ \hfill \textbf{A1A1}
+
+\emph{GDC or quadratic formula accepted for the $u$ values. Wrong methods:
+$3^{x + 2} = u + 9$ or $u^{2}$ (M0, then FT only if they solve their
+quadratic); giving $u = 9, 81$ as the final answers (A0A0 for the $x$
+values); solving $3^{x} = 9$ as $3x = 9$ (A0 for that value).}
+
+\end{enumerate}
+\end{document}
