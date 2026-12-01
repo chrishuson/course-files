@@ -350,8 +350,8 @@
         "expected": {
           "answer": "y - 8 = -(3/2)(x - 1)"
         },
-        "tolerance": "Accept y = -(3/2)x + 19/2 or 3x + 2y - 19 = 0, in any form.",
-        "notes": "M1 for gradient -3/2 used with C. A1 for a correct equation. Wrong method: gradient 2/3: M0A0.",
+        "tolerance": "No form is specified: accept any correct equation, e.g. y - 8 = -(3/2)(x - 1), y = -(3/2)x + 19/2, 3x + 2y - 19 = 0 or 3x + 2y = 19.",
+        "notes": "M1 for gradient -3/2 used with C(1, 8), in point-gradient form or by substituting into y = mx + c. A1 for a correct equation in any form. Wrong method: gradient 2/3: M0A0.",
         "follow_through": "FT from (a)."
       }
     ]
