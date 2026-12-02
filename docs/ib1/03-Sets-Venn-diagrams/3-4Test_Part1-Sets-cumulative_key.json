@@ -1,0 +1,539 @@
+[
+  {
+    "problem_number": 1,
+    "topic_codes": [
+      "4.5"
+    ],
+    "total_marks": 6,
+    "answer_box_top_frac": 0.339,
+    "source": "Original. Number sets true/false (i) -5 in N, (ii) 0.75 in Q, (iii) sqrt7 in Q, (iv) N subset Z; list {x in Z | -3 < x <= 2}; primes less than 12; 9 in P or not. Parallel of 3-1CW P1-P3.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 2,
+        "mark_codes": [
+          "A1",
+          "A1"
+        ],
+        "description": "True or false: (i) -5 in N, (ii) 0.75 in Q, (iii) sqrt7 in Q, (iv) N subset Z.",
+        "expected": {
+          "i": "False",
+          "ii": "True",
+          "iii": "False",
+          "iv": "True"
+        },
+        "tolerance": "All four required for A2.",
+        "notes": "A2 for all four correct; A1 for three correct; A0 otherwise."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "A1",
+          "A1"
+        ],
+        "description": "List the elements of A = {x in Z | -3 < x <= 2} and write down n(A).",
+        "expected": {
+          "A": [
+            -2,
+            -1,
+            0,
+            1,
+            2
+          ],
+          "n": 5
+        },
+        "tolerance": "Set braces optional; order does not matter.",
+        "notes": "A1 for the set, A1 for n(A). Wrong method: including -3 (strict inequality): A0A1 (FT for n).",
+        "follow_through": "FT for n(A) from their list."
+      },
+      {
+        "label": "c",
+        "marks": 1,
+        "mark_codes": [
+          "A1"
+        ],
+        "description": "List the primes less than 12.",
+        "expected": {
+          "answer": [
+            2,
+            3,
+            5,
+            7,
+            11
+          ]
+        },
+        "tolerance": "Set braces optional; order does not matter.",
+        "notes": "A1 for the complete list. Common error: including 1 or an odd composite number: A0."
+      },
+      {
+        "label": "d",
+        "marks": 1,
+        "mark_codes": [
+          "A1"
+        ],
+        "description": "Write 9 in P or 9 not in P.",
+        "expected": {
+          "answer": "9 not in P"
+        },
+        "tolerance": "Reason not required.",
+        "notes": "A1 for the correct statement with the notin symbol."
+      }
+    ]
+  },
+  {
+    "problem_number": 2,
+    "topic_codes": [
+      "4.5"
+    ],
+    "total_marks": 6,
+    "answer_box_top_frac": 0.125,
+    "source": "Original. Shade four regions on large printed diagrams; write expressions for two shaded two-set regions. Versions a and b use the same regions in a different order. Answered on the printed diagram(s) above the answer box, so answer_box_top_frac is set by hand to the top of the problem. Detector picked a printed Venn rectangle or found none; set to 0.125, just above the problem label.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 4,
+        "mark_codes": [
+          "A1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "description": "Shade (i)-(iv): (i) A n B, (ii) A u B, (iii) B', (iv) A n B n C.",
+        "expected": {
+          "i": "A n B",
+          "ii": "A u B",
+          "iii": "B'",
+          "iv": "A n B n C"
+        },
+        "tolerance": "Exact regions only.",
+        "notes": "A1 for each diagram with exactly the right regions shaded. Common errors: A u B with only the overlap shaded; B' with B shaded; A n B n C with all of A n B shaded."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "A1",
+          "A1"
+        ],
+        "description": "Write an expression for each shaded region: (i) A only (A without the overlap), (ii) outside both circles.",
+        "expected": {
+          "i": "A n B'",
+          "ii": "(A u B)'"
+        },
+        "tolerance": "Accept equivalents: A n B' as A \\ B or A - B; (A u B)' as A' n B'.",
+        "notes": "A1 for each."
+      }
+    ]
+  },
+  {
+    "problem_number": 3,
+    "topic_codes": [
+      "4.5"
+    ],
+    "total_marks": 5,
+    "answer_box_top_frac": 0.125,
+    "source": "Original. U = {1, ..., 12}, A = even numbers, B = multiples of 3: place the elements; list A n B, A u B, A'. Answered on the printed diagram(s) above the answer box, so answer_box_top_frac is set by hand to the top of the problem. Detector picked a printed Venn rectangle or found none; set to 0.125, just above the problem label.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 2,
+        "mark_codes": [
+          "A1",
+          "A1"
+        ],
+        "description": "Write each element of U in the correct region; A = even numbers, B = multiples of 3.",
+        "expected": {
+          "A_only": [
+            2,
+            4,
+            8,
+            10
+          ],
+          "A_and_B": [
+            6,
+            12
+          ],
+          "B_only": [
+            3,
+            9
+          ],
+          "neither": [
+            1,
+            5,
+            7,
+            11
+          ]
+        },
+        "tolerance": "All twelve elements placed.",
+        "notes": "A2 for all twelve correct; A1 for one or two misplaced or missing. Common error: the elements in neither set left out."
+      },
+      {
+        "label": "b",
+        "marks": 3,
+        "mark_codes": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "description": "List (i) A n B, (ii) A u B, (iii) A'.",
+        "expected": {
+          "i": [
+            6,
+            12
+          ],
+          "ii": [
+            2,
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            12
+          ],
+          "iii": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11
+          ]
+        },
+        "tolerance": "Set braces optional; order does not matter.",
+        "notes": "A1 for each correct set.",
+        "follow_through": "FT from their diagram in (a)."
+      }
+    ]
+  },
+  {
+    "problem_number": 4,
+    "topic_codes": [
+      "4.5"
+    ],
+    "total_marks": 5,
+    "answer_box_top_frac": 0.125,
+    "source": "Original. Two-set survey, 40 students: 23 football (F), 14 tennis (T), 6 both; counting language, no probability. Answered on the printed diagram(s) above the answer box, so answer_box_top_frac is set by hand to the top of the problem. Detector picked a printed Venn rectangle or found none; set to 0.125, just above the problem label.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 3,
+        "mark_codes": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "description": "Complete the Venn diagram with the number in each region.",
+        "expected": {
+          "F_only": 17,
+          "both": 6,
+          "T_only": 8,
+          "neither": 9
+        },
+        "tolerance": "Diagram values only.",
+        "notes": "A1 for the overlap; A1 for both one-sport regions; A1 for neither (FT). Wrong methods: 23 and 14 in the one-sport regions: A1A0A0; neither = 40 - 23 - 14 = 3: A0 for that region."
+      },
+      {
+        "label": "b",
+        "marks": 1,
+        "mark_codes": [
+          "A1"
+        ],
+        "description": "Find the number of students who play tennis but not football.",
+        "expected": {
+          "answer": 8
+        },
+        "tolerance": "Accept 8 only (or FT).",
+        "notes": "Wrong method: 14 (the whole set): A0.",
+        "follow_through": "FT from (a)."
+      },
+      {
+        "label": "c",
+        "marks": 1,
+        "mark_codes": [
+          "A1"
+        ],
+        "description": "Find the number of students who play neither sport.",
+        "expected": {
+          "answer": 9
+        },
+        "tolerance": "Accept 9 only (or FT).",
+        "notes": "A1.",
+        "follow_through": "FT from (a)."
+      }
+    ]
+  },
+  {
+    "problem_number": 5,
+    "topic_codes": [
+      "1.2",
+      "1.3"
+    ],
+    "total_marks": 7,
+    "answer_box_top_frac": 0.362,
+    "source": "Original. Arithmetic 5, 9, 13, 17, ...: d, u_n, S_20; geometric 48, 24, 12, ...: r, S_8 (finite sum; no sum to infinity in Part 1).",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 1,
+        "mark_codes": [
+          "A1"
+        ],
+        "description": "Write down d.",
+        "expected": {
+          "answer": 4
+        },
+        "tolerance": "Exact.",
+        "notes": "A1."
+      },
+      {
+        "label": "b",
+        "marks": 1,
+        "mark_codes": [
+          "A1"
+        ],
+        "description": "Find u_n.",
+        "expected": {
+          "answer": "4n + 1"
+        },
+        "tolerance": "Accept the unsimplified form.",
+        "notes": "A1."
+      },
+      {
+        "label": "c",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Find S_20.",
+        "expected": {
+          "answer": 860
+        },
+        "tolerance": "Accept 860 only (or FT).",
+        "notes": "M1 for 20/2 (2(5) + 19(4)) or u20 = 81 and 10(5 + 81). A1.",
+        "follow_through": "FT from (a)."
+      },
+      {
+        "label": "d",
+        "marks": 1,
+        "mark_codes": [
+          "A1"
+        ],
+        "description": "Write down r.",
+        "expected": {
+          "answer": "1/2"
+        },
+        "tolerance": "Accept the decimal.",
+        "notes": "A1."
+      },
+      {
+        "label": "e",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Find S_8.",
+        "expected": {
+          "answer": "95.625"
+        },
+        "tolerance": "Accept 765/8, 95.6.",
+        "notes": "M1 for u1, r and n = 8 in the geometric series formula, or adding eight terms. Wrong methods: the sum to infinity 96: M0A0; u_8 only: M0A0.",
+        "follow_through": "FT from (d)."
+      }
+    ]
+  },
+  {
+    "problem_number": 6,
+    "topic_codes": [
+      "1.4"
+    ],
+    "total_marks": 5,
+    "answer_box_top_frac": 0.318,
+    "source": "Original. Marco, 2000 euros at 4% per year compounding annually, then compounded monthly; 5 years; no solving for time.",
+    "parts": [
+      {
+        "label": "a_i",
+        "marks": 1,
+        "mark_codes": [
+          "A1"
+        ],
+        "description": "Find the interest in the first year.",
+        "expected": {
+          "answer": 80
+        },
+        "tolerance": "Exact.",
+        "notes": "A1."
+      },
+      {
+        "label": "a_ii",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Find the value after 5 years, compounding annually.",
+        "expected": {
+          "answer": "2433.31",
+          "full": "2433.3058..."
+        },
+        "tolerance": "Accept 2 d.p. or 3 s.f.",
+        "notes": "M1 for the compound interest formula with n = 5 or a TVM entry. Wrong method: simple interest 2400: M0A0."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Find the value after 5 years, compounded monthly.",
+        "expected": {
+          "answer": "2441.99",
+          "full": "2441.9931..."
+        },
+        "tolerance": "Accept 2 d.p. or 3 s.f.",
+        "notes": "M1 for rate 4/1200 per month over 60 months, or TVM with N = 60, P/Y = C/Y = 12. Wrong method: the annual rate with 60 periods: M0A0."
+      }
+    ]
+  },
+  {
+    "problem_number": 7,
+    "topic_codes": [
+      "2.1"
+    ],
+    "total_marks": 6,
+    "answer_box_top_frac": 0.307,
+    "source": "Original. Line through A(1, 3), B(4, 9): gradient, y = mx + c, perpendicular gradient, whether (10, 21) lies on L.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Find the gradient of L.",
+        "expected": {
+          "answer": "2"
+        },
+        "tolerance": "Exact.",
+        "notes": "M1 for rise over run. Wrong method: run over rise: M0A0."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Find the equation in the form y = mx + c.",
+        "expected": {
+          "answer": "y = 2x + 1"
+        },
+        "tolerance": "Final answer must be in the form y = mx + c.",
+        "notes": "M1 for using their gradient with either point.",
+        "follow_through": "FT from (a)."
+      },
+      {
+        "label": "c",
+        "marks": 1,
+        "mark_codes": [
+          "A1"
+        ],
+        "description": "Write down the gradient of a perpendicular line.",
+        "expected": {
+          "answer": "-1/2"
+        },
+        "tolerance": "Exact.",
+        "notes": "Wrong methods: negative only or reciprocal only: A0.",
+        "follow_through": "FT from (a)."
+      },
+      {
+        "label": "d",
+        "marks": 1,
+        "mark_codes": [
+          "A1"
+        ],
+        "description": "Determine whether (10, 21) lies on L.",
+        "expected": {
+          "answer": "yes: 2(10) + 1 = 21"
+        },
+        "tolerance": "Substitution must be seen.",
+        "notes": "A1 for the conclusion with the substitution.",
+        "follow_through": "FT from (b)."
+      }
+    ]
+  },
+  {
+    "problem_number": 8,
+    "topic_codes": [
+      "1.5",
+      "1.7",
+      "1.1"
+    ],
+    "total_marks": 8,
+    "answer_box_top_frac": 0.369,
+    "source": "Original. Surd sum; power of a power; same-base equation; 2 x 2 system.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Write the surd sum in the form k sqrt n.",
+        "expected": {
+          "answer": "sqrt12 + sqrt27 = 5 sqrt3 (k = 5)"
+        },
+        "tolerance": "Exact.",
+        "notes": "M1 for simplifying either surd."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Simplify (3x^2)^3 / x^4.",
+        "expected": {
+          "answer": "27x^2"
+        },
+        "tolerance": "Exact.",
+        "notes": "M1 for the numerator expanded correctly. Wrong methods: 3x^2 (3 not cubed): M0A0; 27x^10 (exponents added): M1A0."
+      },
+      {
+        "label": "c",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Solve 2^(x+1) = 32.",
+        "expected": {
+          "answer": 4
+        },
+        "tolerance": "Exact.",
+        "notes": "M1 for writing both sides with the same base. Wrong method: x = 5 (exponent equated to x): M1A0."
+      },
+      {
+        "label": "d",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Solve the system x + y = 10, x - y = 4.",
+        "expected": {
+          "answer": "x = 7, y = 3"
+        },
+        "tolerance": "Both values needed for A1.",
+        "notes": "M1 for eliminating a variable or substituting. GDC answer with no working: M0A1."
+      }
+    ]
+  }
+]

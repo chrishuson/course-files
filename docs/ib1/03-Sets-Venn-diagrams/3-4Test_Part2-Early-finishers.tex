@@ -1,0 +1,56 @@
+\documentclass[12pt, twoside]{article}
+\input{../preamble}
+
+\fancyhead[RO]{\fbox{\begin{minipage}{6cm}\footnotesize Nickname:\\[0.5cm]\end{minipage}}}
+\fancyhead[LE]{\fbox{\begin{minipage}{6cm}\footnotesize Nickname:\\[0.5cm]\end{minipage}}}
+\fancyfoot[C]{\thepage}
+
+\begin{document}
+\fancyhead[LO]{La Scuola d'Italia / Dr.\ Huson / IB Math 11 (a) \\* 7 December 2026}
+\subsubsection*{3.4 Test, Part 2: Early Finishers}
+
+\begin{enumerate}[itemsep=0.15cm]
+
+%--- Problem 1: Percentages, news online (55%) and in print (30%), 20% neither: both = 5%; exactly one = 75%; percentage of print readers who also read online = 16.7% [6 marks] ---
+%--- Source: Original (AA SL 4.5-4.6); harder parallel of 3-3PQ_Cumulative-review P2 with percentages in place of counts; percentage language, no probability (Chris, 2026-12-02) ---
+\item[1.] [Maximum mark: 6]
+
+In a survey of adults, $55\%$ read the news online ($O$), $30\%$ read a
+printed newspaper ($P$) and $20\%$ do neither.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Draw a Venn diagram, and find the percentage of adults who read the
+  news both online and in print. \hfill [2]
+  \item Find the percentage of adults who use exactly one of the two. \hfill [2]
+  \item Of the adults who read a printed newspaper, find the percentage who
+  also read the news online. \hfill [2]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,15.4);
+  \foreach \y in {1,2,...,15} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 2: 3 x 3 system by elimination; solution (3, -1, 2); eliminate z with eq2 + 3 eq1 and eq3 + 2 eq1 [6 marks] ---
+%--- Source: Original (systems of linear equations); harder than 3-4Test_Early-finishers (2026-12-01 draft) P2, easier than 2-6Q_Lines-exponents-radicals (b) P2 ---
+\item[2.] [Maximum mark: 6]
+
+Solve the following system of equations by elimination. Show your working.
+Do not use the equation solver on your calculator. \hfill [6]
+\[
+\begin{aligned}
+2x + 3y - z &= 1 \\
+x - 2y + 3z &= 11 \\
+4x + y + 2z &= 15
+\end{aligned}
+\]
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,17.3);
+  \foreach \y in {1,2,...,16} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\end{enumerate}
+\end{document}

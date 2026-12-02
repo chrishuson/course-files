@@ -1,0 +1,87 @@
+\documentclass[12pt, twoside]{article}
+\input{../preamble}
+
+\fancyhead[LE]{\thepage}
+\fancyhead[RO]{Markscheme}
+\fancyhead[LO]{La Scuola d'Italia / Dr.\ Huson / IB Math 11 \\* 2 December 2026}
+
+\begin{document}
+\subsubsection*{3.4 Test, Part 1: Early Finishers --- Markscheme}
+
+\emph{Total: 16 marks.}
+
+\begin{enumerate}[itemsep=0.2cm]
+
+%--- Problem 1 [8 marks] ---
+\item[1.] [Maximum mark: 8]
+
+\textbf{(a)} $A = \{2, 4, \dots, 20\}$, \ $B = \{3, 6, 9, 12, 15, 18\}$, \
+$C = \{5, 10, 15, 20\}$
+
+\smallskip
+\begin{tabular}{ll}
+$A$ only: $2, 4, 8, 14, 16$ & $A \cap B$ only: $6, 12, 18$ \\
+$B$ only: $3, 9$ & $A \cap C$ only: $10, 20$ \\
+$C$ only: $5$ & $B \cap C$ only: $15$ \\
+centre $A \cap B \cap C$: empty & outside: $1, 7, 11, 13, 17, 19$
+\end{tabular}
+\hfill \textbf{A3}
+
+\emph{A3 for all twenty elements correct; A2 for one or two misplaced or
+missing; A1 for three or four. The centre is empty: the smallest multiple of
+$2$, $3$ and $5$ is $30$. Common errors: $15$ in $C$ only or $B$ only; $1$
+left out.}
+
+\textbf{(b)} (i) $A \cap B \cap C' = \{6, 12, 18\}$ \hfill \textbf{A1}
+
+(ii) $(A \cup B \cup C)' = \{1, 7, 11, 13, 17, 19\}$ \hfill \textbf{A1}
+
+\emph{FT from (a). Set braces optional; order does not matter.}
+
+\textbf{(c)} $n(A \cup B) = 10 + 6 - 3$ \hfill \textbf{M1}
+
+$= 13$ \hfill \textbf{A1}
+
+\emph{M1 for substituting $n(A) = 10$, $n(B) = 6$ and $n(A \cap B) = 3$.
+Wrong method: $10 + 6 = 16$, the overlap counted twice: M0A0.}
+
+\textbf{(d)} $\dfrac{n(A \cap C)}{n(A)} = \dfrac{2}{10} = \dfrac{1}{5}$
+\hfill \textbf{A1}
+
+\emph{Accept $0.2$. Wrong methods: $\frac{2}{20}$ (out of all of $U$) or
+$\frac{2}{4}$ (out of $C$): A0.}
+
+\newpage
+
+%--- Problem 2 [8 marks] ---
+\item[2.] [Maximum mark: 8]
+
+\textbf{(a)} $u_{1}r = 12$, \ $u_{1}r^{4} = 1.5$, \quad
+$r^{3} = \dfrac{1.5}{12} = \dfrac{1}{8}$ \hfill \textbf{M1}
+
+$r = \dfrac{1}{2}$ \hfill \textbf{A1}
+
+\emph{M1 for dividing the two equations. Wrong method: $r = \frac{1}{8}$
+(the cube root not taken): M1A0.}
+
+\textbf{(b)} $u_{1} = \dfrac{12}{r} = 24$ \hfill \textbf{A1}
+
+\emph{FT from (a).}
+
+\textbf{(c)} $S_{\infty} = \dfrac{24}{1 - \frac{1}{2}} = 48$ \hfill \textbf{M1A1}
+
+\emph{FT from (a) and (b), provided $|r| < 1$.}
+
+\textbf{(d)} $S_{6} = \dfrac{24\left(1 - \left(\frac{1}{2}\right)^{6}\right)}{1 - \frac{1}{2}}
+= 47.25$ \hfill \textbf{M1A1}
+
+\emph{Accept $\frac{189}{4}$ or $47.3$. FT from (a) and (b).}
+
+\textbf{(e)} $S_{n} = 48\left(1 - \left(\frac{1}{2}\right)^{n}\right)$ and
+$\left(\frac{1}{2}\right)^{n} > 0$, so $S_{n} < 48$ for every $n$. \hfill \textbf{R1}
+
+\emph{Accept: the terms left out after $u_{n}$ are positive, so
+$S_{n} < S_{\infty}$.}
+
+\end{enumerate}
+\end{document}
