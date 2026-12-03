@@ -1,0 +1,322 @@
+\documentclass[12pt, twoside]{article}
+\input{../../ib2/preamble}
+
+\fancyhead[LO]{La Scuola d'Italia / Dr.\ Huson / IB Math 12 HL \\* 5 December 2026}
+\fancyhead[RO]{\fbox{\begin{minipage}{6cm}\footnotesize Nickname:\\[0.5cm]\end{minipage}}}
+\fancyfoot[C]{\thepage}
+
+\begin{document}
+\subsubsection*{Practice Exam 2: Paper 1 (no calculator)}
+
+\noindent\emph{Take-home, Saturday. 2 hours, plus 5 minutes' reading time.
+110 marks. Formula booklet allowed; no calculator, notes or other help.}
+
+\begin{itemize}[itemsep=0cm, topsep=0.1cm]
+  \item \textbf{Section A} (questions 1--10, 57 marks): answer every question
+  in the box below it.
+  \item \textbf{Section B} (questions 11--13, 53 marks): start in the box;
+  continue on lined paper, labelled with the question number.
+  \item Full marks are not necessarily awarded for a correct answer with no
+  working. Give exact answers.
+\end{itemize}
+
+\medskip
+\noindent\textbf{Section A}
+
+\begin{enumerate}[itemsep=0.15cm]
+
+%--- Problem 1: Constant term of (2x - 1/x^2)^6 = 240 [5 marks] ---
+%--- Source: Original (AA SL 1.9 binomial theorem); in the style of AA HL P1 Section A binomial items ---
+\item[1.] [Maximum mark: 5]
+
+Find the term independent of $x$ in the expansion of
+$\left(2x - \dfrac{1}{x^{2}}\right)^{6}$.
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,12.6);
+  \foreach \y in {1,2,...,12} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 2: 4 boys, 3 girls in a row: all arrangements 5040; girls together 720; no two girls next to each other 1440 [5 marks] ---
+%--- Source: Original (AA HL 1.10 counting principles) ---
+\item[2.] [Maximum mark: 5]
+
+Four boys and three girls stand in a row for a photograph.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Find the number of different arrangements of the seven people.
+  \hfill [1]
+  \item Find the number of arrangements in which the three girls stand
+  together. \hfill [2]
+  \item Find the number of arrangements in which no two girls are
+  adjacent. \hfill [2]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,16.4);
+  \foreach \y in {1,2,...,16} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 3: Continuous random variable, f(x) = kx^2 on [0, 3]: k = 1/9; E(X) = 9/4; median 3/cuberoot 2 [6 marks] ---
+%--- Source: Original (AA HL 4.14 continuous random variables) ---
+\item[3.] [Maximum mark: 6]
+
+A continuous random variable $X$ has probability density function
+\[
+f(x) = \begin{cases} kx^{2}, & 0 \le x \le 3 \\ 0, & \text{otherwise.} \end{cases}
+\]
+
+\vspace{-0.3cm}
+\begin{enumerate}[itemsep=0.1cm]
+  \item Find the value of $k$. \hfill [2]
+  \item Find $\mathrm{E}(X)$. \hfill [2]
+  \item Find the median of $X$. \hfill [2]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,15.4);
+  \foreach \y in {1,2,...,15} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 4: Medical test, 2% prevalence, 95% true positive, 10% false positive: P(positive) = 0.117; P(disease | positive) = 19/117 [5 marks] ---
+%--- Source: Original (AA HL 4.13 Bayes' theorem, AA SL 4.6 tree diagrams) ---
+\item[4.] [Maximum mark: 5]
+
+In a large population, $2\%$ of people have a certain disease. A test for
+the disease gives a positive result for $95\%$ of people who have the
+disease, and for $10\%$ of people who do not have it. A person is chosen at
+random and tested.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Find the probability that the test result is positive. \hfill [2]
+  \item Given that the test result is positive, find the probability that
+  the person has the disease. Give your answer as a fraction. \hfill [3]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,16.2);
+  \foreach \y in {1,2,...,16} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 5: z = 1 + root 3 i: modulus-argument form 2e^(i pi/3); least n with z^n real and negative (n = 3, z^3 = -8); cube roots of z [7 marks] ---
+%--- Source: Original (AA HL 1.12-1.14 complex numbers, de Moivre, roots); parallel of ib_HL 12-5CW, 12-6Q ---
+\item[5.] [Maximum mark: 7]
+
+Let $z = 1 + \sqrt{3}\,\mathrm{i}$.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Write $z$ in the form $r\mathrm{e}^{\mathrm{i}\theta}$, where $r > 0$
+  and $-\pi < \theta \le \pi$. \hfill [2]
+  \item Find the smallest positive integer $n$ for which $z^{n}$ is a
+  negative real number, and write down the value of $z^{n}$. \hfill [2]
+  \item Solve the equation $w^{3} = z$, giving your answers in the form
+  $r\mathrm{e}^{\mathrm{i}\theta}$, where $r > 0$ and $-\pi < \theta \le \pi$.
+  \hfill [3]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,16.0);
+  \foreach \y in {1,2,...,15} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 6: Prove by induction that sum_{r=1}^{n} r * r! = (n + 1)! - 1 [7 marks] ---
+%--- Source: Original (AA HL 1.15 proof by induction) ---
+\item[6.] [Maximum mark: 7]
+
+Use mathematical induction to prove that
+\[
+\sum_{r=1}^{n} r \times r! = (n + 1)! - 1 \qquad \text{for all } n \in \mathbb{Z}^{+}.
+\]
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,17.4);
+  \foreach \y in {1,2,...,17} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 7: p(x) = 2x^3 + ax^2 + bx - 6, factor (x - 2), remainder -12 on division by (x + 1): a = -3, b = 1; one real root (discriminant of 2x^2 + x + 3 is -23) [6 marks] ---
+%--- Source: Original (AA HL 2.12 factor and remainder theorems) ---
+\item[7.] [Maximum mark: 6]
+
+The polynomial $p(x) = 2x^{3} + ax^{2} + bx - 6$, where $a, b \in \mathbb{R}$,
+has a factor $(x - 2)$. When $p(x)$ is divided by $(x + 1)$, the remainder
+is $-12$.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Find the value of $a$ and the value of $b$. \hfill [4]
+  \item Show that the equation $p(x) = 0$ has exactly one real root.
+  \hfill [2]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,16.4);
+  \foreach \y in {1,2,...,16} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 8: Implicit differentiation, x^2 + xy + y^2 = 7: dy/dx = -(2x + y)/(x + 2y); normal at (1, 2): 5x - 4y + 3 = 0 [6 marks] ---
+%--- Source: Original (AA HL 5.14 implicit differentiation) ---
+\item[8.] [Maximum mark: 6]
+
+A curve has equation $x^{2} + xy + y^{2} = 7$.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Find an expression for $\dfrac{\mathrm{d}y}{\mathrm{d}x}$ in terms
+  of $x$ and $y$. \hfill [3]
+  \item The point $P(1,\ 2)$ lies on the curve. Find the equation of the
+  normal to the curve at $P$. Give your answer in the form $ax + by + d = 0$,
+  where $a, b, d \in \mathbb{Z}$. \hfill [3]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,16.8);
+  \foreach \y in {1,2,...,16} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 9: Integration by parts, integral from 1 to e of x ln x = (e^2 + 1)/4 [4 marks] ---
+%--- Source: Original (AA HL 5.16 integration by parts) ---
+\item[9.] [Maximum mark: 4]
+
+Find the exact value of $\displaystyle\int_{1}^{\mathrm{e}} x\ln x \,\mathrm{d}x$.
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,18.0);
+  \foreach \y in {1,2,...,17} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 10: Show sin 2 theta / (1 + cos 2 theta) = tan theta; hence tan(pi/8) = root 2 - 1 [6 marks] ---
+%--- Source: Original (AA SL 3.6 double-angle identities; AA HL 3.10 compound angles) ---
+\item[10.] [Maximum mark: 6]
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Show that $\dfrac{\sin 2\theta}{1 + \cos 2\theta} = \tan\theta$, for
+  $\cos\theta \neq 0$. \hfill [3]
+  \item Hence show that $\tan\dfrac{\pi}{8} = \sqrt{2} - 1$. \hfill [3]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,16.0);
+  \foreach \y in {1,2,...,15} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\end{enumerate}
+
+\newpage
+
+\noindent\textbf{Section B}
+
+\smallskip
+\noindent\emph{Start each answer in the box. Continue on lined paper,
+labelled with the question number.}
+
+\begin{enumerate}[itemsep=0.15cm]
+
+%--- Problem 11: Vectors: A(1,0,2), B(3,1,0), C(0,2,1); AB x AC = (3,4,5); area 5 root 2/2; plane 3x + 4y + 5z = 13; line through D(5,2,8) normal to plane meets it at (2,-2,3); distance 5 root 2; tetrahedron volume 25/3 [17 marks] ---
+%--- Source: Original (AA HL 3.12-3.18 vectors, lines, planes); in the style of AA HL P1 Section B vector questions ---
+\item[11.] [Maximum mark: 17]
+
+The points $A$, $B$ and $C$ have coordinates $A(1,\ 0,\ 2)$,
+$B(3,\ 1,\ 0)$ and $C(0,\ 2,\ 1)$.
+
+\begin{enumerate}[itemsep=0.05cm]
+  \item Find $\overrightarrow{AB}$ and $\overrightarrow{AC}$. \hfill [2]
+  \item Find $\overrightarrow{AB} \times \overrightarrow{AC}$. \hfill [2]
+  \item Hence find the area of triangle $ABC$. \hfill [2]
+  \item Find the Cartesian equation of the plane $\Pi$ that contains $A$, $B$
+  and $C$. \hfill [2]
+\end{enumerate}
+
+The point $D$ has coordinates $(5,\ 2,\ 8)$. The line $L$ passes through $D$
+and is perpendicular to $\Pi$.
+
+\begin{enumerate}[itemsep=0.05cm]
+  \item[(e)] Write down a vector equation of $L$. \hfill [2]
+  \item[(f)] Find the coordinates of the point where $L$ meets $\Pi$.
+  \hfill [3]
+  \item[(g)] Hence find the shortest distance from $D$ to $\Pi$. \hfill [2]
+  \item[(h)] Find the volume of the tetrahedron $ABCD$. \hfill [2]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,9.6);
+  \foreach \y in {1,2,...,9} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 12: dy/dx + y tan x = cos x, y(0) = 2: integrating factor sec x; y = (x + 2) cos x; Maclaurin to x^3; limit -1; stationary points where tan x = 1/(x + 2); integral 0 to pi/2 = pi/2 + 1 [18 marks] ---
+%--- Source: Original (AA HL 5.18 integrating factor, 5.19 Maclaurin series, 5.13 limits, 5.16 integration by parts); extends ib_HL 5-4CW and 5-1Q ---
+\item[12.] [Maximum mark: 18]
+
+Consider the differential equation
+\[
+\frac{\mathrm{d}y}{\mathrm{d}x} + y\tan x = \cos x, \qquad
+-\frac{\pi}{2} < x < \frac{\pi}{2},
+\]
+where $y = 2$ when $x = 0$.
+
+\begin{enumerate}[itemsep=0.05cm]
+  \item Show that an integrating factor for this differential equation is
+  $\sec x$. \hfill [3]
+  \item Hence solve the differential equation, giving $y$ in terms of $x$.
+  \hfill [5]
+  \item Use the Maclaurin series for $\cos x$ to find the Maclaurin series
+  for $y$, up to and including the term in $x^{3}$. \hfill [3]
+  \item Hence find $\displaystyle\lim_{x \to 0} \frac{y - 2 - x}{x^{2}}$.
+  \hfill [2]
+  \item Show that the $x$-coordinate of any stationary point of the graph of
+  $y$ satisfies $\tan x = \dfrac{1}{x + 2}$. \hfill [2]
+  \item Find the exact value of $\displaystyle\int_{0}^{\pi/2} y \,\mathrm{d}x$.
+  \hfill [3]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,10.4);
+  \foreach \y in {1,2,...,10} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 13: f(x) = (4x + 4)/(x^2 + 2x - 3): partial fractions 2/(x - 1) + 2/(x + 3); asymptotes; f'(x) < 0; sketch; area from 2 to 4 = 2 ln(21/5); volume of revolution pi(304/105 + 2 ln(15/7)) [18 marks] ---
+%--- Source: Original (AA HL 1.11 partial fractions, 2.13 rational functions, 5.17 volumes of revolution); extends ib_HL 8-1CW ---
+\item[13.] [Maximum mark: 18]
+
+Let $f(x) = \dfrac{4x + 4}{x^{2} + 2x - 3}$, for $x \neq -3,\ x \neq 1$.
+
+\begin{enumerate}[itemsep=0.05cm]
+  \item Express $f(x)$ in partial fractions. \hfill [3]
+  \item Write down the equations of the asymptotes of the graph of
+  $y = f(x)$. \hfill [2]
+  \item Show that $f'(x) < 0$ for all $x$ in the domain of $f$. \hfill [3]
+  \item Sketch the graph of $y = f(x)$, showing the asymptotes and the
+  coordinates of any points where the graph meets the axes. \hfill [3]
+  \item Find the exact area of the region enclosed by the graph of $f$, the
+  $x$-axis and the lines $x = 2$ and $x = 4$. Give your answer in the form
+  $\ln k$, where $k \in \mathbb{Q}$. \hfill [3]
+  \item The region in part (e) is rotated through $2\pi$ about the $x$-axis.
+  Find the exact volume of the solid formed. \hfill [4]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,11.8);
+  \foreach \y in {1,2,...,11} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\end{enumerate}
+\end{document}

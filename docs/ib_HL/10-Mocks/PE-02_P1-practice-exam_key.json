@@ -1,0 +1,770 @@
+[
+  {
+    "problem_number": 1,
+    "topic_codes": [
+      "1.9"
+    ],
+    "total_marks": 5,
+    "answer_box_top_frac": 0.442,
+    "source": "Original. Constant term of (2x - 1/x^2)^6.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 5,
+        "mark_codes": [
+          "M1",
+          "M1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "description": "Find the term independent of x in (2x - 1/x^2)^6.",
+        "expected": {
+          "answer": 240
+        },
+        "tolerance": "Exact.",
+        "notes": "M1 general term; M1 power equation (6 - r) - 2r = 0; A1 r = 2; A1 15 x 16; A1 240. Wrong method r = 3: M1M0A0A0A0."
+      }
+    ]
+  },
+  {
+    "problem_number": 2,
+    "topic_codes": [
+      "1.10"
+    ],
+    "total_marks": 5,
+    "answer_box_top_frac": 0.276,
+    "source": "Original. 4 boys, 3 girls in a row.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 1,
+        "mark_codes": [
+          "A1"
+        ],
+        "description": "Number of arrangements.",
+        "expected": {
+          "answer": 5040
+        },
+        "tolerance": "Accept 7!.",
+        "notes": "A1."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Girls together.",
+        "expected": {
+          "answer": 720
+        },
+        "tolerance": "Accept 5! 3!.",
+        "notes": "M1 block method. Wrong method 5! = 120: M1A0."
+      },
+      {
+        "label": "c",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "No two girls adjacent.",
+        "expected": {
+          "answer": 1440
+        },
+        "tolerance": "Accept 4! x 5P3.",
+        "notes": "M1 gaps method. Wrong method 5040 - 720 = 4320: M0A0."
+      }
+    ]
+  },
+  {
+    "problem_number": 3,
+    "topic_codes": [
+      "4.14"
+    ],
+    "total_marks": 6,
+    "answer_box_top_frac": 0.338,
+    "source": "Original. pdf f(x) = kx^2 on [0, 3].",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Find k.",
+        "expected": {
+          "answer": "1/9"
+        },
+        "tolerance": "Exact.",
+        "notes": "M1 integral equals 1."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Find E(X).",
+        "expected": {
+          "answer": "9/4"
+        },
+        "tolerance": "Accept 2.25.",
+        "notes": "M1 integral of x f(x).",
+        "follow_through": "FT from (a)."
+      },
+      {
+        "label": "c",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Find the median.",
+        "expected": {
+          "answer": "3/cuberoot(2)"
+        },
+        "tolerance": "Accept cuberoot(13.5), 3 cuberoot(4)/2.",
+        "notes": "M1 integral to m equals 1/2. Wrong method 1.5: M0A0.",
+        "follow_through": "FT from (a)."
+      }
+    ]
+  },
+  {
+    "problem_number": 4,
+    "topic_codes": [
+      "4.6",
+      "4.13"
+    ],
+    "total_marks": 5,
+    "answer_box_top_frac": 0.3,
+    "source": "Original. Disease test: 2% prevalence, 95% sensitivity, 10% false positive.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "P(positive).",
+        "expected": {
+          "answer": 0.117
+        },
+        "tolerance": "Accept 117/1000.",
+        "notes": "M1 sum of two products."
+      },
+      {
+        "label": "b",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "P(disease | positive) as a fraction.",
+        "expected": {
+          "answer": "19/117"
+        },
+        "tolerance": "Accept 0.019/0.117 for M1A1; fraction for final A1.",
+        "notes": "Wrong methods 0.95 or 0.019: M0A0A0.",
+        "follow_through": "FT from (a)."
+      }
+    ]
+  },
+  {
+    "problem_number": 5,
+    "topic_codes": [
+      "1.12",
+      "1.13",
+      "1.14"
+    ],
+    "total_marks": 7,
+    "answer_box_top_frac": 0.313,
+    "source": "Original. z = 1 + root3 i: exponential form, z^n negative real, cube roots.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 2,
+        "mark_codes": [
+          "A1",
+          "A1"
+        ],
+        "description": "Write z as re^(i theta).",
+        "expected": {
+          "answer": "2e^(i pi/3)"
+        },
+        "tolerance": "Exact.",
+        "notes": "A1 modulus 2; A1 argument pi/3."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "A1",
+          "A1"
+        ],
+        "description": "Smallest n with z^n negative real, and z^n.",
+        "expected": {
+          "n": 3,
+          "value": -8
+        },
+        "tolerance": "Exact.",
+        "notes": "A1 each."
+      },
+      {
+        "label": "c",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Solve w^3 = z.",
+        "expected": {
+          "answer": "cuberoot2 e^(i pi/9), cuberoot2 e^(i 7pi/9), cuberoot2 e^(-i 5pi/9)"
+        },
+        "tolerance": "Arguments in (-pi, pi].",
+        "notes": "M1 de Moivre with 2k pi/3; A1 modulus cuberoot2; A1 three arguments in range (13pi/9 out of range: A0). Wrong method modulus 2: M1A0A1."
+      }
+    ]
+  },
+  {
+    "problem_number": 6,
+    "topic_codes": [
+      "1.15"
+    ],
+    "total_marks": 7,
+    "answer_box_top_frac": 0.261,
+    "source": "Original. Induction: sum r r! = (n+1)! - 1.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 7,
+        "mark_codes": [
+          "A1",
+          "M1",
+          "M1",
+          "A1",
+          "A1",
+          "A1",
+          "R1"
+        ],
+        "description": "Prove by induction.",
+        "expected": {
+          "answer": "Base case; assumption for n = k; add (k+1)(k+1)!; factorise (k+1)!(k+2); (k+2)! - 1; conclusion."
+        },
+        "tolerance": "Proof marks.",
+        "notes": "M1 assumption requires 'assume true for n = k'. R1 requires base case, inductive step and concluding statement."
+      }
+    ]
+  },
+  {
+    "problem_number": 7,
+    "topic_codes": [
+      "2.12"
+    ],
+    "total_marks": 6,
+    "answer_box_top_frac": 0.264,
+    "source": "Original. p(x) = 2x^3 + ax^2 + bx - 6, factor (x - 2), remainder -12 on division by (x + 1).",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 4,
+        "mark_codes": [
+          "M1",
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Find a and b.",
+        "expected": {
+          "a": -3,
+          "b": 1
+        },
+        "tolerance": "Exact.",
+        "notes": "M1 p(2) = 0; M1 p(-1) = -12. Wrong method p(1) = -12: M0 for that equation."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "R1"
+        ],
+        "description": "Show p(x) = 0 has exactly one real root.",
+        "expected": {
+          "answer": "(x - 2)(2x^2 + x + 3); discriminant -23 < 0"
+        },
+        "tolerance": "Any valid reasoning.",
+        "notes": "M1 factorisation; R1 discriminant argument.",
+        "follow_through": "FT from (a)."
+      }
+    ]
+  },
+  {
+    "problem_number": 8,
+    "topic_codes": [
+      "5.14"
+    ],
+    "total_marks": 6,
+    "answer_box_top_frac": 0.275,
+    "source": "Original. Implicit differentiation x^2 + xy + y^2 = 7; normal at (1, 2).",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "dy/dx in terms of x and y.",
+        "expected": {
+          "answer": "-(2x + y)/(x + 2y)"
+        },
+        "tolerance": "Equivalent forms.",
+        "notes": "M1 implicit with product rule; A1 four terms; A1 rearranged."
+      },
+      {
+        "label": "b",
+        "marks": 3,
+        "mark_codes": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "description": "Normal at P(1, 2) in ax + by + d = 0.",
+        "expected": {
+          "answer": "5x - 4y + 3 = 0"
+        },
+        "tolerance": "Any integer multiple.",
+        "notes": "A1 gradient -4/5; M1 normal gradient 5/4 in line equation; A1. Wrong method tangent: A1M0A0.",
+        "follow_through": "FT from (a)."
+      }
+    ]
+  },
+  {
+    "problem_number": 9,
+    "topic_codes": [
+      "5.16"
+    ],
+    "total_marks": 4,
+    "answer_box_top_frac": 0.205,
+    "source": "Original. Integral 1 to e of x ln x.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 4,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "description": "Exact value of the integral.",
+        "expected": {
+          "answer": "(e^2 + 1)/4"
+        },
+        "tolerance": "Exact.",
+        "notes": "M1A1 parts with u = ln x; M1 limits substituted; A1. Common error e^2/4: final A0."
+      }
+    ]
+  },
+  {
+    "problem_number": 10,
+    "topic_codes": [
+      "3.6",
+      "3.10"
+    ],
+    "total_marks": 6,
+    "answer_box_top_frac": 0.243,
+    "source": "Original. sin2t/(1 + cos2t) = tan t; hence tan(pi/8) = root2 - 1.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Show the identity.",
+        "expected": {
+          "answer": "AG"
+        },
+        "tolerance": "Proof.",
+        "notes": "M1 double-angle substitutions; A1 1 + cos 2t = 2cos^2 t; A1 cancellation to tan t."
+      },
+      {
+        "label": "b",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "M1",
+          "A1"
+        ],
+        "description": "Hence tan(pi/8) = root2 - 1.",
+        "expected": {
+          "answer": "AG"
+        },
+        "tolerance": "Proof; accept the tan double-angle quadratic route.",
+        "notes": "M1 theta = pi/8 substituted; M1 rationalising; A1 correct simplification."
+      }
+    ]
+  },
+  {
+    "problem_number": 11,
+    "topic_codes": [
+      "3.12",
+      "3.13",
+      "3.14",
+      "3.16",
+      "3.17"
+    ],
+    "total_marks": 17,
+    "answer_box_top_frac": 0.526,
+    "source": "Original. A(1,0,2), B(3,1,0), C(0,2,1), D(5,2,8): plane, perpendicular line, distance, tetrahedron. Section B: working may continue on lined paper labelled with the question number.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 2,
+        "mark_codes": [
+          "A1",
+          "A1"
+        ],
+        "description": "AB and AC.",
+        "expected": {
+          "AB": "(2, 1, -2)",
+          "AC": "(-1, 2, -1)"
+        },
+        "tolerance": "Column or row vectors.",
+        "notes": "A1 each."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "AB x AC.",
+        "expected": {
+          "answer": "(3, 4, 5)"
+        },
+        "tolerance": "Accept any non-zero multiple only if consistent later.",
+        "notes": "M1 cross product method.",
+        "follow_through": "FT from (a)."
+      },
+      {
+        "label": "c",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Area of triangle ABC.",
+        "expected": {
+          "answer": "5 root2 / 2"
+        },
+        "tolerance": "Accept root50 / 2.",
+        "notes": "M1 half the magnitude.",
+        "follow_through": "FT from (b)."
+      },
+      {
+        "label": "d",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Cartesian equation of the plane.",
+        "expected": {
+          "answer": "3x + 4y + 5z = 13"
+        },
+        "tolerance": "Any multiple.",
+        "notes": "M1 n . a.",
+        "follow_through": "FT from (b)."
+      },
+      {
+        "label": "e",
+        "marks": 2,
+        "mark_codes": [
+          "A1",
+          "A1"
+        ],
+        "description": "Vector equation of L.",
+        "expected": {
+          "answer": "r = (5, 2, 8) + t(3, 4, 5)"
+        },
+        "tolerance": "'r =' required.",
+        "notes": "A1 position, A1 direction.",
+        "follow_through": "FT from (b)."
+      },
+      {
+        "label": "f",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Where L meets the plane.",
+        "expected": {
+          "answer": "(2, -2, 3)"
+        },
+        "tolerance": "Exact.",
+        "notes": "M1 substitution; A1 t = -1; A1 point. Wrong sign t = 1: M1A0A0.",
+        "follow_through": "FT from (d), (e)."
+      },
+      {
+        "label": "g",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Shortest distance from D to the plane.",
+        "expected": {
+          "answer": "5 root2"
+        },
+        "tolerance": "Accept root50.",
+        "notes": "M1 |DF| or distance formula.",
+        "follow_through": "FT from (f)."
+      },
+      {
+        "label": "h",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Volume of tetrahedron ABCD.",
+        "expected": {
+          "answer": "25/3"
+        },
+        "tolerance": "Accept 50/6.",
+        "notes": "M1 (1/3) base height or (1/6) triple product. Wrong method 25: M0A0.",
+        "follow_through": "FT."
+      }
+    ]
+  },
+  {
+    "problem_number": 12,
+    "topic_codes": [
+      "5.18",
+      "5.19",
+      "5.13",
+      "5.16"
+    ],
+    "total_marks": 18,
+    "answer_box_top_frac": 0.521,
+    "source": "Original. dy/dx + y tan x = cos x, y(0) = 2: integrating factor, solution, Maclaurin, limit, stationary points, integral. Section B: working may continue on lined paper labelled with the question number.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Show the integrating factor is sec x.",
+        "expected": {
+          "answer": "AG"
+        },
+        "tolerance": "Proof.",
+        "notes": "M1 e^(integral tan x); A1 e^(-ln cos x); A1 sec x."
+      },
+      {
+        "label": "b",
+        "marks": 5,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "description": "Solve the differential equation.",
+        "expected": {
+          "answer": "y = (x + 2) cos x"
+        },
+        "tolerance": "Exact.",
+        "notes": "M1 multiply through; A1 d/dx(y sec x) = 1; A1 y sec x = x + c; M1 c from y(0) = 2; A1."
+      },
+      {
+        "label": "c",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Maclaurin series of y to x^3.",
+        "expected": {
+          "answer": "2 + x - x^2 - x^3/2"
+        },
+        "tolerance": "Exact.",
+        "notes": "M1 product with cos series; A1 2 + x; A1 -x^2 - x^3/2.",
+        "follow_through": "FT from (b)."
+      },
+      {
+        "label": "d",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Limit of (y - 2 - x)/x^2 as x -> 0.",
+        "expected": {
+          "answer": -1
+        },
+        "tolerance": "Accept l'Hopital.",
+        "notes": "M1 series substituted.",
+        "follow_through": "FT from (c)."
+      },
+      {
+        "label": "e",
+        "marks": 2,
+        "mark_codes": [
+          "A1",
+          "R1"
+        ],
+        "description": "Stationary points satisfy tan x = 1/(x + 2).",
+        "expected": {
+          "answer": "AG"
+        },
+        "tolerance": "Proof.",
+        "notes": "A1 derivative; R1 dividing by cos x != 0.",
+        "follow_through": "FT from (b)."
+      },
+      {
+        "label": "f",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Integral from 0 to pi/2 of y.",
+        "expected": {
+          "answer": "pi/2 + 1"
+        },
+        "tolerance": "Exact.",
+        "notes": "M1 parts; A1 antiderivative; A1 value.",
+        "follow_through": "FT from (b)."
+      }
+    ]
+  },
+  {
+    "problem_number": 13,
+    "topic_codes": [
+      "1.11",
+      "2.13",
+      "5.17"
+    ],
+    "total_marks": 18,
+    "answer_box_top_frac": 0.428,
+    "source": "Original. f(x) = (4x + 4)/(x^2 + 2x - 3): partial fractions, asymptotes, f' < 0, sketch, area, volume. Section B: working may continue on lined paper labelled with the question number.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Partial fractions.",
+        "expected": {
+          "answer": "2/(x - 1) + 2/(x + 3)"
+        },
+        "tolerance": "Exact.",
+        "notes": "M1 method; A1 each coefficient."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "A1",
+          "A1"
+        ],
+        "description": "Asymptotes.",
+        "expected": {
+          "answer": "x = 1, x = -3, y = 0"
+        },
+        "tolerance": "Equations required.",
+        "notes": "A1 both vertical; A1 horizontal."
+      },
+      {
+        "label": "c",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "R1"
+        ],
+        "description": "Show f'(x) < 0.",
+        "expected": {
+          "answer": "-2/(x - 1)^2 - 2/(x + 3)^2 < 0"
+        },
+        "tolerance": "Quotient rule route accepted.",
+        "notes": "M1 differentiation; A1 correct derivative; R1 sign argument.",
+        "follow_through": "FT from (a)."
+      },
+      {
+        "label": "d",
+        "marks": 3,
+        "mark_codes": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "description": "Sketch.",
+        "expected": {
+          "answer": "three decreasing branches; asymptotes; intercepts (-1, 0), (0, -4/3)"
+        },
+        "tolerance": "Sketch.",
+        "notes": "A1 shape; A1 asymptotes; A1 intercepts."
+      },
+      {
+        "label": "e",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Exact area from x = 2 to 4 as ln k.",
+        "expected": {
+          "answer": "ln(441/25)"
+        },
+        "tolerance": "Accept 2 ln(21/5) for M1A1; ln k form for final A1.",
+        "notes": "M1 integration of partial fractions.",
+        "follow_through": "FT from (a)."
+      },
+      {
+        "label": "f",
+        "marks": 4,
+        "mark_codes": [
+          "M1",
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Exact volume of revolution.",
+        "expected": {
+          "answer": "pi(304/105 + 2 ln(15/7))"
+        },
+        "tolerance": "Equivalent exact forms; approx 13.9.",
+        "notes": "M1 pi integral f^2; M1 split cross term; A1 antiderivative; A1 value. Common error pi(integral f)^2: M0.",
+        "follow_through": "FT from (a)."
+      }
+    ]
+  }
+]
