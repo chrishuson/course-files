@@ -132,8 +132,8 @@
       "4.5"
     ],
     "total_marks": 5,
-    "answer_box_top_frac": 0.125,
-    "source": "Original. U = {1, ..., 12}, A = even numbers, B = multiples of 3: place the elements; list A n B, A u B, A'. Answered on the printed diagram(s) above the answer box, so answer_box_top_frac is set by hand to the top of the problem. Detector picked a printed Venn rectangle or found none; set to 0.125, just above the problem label.",
+    "answer_box_top_frac": 0.16,
+    "source": "Original. U = {1, ..., 12}, A = even numbers, B = multiples of 3: place the elements; list A n B, A u B, A'. Answered on the printed diagram(s) above the answer box, so answer_box_top_frac is set by hand to the top of the problem. Detector picked a printed Venn rectangle or found none; set to 0.125, just above the problem label. 2026-12-03: raised to 0.16 for problem 3 (page 3 carries the nickname header, box bottom at 0.112 on the template but about 0.138 on the scan): at 0.125 the crop showed the bottom of the nickname box.",
     "parts": [
       {
         "label": "a",

@@ -1,0 +1,112 @@
+% context: solutions to 3-1Lab_Ball-toss (Unit 3, 3 December 2026)
+% notes: Q5 values are measured, so the key gives the expected range and what a good
+%        run looks like, not a single answer. B and C of the quadratic fit depend on
+%        when Collect was clicked (t = 0 is the start of collection, not the release),
+%        so they are recorded but not interpreted here; that is for the 4 December
+%        analysis sheet
+\documentclass[12pt, twoside]{article}
+\input{../preamble}
+\usepackage{float}
+
+\title{Physics}
+\author{Chris Huson}
+\date{December 2026}
+
+\fancyhead[LE]{\thepage}
+\fancyhead[RO]{\thepage}
+\fancyhead[LO]{La Scuola d'Italia / Huson / Physics \\* 3 December 2026}
+
+\begin{document}
+
+\subsubsection*{3.1 Lab: Ball Toss and the Motion Detector Solutions}
+
+\begin{enumerate}[itemsep=0.4cm]
+
+\item \textbf{Step 1}, the rate relationship: the sound travels up and back down in
+  0.00600 s.
+
+  $d_{\text{round trip}} = 343~\frac{\text{m}}{\text{s}} \times 0.00600~\text{s} =
+  2.058~\text{m}$
+
+  \textbf{Step 2}, the ball is half that distance away:
+
+  $d = \dfrac{2.058~\text{m}}{2} = 1.029~\text{m} \approx \mathbf{1.03~\textbf{m}}$
+
+  \emph{The common error is 2.06 m, forgetting the echo's return trip. Three
+  significant figures, from 343 and 0.00600.}
+
+\item Up is positive. The dot marks the top of the flight.
+
+  \vspace{0.1cm}
+  \begin{tikzpicture}[x=1.2cm, y=0.9cm]
+    \draw[->, thick] (0,0) -- (3.2,0) node[below left]{\small $t$};
+    \draw[->, thick] (0,0) -- (0,2.6) node[left]{\small $y$};
+    \node[above] at (1.6,2.6) {\small Position};
+    \draw[very thick, domain=0.2:2.8, samples=50] plot (\x, {0.5 + 1.6*(1-((\x-1.5)/1.3)^2)});
+    \fill (1.5,2.1) circle (2pt);
+  \end{tikzpicture}
+  \hfill
+  \begin{tikzpicture}[x=1.2cm, y=0.9cm]
+    \draw[->, thick] (0,0) -- (3.2,0) node[below left]{\small $t$};
+    \draw[->, thick] (0,-1.3) -- (0,1.6) node[left]{\small $v$};
+    \node[above] at (1.6,1.6) {\small Velocity};
+    \draw[very thick] (0.2,1.2) -- (2.8,-1.2);
+    \fill (1.5,0) circle (2pt);
+  \end{tikzpicture}
+  \hfill
+  \begin{tikzpicture}[x=1.2cm, y=0.9cm]
+    \draw[->, thick] (0,0) -- (3.2,0) node[above left]{\small $t$};
+    \draw[->, thick] (0,-1.3) -- (0,1.6) node[left]{\small $a$};
+    \node[above] at (1.6,1.6) {\small Acceleration};
+    \draw[very thick] (0.2,-1) -- (2.8,-1);
+    \fill (1.5,-1) circle (2pt);
+  \end{tikzpicture}
+
+  \begin{itemize}[nosep, topsep=0.1cm]
+    \item Position: a hill (a parabola opening down). It starts and ends above zero,
+      because the ball is released and caught above the detector.
+    \item Velocity: a straight line sloping down, positive on the way up, zero at the
+      top, negative on the way down.
+    \item Acceleration: a flat line below zero, the same all the way through.
+  \end{itemize}
+
+  At the very top, the velocity is \textbf{zero} and the acceleration is
+  \textbf{$\mathbf{-9.80}$ m/s$^\mathbf{2}$}, the same as everywhere else in the flight.
+
+  \emph{The common wrong answer is $a = 0$ at the top. If the acceleration were zero
+  there, the ball would stop and stay in the air.}
+
+\item No answers. Check before the first toss that each detector's switch is on the
+  ball / person setting.
+
+\item \textbf{1} axis label, \textbf{2} drag to select, \textbf{3} Graph Tools (curve
+  fit), \textbf{4} zoom / autoscale, \textbf{5} axis limit, \textbf{6} fit
+  coefficients, \textbf{7} data table.
+
+\item Measured values; a good run gives about these.
+  \begin{enumerate}[itemsep=0.3cm]
+    \item $A \approx -4.9$ m/s$^2$ (a good toss gives $-4.7$ to $-5.0$). $B$ and $C$
+      depend on when \textbf{Collect} was clicked, so they differ from group to group.
+      Accept any values copied correctly to three significant figures.
+
+      \emph{A positive $A$ means the wrong region was selected, or the detector was
+      facing down.}
+    \item acceleration $= 2A \approx 2 \times (-4.9~\text{m/s}^2) =
+      \mathbf{-9.8~\textbf{m/s}^\mathbf{2}}$. Units: $A$ multiplies $t^2$ and gives
+      metres, so $A$ is in m/s$^2$.
+    \item slope $\approx \mathbf{-9.8~\textbf{m/s}^\mathbf{2}}$. \textbf{The slope of
+      the velocity graph is the acceleration.} It should agree with (b) to within a
+      few tenths.
+    \item About $-9.8$ m/s$^2$, the same as before and after the top. The acceleration
+      graph is noisy (each point comes from differences of differences), so values
+      from $-9$ to $-11$ are normal. \textbf{It is not zero at the top.}
+    \item Up is positive and gravity pulls the ball down, so the acceleration points
+      down: it is negative. The velocity decreases by about 9.8 m/s every second, on
+      the way up and on the way down.
+
+      \emph{Values a little smaller in size than 9.80 can come from air resistance,
+      which matters more for a light ball.}
+  \end{enumerate}
+
+\end{enumerate}
+\end{document}

@@ -1,0 +1,161 @@
+% context: 9th-grade physics lab, first sheet of Unit 3; the class's first use of the
+%        Vernier motion detector and Graphical Analysis (graphicalanalysis.app)
+% topic: how a motion detector measures distance (echo timing, a two-step rate
+%        problem); predicting x-t, v-t, a-t graphs for a tossed ball; collecting a
+%        toss; quadratic fit of position (A = a/2) and linear fit of velocity
+% structure: two pages; page 1 the detector, the prediction sketches and the station
+%        routine; page 2 an annotated screenshot of Graphical Analysis and a paper
+%        record of one good toss. A short period is expected: page 2 may be finished
+%        on 4 December, when a separate analysis sheet follows. Saving the file is an
+%        extra, not required
+% equipment: LabQuest-type motion detectors (switch on Ball/Walk), one per station,
+%        wire basket or two books to protect it, volleyball or basketball. Track and
+%        cart are shown as a verbal demo only, not on this sheet
+% graphic: ../graphics/ga-quadratic-fit.png is the 2025-26 2-5PreQuiz screenshot
+%        (cart data, Mac Chrome), cropped to remove the file-name bar
+\documentclass[12pt, twoside]{article}
+\input{../preamble}
+\usepackage{float}
+
+\title{Physics}
+\author{Chris Huson}
+\date{December 2026}
+
+\fancyhead[LE]{\thepage}
+\fancyhead[RO]{\thepage \\ Nickname: \hspace{2.25cm} \,\\ \,}
+\fancyhead[LO]{La Scuola d'Italia / Huson / Physics \\* 3 December 2026}
+
+\begin{document}
+
+\subsubsection*{3.1 Lab: Ball Toss and the Motion Detector}
+
+The motion detector sits on the floor, facing up. About 20 times a second it sends out
+a click of ultrasound, too high for us to hear, and times how long the echo takes to
+come back from the ball. From that time it works out the ball's height above the
+detector. The computer then finds the velocity and the acceleration from the heights.
+Take \emph{up} as positive.
+
+\begin{enumerate}[itemsep=0.4cm]
+
+\item The speed of sound is 343 m/s. A click returns from the ball 0.00600 s after it
+  was sent. How far is the ball above the detector? (Careful: the sound goes up
+  \emph{and} back down.)
+  \vspace{2.6cm}
+
+\item \textbf{Predict before you toss.} A ball is tossed straight up over the detector
+  and caught on the way down. Sketch each graph from the moment the ball leaves your
+  hands to the moment you catch it. Mark the top of the flight on each graph with a dot.
+
+  \vspace{0.1cm}
+  \begin{tikzpicture}[x=1.2cm, y=0.9cm]
+    \draw[->, thick] (0,0) -- (3.2,0) node[below left]{\small $t$};
+    \draw[->, thick] (0,0) -- (0,2.6) node[left]{\small $y$};
+    \node[above] at (1.6,2.6) {\small Position};
+    % Solution curve — uncomment to see the answer
+    %\draw[very thick, domain=0.2:2.8, samples=50] plot (\x, {0.5 + 1.6*(1-((\x-1.5)/1.3)^2)});
+    %\fill (1.5,2.1) circle (2pt);
+  \end{tikzpicture}
+  \hfill
+  \begin{tikzpicture}[x=1.2cm, y=0.9cm]
+    \draw[->, thick] (0,0) -- (3.2,0) node[below left]{\small $t$};
+    \draw[->, thick] (0,-1.3) -- (0,1.6) node[left]{\small $v$};
+    \node[above] at (1.6,1.6) {\small Velocity};
+    % Solution curve — uncomment to see the answer
+    %\draw[very thick] (0.2,1.2) -- (2.8,-1.2);
+    %\fill (1.5,0) circle (2pt);
+  \end{tikzpicture}
+  \hfill
+  \begin{tikzpicture}[x=1.2cm, y=0.9cm]
+    \draw[->, thick] (0,0) -- (3.2,0) node[above left]{\small $t$};
+    \draw[->, thick] (0,-1.3) -- (0,1.6) node[left]{\small $a$};
+    \node[above] at (1.6,1.6) {\small Acceleration};
+    % Solution curve — uncomment to see the answer
+    %\draw[very thick] (0.2,-1) -- (2.8,-1);
+    %\fill (1.5,-1) circle (2pt);
+  \end{tikzpicture}
+
+  \vspace{0.3cm}
+  At the very top of the flight, the ball's velocity is \rule{2.5cm}{0.4pt} and its
+  acceleration is \rule{2.5cm}{0.4pt}.
+
+\item \textbf{The station routine.} Read this before your group collects data.
+  \begin{itemize}[nosep, topsep=0.1cm]
+    \item The detector lies on the floor under its wire basket, facing up. Its switch is
+      set to the \emph{ball / person} setting, not the cart setting.
+    \item Open \textbf{Chrome}, not Safari, and go to \texttt{graphicalanalysis.app}.
+      Choose \textbf{Sensor Data Collection} and connect
+      the LabQuest. When Chrome asks, choose it from the list.
+    \item One person runs the laptop, one tosses, one catches. Swap jobs each run.
+    \item The tosser holds the ball with two hands, at least 0.5 m above the detector.
+      Click \textbf{Collect}, wait a moment, then toss the ball straight up about 1 m
+      and pull your hands away.
+    \item Catch the ball well above the detector. Never let it land on the detector.
+    \item A good run shows one smooth hill on the Position graph. Spikes mean the
+      detector saw a hand, the ceiling, or nothing at all. Toss again.
+  \end{itemize}
+
+\newpage
+
+\item \textbf{The Graphical Analysis window.} Match each number to its job.
+
+  \begin{center}
+  \begin{tikzpicture}
+    \node[anchor=south west, inner sep=0] (img)
+      {\includegraphics[width=0.78\textwidth]{../graphics/ga-quadratic-fit.png}};
+    \draw[gray] (img.south west) rectangle (img.north east);
+    \begin{scope}[x={(img.south east)}, y={(img.north west)},
+        every node/.style={circle, fill=black, text=white, inner sep=1.2pt,
+        font=\scriptsize\bfseries}]
+      \node at (0.018,0.675) {1};
+      \node at (0.250,0.700) {2};
+      \node at (0.015,0.125) {3};
+      \node at (0.088,0.050) {4};
+      \node at (0.090,0.879) {5};
+      \node at (0.548,0.395) {6};
+      \node at (0.945,0.342) {7};
+    \end{scope}
+  \end{tikzpicture}
+  \end{center}
+
+  \vspace{-0.3cm}
+  {\small
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\textbf{\arabic*}, itemsep=0.02cm, leftmargin=0.5cm]
+    \item Click the axis label to show Position, Velocity or Acceleration.
+    \item Drag across the graph to select only the part you want.
+    \item Graph Tools: \emph{Apply Curve Fit}, then Quadratic or Linear.
+    \item Zoom: autoscale the graph to the data.
+    \item Click an end number to type a new axis limit.
+    \item The fit and its coefficients $a$, $b$, $c$. ($-8.578\text{e-}18$ means
+      $-8.578 \times 10^{-18}$, which is zero.)
+    \item The data table: every measurement, row by row.
+  \end{enumerate}
+  \end{multicols}}
+
+\item \textbf{Record one good toss.} Give each value to three significant figures.
+
+  Provided: \quad $y = \frac{1}{2}at^2 + v_0 t + y_0$. \quad So the fit coefficient
+  $A$ (Graphical Analysis calls it $a$) is $\frac{1}{2}a$, and the acceleration is $2A$.
+
+  \begin{enumerate}[itemsep=0.4cm]
+    \item On the Position graph, select only the flight, from release to catch. Apply a
+      \textbf{Quadratic} fit and copy the coefficients.
+
+      \vspace{0.2cm}
+      $A =$ \rule{2.4cm}{0.4pt} \qquad $B =$ \rule{2.4cm}{0.4pt} \qquad
+      $C =$ \rule{2.4cm}{0.4pt}
+    \item Find the acceleration, $2A$, with its units.
+    \item Switch to the Velocity graph and select the same flight. Apply a
+      \textbf{Linear} fit. Record the slope with its units. What quantity is the slope?
+    \item Switch to the Acceleration graph. What value does it show at the top of the
+      flight? Was your prediction in Question 2 right?
+    \item The accepted value is $g = 9.80$ m/s$^2$. Why are your answers to (b) and (c)
+      negative?
+  \end{enumerate}
+
+  \vspace{0.1cm}
+  \textbf{If you have time:} save the file to the class Drive folder as
+  \texttt{3-1Lab\_}\emph{nickname}\texttt{.gambl}.
+
+\end{enumerate}
+\end{document}
