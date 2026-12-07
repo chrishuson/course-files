@@ -1,0 +1,254 @@
+\documentclass[12pt, twoside]{article}
+\input{../preamble}
+
+\fancyhead[LE]{\thepage}
+\fancyhead[RO]{Markscheme}
+\fancyhead[LO]{La Scuola d'Italia / Dr.\ Huson / IB Math 12 \\* 7 December 2026}
+
+\begin{document}
+\subsubsection*{3.10 Pre-Test: Paper 1 Review (no calculator) --- Markscheme}
+
+% All six problems are past IB Paper 1 items with their original numbers and
+% IB mark allocations, so students can mark against the published scheme.
+% Wrong-method check (markscheme-spec.md section 23): numbers were kept as
+% set by the IB on purpose; likely wrong methods are recorded in the notes.
+
+\textbf{Mark codes.} \textbf{M1} method mark: a valid method, even with an
+arithmetic slip. \textbf{A1} accuracy mark: a correct value, usually only
+after the M1 it depends on. A mark in brackets, e.g.\ \textbf{(M1)}, is
+implied by correct later work. \textbf{AG} answer given: the result is
+printed in the question, so there is no mark for writing it. \textbf{FT}
+follow through: an error is penalised once, and later work that uses it
+correctly still earns marks.
+
+\textbf{Show that, then hence.} If you cannot prove a ``show that'' result,
+use the printed result in the next part. All the marks of the next part are
+still available.
+
+\begin{enumerate}[itemsep=0.1cm]
+
+%--- Problem 1: Triangle with cos A = 1/5: sin A from the Pythagorean identity, then exact area 12 [6 marks] ---
+\item[1.] [Maximum mark: 6]
+
+$AB = \sqrt{6}$, $AC = 10$, $\cos B\hat{A}C = \dfrac{1}{5}$.
+
+$\sin^{2}B\hat{A}C = 1 - \left(\dfrac{1}{5}\right)^{2}$ \hfill \textbf{(M1)}
+
+$= \dfrac{24}{25}$ \hfill \textbf{(A1)}
+
+$\sin B\hat{A}C = \dfrac{\sqrt{24}}{5}$ \hfill \textbf{A1}
+
+$\text{Area} = \dfrac{1}{2} \times 10 \times \sqrt{6} \times
+\dfrac{\sqrt{24}}{5}$ \hfill \textbf{(M1)(A1)}
+
+$= \sqrt{6} \times \sqrt{24} = \sqrt{144} = 12\ \text{cm}^{2}$ \hfill
+\textbf{A1}
+
+\emph{Accept $\sin B\hat{A}C = \frac{2\sqrt{6}}{5}$. Accept a
+right-triangle method for the first M1A1: adjacent $1$, hypotenuse $5$,
+opposite $\sqrt{5^{2} - 1^{2}} = \sqrt{24}$. The positive root needs no
+reason: $B\hat{A}C$ is an angle of a triangle, so its sine is positive.
+The second M1 needs the candidate's value of $\sin B\hat{A}C$ in
+$\frac{1}{2}ab\sin C$.}
+
+\emph{Method 2 (height): the height from $B$ to $[AC]$ is
+$\sqrt{6}\sin B\hat{A}C = \frac{12}{5}$, (M1)(M1)(A1)A1. Then
+$\text{area} = \frac{1}{2} \times 10 \times \frac{12}{5} = 12$, (M1)A1.}
+
+\emph{Wrong methods: $\cos B\hat{A}C$ in the area formula gives
+$\frac{1}{2} \times 10 \times \sqrt{6} \times \frac{1}{5} = \sqrt{6}$, M0A0A0
+for the area. $\sin B\hat{A}C = \frac{24}{25}$ (no square root) gives
+$\frac{24\sqrt{6}}{5}$: M1A1A0, then M1A1A0 FT. Assuming a 3--4--5 triangle,
+$\sin B\hat{A}C = \frac{4}{5}$, earns M0A0A0.}
+
+\newpage
+
+%--- Problem 2: cos 2x = sin x: show it is 2 sin^2 x + sin x - 1 = 0; hence solve on [-pi, pi] (three solutions) [6 marks] ---
+\item[2.] [Maximum mark: 6]
+
+\textbf{(a)} $1 - 2\sin^{2}x = \sin x$ \hfill \textbf{A1}
+
+$2\sin^{2}x + \sin x - 1 = 0$ \hfill \textbf{AG}
+
+\emph{The A1 is for choosing the form $\cos 2x = 1 - 2\sin^{2}x$, the one
+that leaves only $\sin x$. Starting from $\cos^{2}x - \sin^{2}x$ is fine if
+$\cos^{2}x$ is then replaced by $1 - \sin^{2}x$.}
+
+\textbf{(b)} $(2\sin x - 1)(\sin x + 1) = 0$ \hfill \textbf{(M1)}
+
+\emph{Accept the quadratic formula,
+$\sin x = \frac{-1 \pm \sqrt{1 - 4(2)(-1)}}{2(2)}$, for the M1.}
+
+$\sin x = \dfrac{1}{2}$ \quad or \quad $\sin x = -1$ \hfill \textbf{(M1)}
+
+$x = -\dfrac{\pi}{2}$ (from $\sin x = -1$) \hfill \textbf{A1}
+
+$x = \dfrac{\pi}{6}$ or $x = \dfrac{5\pi}{6}$ (from $\sin x = \frac{1}{2}$)
+\hfill \textbf{A1}
+
+$x = -\dfrac{\pi}{2},\ \dfrac{\pi}{6},\ \dfrac{5\pi}{6}$ \hfill \textbf{A1}
+
+\emph{The two A1 marks before the last may be earned for degree or radian
+values, and for values outside the interval. The final A1 is for exactly
+these three values: award A0 if any other value is also given. No marks
+for final values given with no working.}
+
+\emph{Wrong methods: $\sin x = -1$ solved as $x = \frac{3\pi}{2}$ is outside
+$-\pi \le x \le \pi$; it earns the A1 for a solution of $\sin x = -1$, but
+the final A0. Dropping $\sin x = -1$ (``no solution'') loses the third and
+fifth marks. The reference-angle route: $\sin x = \frac{1}{2}$ in quadrants
+I and II, so $x = \frac{\pi}{6}$ and $\pi - \frac{\pi}{6}$; $\sin x = -1$ at
+the bottom of the unit circle, $x = -\frac{\pi}{2}$ on this interval.}
+
+\bigskip \hrule \bigskip
+
+%--- Problem 3: tan(2x - 5 deg) = 1 on [0 deg, 180 deg]: x = 25 deg, 115 deg [4 marks] ---
+\item[3.] [Maximum mark: 4]
+
+$\tan^{-1}1 = 45^\circ$ \hfill \textbf{(A1)}
+
+$2x - 5^\circ = 45^\circ,\ 225^\circ$ \hfill \textbf{(M1)}
+
+$x = 25^\circ,\ 115^\circ$ \hfill \textbf{A1A1}
+
+\emph{The M1 is for setting $2x - 5^\circ$ equal to the reference angle. Do
+not accept $2x - 5^\circ = 1$. Change the interval first: $0^\circ \le x \le
+180^\circ$ gives $-5^\circ \le 2x - 5^\circ \le 355^\circ$, so the
+solutions of $\tan\theta = 1$ are $45^\circ$ and $225^\circ$ only ($\tan$
+has period $180^\circ$). Do not award the final A1 if any extra solution is
+seen, e.g.\ $x = 205^\circ$ from $2x - 5^\circ = 405^\circ$. Answers in
+radians ($\frac{\pi}{4}$, \dots) do not answer a degree question.}
+
+\newpage
+
+%--- Problem 4: f(x) = a cos(bx) from a graph: a = 5, period pi, b = 2, f(pi/6) = 5/2 [7 marks] ---
+\item[4.] [Maximum mark: 7]
+
+\textbf{(a)} $a = 5$ \hfill \textbf{A1}
+
+\textbf{(b)(i)} period $= \pi$ \hfill \textbf{A1}
+
+\emph{Maximum to the next maximum: $(0, 5)$ to $(\pi, 5)$. Wrong method:
+maximum to minimum, $\frac{\pi}{2}$, is half a period, A0.}
+
+\textbf{(b)(ii)} $b = \dfrac{2\pi}{\pi}$ \quad or \quad
+$\pi = \dfrac{2\pi}{b}$ \hfill \textbf{(A1)}
+
+$b = 2$ \hfill \textbf{A1}
+
+\emph{FT from their period: a period of $\frac{\pi}{2}$ gives $b = 4$,
+(A1)A1 FT.}
+
+\textbf{(c)} $f\left(\dfrac{\pi}{6}\right) = 5\cos\left(2 \times
+\dfrac{\pi}{6}\right) = 5\cos\dfrac{\pi}{3}$ \hfill \textbf{(M1)}
+
+$\cos\dfrac{\pi}{3} = \dfrac{1}{2}$ \hfill \textbf{(A1)}
+
+$f\left(\dfrac{\pi}{6}\right) = \dfrac{5}{2}$ \hfill \textbf{A1}
+
+\emph{FT from their $a$ and $b$: with $b = 4$,
+$5\cos\frac{2\pi}{3} = -\frac{5}{2}$, M1A1A1 FT. Wrong method:
+$5\cos\left(\frac{\pi}{6}\right) \times 2$ or $5 \times 2\cos\frac{\pi}{6}$
+(multiplying by $b$ outside the cosine) earns M0. Check against the graph:
+$\frac{\pi}{6}$ lies between $0$ and $\frac{\pi}{4}$, where $f$ falls from
+$5$ to $0$, so $\frac{5}{2}$ is reasonable.}
+
+\newpage
+
+%--- Problem 5: Sector with perimeter 10 and area 6.25: show 4r^2 - 20r + 25 = 0; r = 5/2, theta = 2 [8 marks] ---
+\item[5.] [Maximum mark: 8]
+
+\textbf{(a)} $2r + r\theta = 10$ \hfill \textbf{A1}
+
+$\dfrac{1}{2}r^{2}\theta = 6.25$ \hfill \textbf{A1}
+
+$\theta = \dfrac{10 - 2r}{r}$, so
+$\dfrac{1}{2}r^{2} \times \dfrac{10 - 2r}{r} = 6.25$ \hfill \textbf{M1}
+
+$5r - r^{2} = 6.25$ \hfill \textbf{A1}
+
+$4r^{2} - 20r + 25 = 0$ \hfill \textbf{AG}
+
+\emph{M1 for any attempt to eliminate $\theta$ to get an equation in $r$
+only. Accept any correct intermediate equation in $r$ for the second A1,
+e.g.\ $10 - 2r = \frac{25}{2r}$ or $1.25 + 2r^{2} = 10r$. Wrong method: a
+perimeter of $r\theta = 10$ (the arc only, without the two radii) earns A0
+for the first line, and cannot reach the given equation.}
+
+\textbf{(b)} $(2r - 5)^{2} = 0$ \hfill \textbf{(M1)}
+
+$r = \dfrac{5}{2}$ \hfill \textbf{A1}
+
+\emph{Accept the quadratic formula: $r = \frac{20 \pm \sqrt{400 -
+400}}{8}$. The discriminant is $0$, so there is one value of $r$.}
+
+$\theta = \dfrac{10 - 2 \times \frac{5}{2}}{\frac{5}{2}}$ \quad or \quad
+$\theta = \dfrac{6.25}{\frac{1}{2}\left(\frac{5}{2}\right)^{2}}$ \hfill
+\textbf{(M1)}
+
+$\theta = 2$ \hfill \textbf{A1}
+
+\emph{This part can be done from the printed quadratic even if (a) was not
+shown: all 4 marks are available.}
+
+\newpage
+
+%--- Problem 6: g(x) = 4 sin(x - 3pi/2) + 2.5 + q from f(x) = 4 sin x + 2.5: two translations; g >= 7 gives smallest r = 15 [7 marks] ---
+\item[6.] [Maximum mark: 7]
+
+\textbf{(a)} translation by $\dfrac{3\pi}{2}$ to the right (in the positive
+$x$-direction) \hfill \textbf{A1}
+
+translation by $q$ up (in the positive $y$-direction) \hfill \textbf{A1}
+
+\emph{Accept the vector $\begin{pmatrix} \frac{3\pi}{2} \\ q
+\end{pmatrix}$ with the word translation (or shift). Do not accept
+``move''. Teacher note: a translation of $\frac{\pi}{2}$ to the left gives
+the same graph, since the period is $2\pi$; the IB scheme lists only
+$\frac{3\pi}{2}$ to the right.}
+
+\textbf{(b)} \textbf{Method 1}
+
+the minimum of $4\sin\left(x - \dfrac{3\pi}{2}\right)$ is $-4$ \hfill
+\textbf{(M1)}
+
+$-4 + 2.5 + q \ge 7$
+
+$q \ge 8.5$ \hfill \textbf{A1}
+
+$r = g(0) = 4\sin\left(-\dfrac{3\pi}{2}\right) + 2.5 + 8.5$ \hfill
+\textbf{(M1)}
+
+$= 4 + 2.5 + 8.5$ \hfill \textbf{(A1)}
+
+smallest value of $r$ is $15$ \hfill \textbf{A1}
+
+\emph{$\sin\left(-\frac{3\pi}{2}\right) = 1$: the angle $-\frac{3\pi}{2}$ is
+the top of the unit circle, the same point as $\frac{\pi}{2}$. Accept
+$q = 8.5$ for the first A1.}
+
+\textbf{Method 2}
+
+$r = g(0) = 4 + 2.5 + q = 6.5 + q$ \hfill \textbf{(M1)A1}
+
+minimum of $g$: $-4 + 2.5 + q \ge 7$ \hfill \textbf{(M1)}
+
+$-4 + 2.5 + (r - 6.5) \ge 7$ \hfill \textbf{(A1)}
+
+smallest value of $r$ is $15$ \hfill \textbf{A1}
+
+\textbf{Method 3}
+
+$g(x) = 4\cos x + 2.5 + q$, so the $y$-intercept is a maximum of $g$
+\hfill \textbf{A1(M1)}
+
+amplitude $4$, so maximum $=$ minimum $+ 2 \times 4$ \hfill \textbf{(A1)(M1)}
+
+$r = 7 + 8 = 15$ \hfill \textbf{A1}
+
+\emph{Wrong method: $\sin\left(-\frac{3\pi}{2}\right) = -1$ gives
+$r = -4 + 2.5 + 8.5 = 7$, (M1)A1(M1)(A0)A0. Using the maximum $+4$ in place
+of the minimum gives $q \ge 0.5$ and $r = 7$: M0A0, then (M1)(A1)A0 FT.}
+
+\end{enumerate}
+\end{document}

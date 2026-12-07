@@ -6,6 +6,7 @@
 \fancyfoot[C]{\thepage}
 
 \begin{document}
+%======================== Version (a) ========================
 \subsubsection*{3.4 Test, Part 2: Sets and Cumulative Review}
 
 \begin{enumerate}[itemsep=0.15cm]
@@ -192,6 +193,206 @@ In this question, give every answer in exact form.
   \item Find the exact value of $\left(\dfrac{16}{81}\right)^{-\frac{3}{4}}$.
   \hfill [2]
   \item Solve the equation $\left(\dfrac{1}{9}\right)^{x} = 27^{x + 5}$.
+  \hfill [2]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,15.4);
+  \foreach \y in {1,2,...,15} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\end{enumerate}
+
+\newpage
+
+%======================== Version (b) ========================
+\fancyhead[LO]{La Scuola d'Italia / Dr.\ Huson / IB Math 11 (b) \\* 7 December 2026}
+\subsubsection*{3.4 Test, Part 2: Sets and Cumulative Review}
+
+\begin{enumerate}[itemsep=0.15cm]
+
+%--- Problem 1: Number sets true/false (root 2, 0.6 recurring, -root 9, R in Q); A n B and n(A u B) with B = {x in N | x < 5} (0 in N); shade two three-set regions; write expressions for "both or neither" and C u (A n B) [8 marks] ---
+%--- Source: Original; version (b) parallel of version (a) P1 ---
+\item[1.] [Maximum mark: 8]
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item State whether each statement is true or false. \hfill [2]
+
+  \smallskip
+  (i) $\sqrt{2} \in \mathbb{Q}$ \qquad (ii) $0.\overline{6} \in \mathbb{Q}$ \qquad
+  (iii) $-\sqrt{9} \in \mathbb{Z}$ \qquad (iv) $\mathbb{R} \subset \mathbb{Q}$
+  \item Let $A = \{x \in \mathbb{Z} \mid -4 < x \le 1\}$ and
+  $B = \{x \in \mathbb{N} \mid x < 5\}$. List the elements of $A \cap B$,
+  and find $n(A \cup B)$. \hfill [2]
+  \item Shade the region described under each Venn diagram. \hfill [2]
+\end{enumerate}
+
+\vspace{-0.2cm}
+\begin{center}
+\begin{tabular}{cc}
+\begin{venndiagram3sets}[tikzoptions={scale=0.65}]\end{venndiagram3sets} &
+\begin{venndiagram3sets}[tikzoptions={scale=0.65}]\end{venndiagram3sets} \\
+(i) $(A \cup C) \cap B'$ & (ii) $A \cap (B \cup C)$
+\end{tabular}
+\end{center}
+
+\vspace{-0.2cm}
+\begin{enumerate}[itemsep=0.1cm]
+  \item[(d)] Write an expression, using $\cap$, $\cup$ and $'$, for each
+  shaded region. \hfill [2]
+\end{enumerate}
+
+\vspace{-0.2cm}
+\begin{center}
+\begin{tabular}{cc}
+\begin{venndiagram2sets}[tikzoptions={scale=0.75}]\fillACapB\fillNotAorB\end{venndiagram2sets} &
+\begin{venndiagram3sets}[tikzoptions={scale=0.65}]\fillC\fillACapB\end{venndiagram3sets} \\
+(i) & (ii)
+\end{tabular}
+\end{center}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,8.0);
+  \foreach \y in {1,2,...,7} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 2: Three-set Venn word problem (choir, orchestra, drama; 50 students): regions in terms of x; find x = 4; exactly one = 20; P(D | O) = 9/17 [9 marks] ---
+%--- Source: Original; version (b) parallel of version (a) P2; the "orchestra only" region is x - 2 ---
+\item[2.] [Maximum mark: 9]
+
+A group of $50$ students were asked which after-school activities they
+joined this term: choir ($C$), orchestra ($O$) or drama ($D$).
+
+\begin{itemize}[itemsep=0cm]
+  \item $26$ joined choir, $17$ joined orchestra and $29$ joined drama.
+  \item $10$ joined both choir and orchestra, $13$ joined both choir and
+  drama, and $9$ joined both orchestra and drama.
+  \item $x$ students joined all three, and $6$ students joined none of the
+  three.
+\end{itemize}
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Complete the Venn diagram. Write the number of students in each
+  region, in terms of $x$ where necessary. \hfill [4]
+\end{enumerate}
+
+\begin{center}
+\begin{venndiagram3sets}[labelA=$C$, labelB=$O$, labelC=$D$, tikzoptions={scale=1.55}]
+\end{venndiagram3sets}
+\end{center}
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item[(b)] Find $x$. \hfill [2]
+  \item[(c)] Find the number of students who joined exactly one of the
+  three. \hfill [2]
+  \item[(d)] A student who joined orchestra is chosen at random. Find the
+  probability that this student also joined drama. \hfill [1]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,3.8);
+  \foreach \y in {1,2,3} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 3: Arithmetic from u_4 = 23, u_9 = 58; spending multiplier (30 million euros, 60%): round 4, S_infinity, least rounds for total over 72 million (n = 7) [9 marks] ---
+%--- Source: Original; version (b) parallel of version (a) P3 ---
+\item[3.] [Maximum mark: 9]
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item In an arithmetic sequence, $u_{4} = 23$ and $u_{9} = 58$. Find the
+  common difference $d$ and the first term $u_{1}$. \hfill [3]
+\end{enumerate}
+
+A town spends $30$ million euros building a new hospital. The workers and
+businesses who receive this money spend $60\%$ of it in the town. The people
+who receive \emph{that} spending also spend $60\%$ of it in the town, and so
+on. So $30$ million euros is spent in round $1$, $18$ million euros in
+round $2$, and so on.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item[(b)] Find the amount spent in round $4$. \hfill [2]
+  \item[(c)] The rounds continue indefinitely. Find the total amount
+  spent. \hfill [2]
+  \item[(d)] Find the least number of rounds after which the total amount
+  spent is greater than $72$ million euros. \hfill [2]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,14.0);
+  \foreach \y in {1,2,...,13} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 4: 8000 euros at 4.2% compounded monthly: value after 5 years; complete years to exceed 11000 (8); compare 4.3% compounded annually and 4.6% simple after 5 years (annual wins) [8 marks] ---
+%--- Source: Original; version (b) parallel of version (a) P4 (a different account wins) ---
+\item[4.] [Maximum mark: 8]
+
+Luca invests $8000$ euros in Account A, which pays $4.2\%$ interest per
+year, compounded monthly.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Find the value of the investment after $5$ years. \hfill [2]
+  \item Find the number of complete years after which the value of the
+  investment is first greater than $11\,000$ euros. \hfill [3]
+  \item Account B pays $4.3\%$ interest per year, compounded annually.
+  Account C pays simple interest of $4.6\%$ per year. Find the value of
+  $8000$ euros in each account after $5$ years, and state which of the
+  three accounts gives the greatest value. \hfill [3]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,16.0);
+  \foreach \y in {1,2,...,15} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 5: Line 3x + 4y = 24: gradient; perpendicular L2 through P(1, -1) in ax + by = d form; intersection by elimination at (4, 3) [8 marks] ---
+%--- Source: Original; version (b) parallel of version (a) P5 ---
+\item[5.] [Maximum mark: 8]
+
+The line $L_{1}$ has equation $3x + 4y = 24$.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Find the gradient of $L_{1}$. \hfill [2]
+\end{enumerate}
+
+The point $P$ has coordinates $(1,\ -1)$. The line $L_{2}$ passes through
+$P$ and is perpendicular to $L_{1}$.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item[(b)] Find the equation of $L_{2}$. Give your answer in the form
+  $ax + by = d$, where $a, b, d \in \mathbb{Z}$. \hfill [3]
+  \item[(c)] Solve a system of equations to find the coordinates of the
+  point where $L_{1}$ and $L_{2}$ meet. \hfill [3]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,16.4);
+  \foreach \y in {1,2,...,16} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 6: 12/root 3 + root 75 = 9 root 3; (root 5 + 2)/(root 5 - 2) = 9 + 4 root 5; (27/8)^(-2/3) = 4/9; (1/25)^x = 125^(x - 5), x = 3 [8 marks] ---
+%--- Source: Original; version (b) parallel of version (a) P6 ---
+\item[6.] [Maximum mark: 8]
+
+In this question, give every answer in exact form.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Write $\dfrac{12}{\sqrt{3}} + \sqrt{75}$ in the form $k\sqrt{3}$,
+  where $k \in \mathbb{Z}$. \hfill [2]
+  \item Write $\dfrac{\sqrt{5} + 2}{\sqrt{5} - 2}$ in the form
+  $a + b\sqrt{5}$, where $a, b \in \mathbb{Z}$. \hfill [2]
+  \item Find the exact value of $\left(\dfrac{27}{8}\right)^{-\frac{2}{3}}$.
+  \hfill [2]
+  \item Solve the equation $\left(\dfrac{1}{25}\right)^{x} = 125^{x - 5}$.
   \hfill [2]
 \end{enumerate}
 

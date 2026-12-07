@@ -1,0 +1,199 @@
+\documentclass[12pt, twoside]{article}
+\input{../preamble}
+
+\fancyhead[LO]{La Scuola d'Italia / Dr.\ Huson / IB Math 12 \\* 7 December 2026}
+\fancyhead[RO]{\fbox{\begin{minipage}{6cm}\footnotesize Nickname:\\[0.5cm]\end{minipage}}}
+\fancyfoot[C]{\thepage}
+
+\begin{document}
+\subsubsection*{3.10 Pre-Test: Paper 1 Review (no calculator)}
+
+All six problems are from past IB Paper 1 exams. Give exact answers.
+Diagrams are not to scale.
+Problems 1--4 in class: $23$ marks in about $25$ minutes, one minute per
+mark. Problems 5 and 6 are homework.
+
+\begin{enumerate}[itemsep=0.15cm]
+
+%--- Problem 1: Triangle with cos A = 1/5: sin A from the Pythagorean identity, then exact area 12 [6 marks] ---
+%--- Source: AA SL 2023 Nov P1 TZ2 Q05 ---
+\item[1.] [Maximum mark: 6]
+
+In the following triangle $ABC$, $AB = \sqrt{6}\,\text{cm}$,
+$AC = 10\,\text{cm}$ and $\cos B\hat{A}C = \dfrac{1}{5}$.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (1.4,2.8);
+  \coordinate (C) at (9.2,0);
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw (0.75,0) arc (0:63.4:0.75);
+  \node[left] at (A) {$A$};
+  \node[above] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[above left] at (0.7,1.4) {$\sqrt{6}\,\text{cm}$};
+  \node[below] at (4.6,0) {$10\,\text{cm}$};
+  \node[anchor=north east, font=\small\itshape] at (9.6,3.3) {diagram not to scale};
+\end{tikzpicture}
+\end{center}
+
+Find the area of triangle $ABC$. \hfill [6]
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,13.6);
+  \foreach \y in {1,2,...,13} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 2: cos 2x = sin x: show it is 2 sin^2 x + sin x - 1 = 0; hence solve on [-pi, pi] (three solutions) [6 marks] ---
+%--- Source: AA SL 2023 May P1 TZ1 Q04 ---
+\item[2.] [Maximum mark: 6]
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Show that the equation $\cos 2x = \sin x$ can be written in the
+  form\\ $2\sin^{2}x + \sin x - 1 = 0$. \hfill [1]
+  \item Hence, solve $\cos 2x = \sin x$, where $-\pi \le x \le \pi$.
+  \hfill [5]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,19.6);
+  \foreach \y in {1,2,...,19} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 3: tan(2x - 5 deg) = 1 on [0 deg, 180 deg]: x = 25 deg, 115 deg [4 marks] ---
+%--- Source: AA SL 2024 May P1 TZ2 Q02 ---
+\item[3.] [Maximum mark: 4]
+
+Solve $\tan\left(2x - 5^\circ\right) = 1$ for
+$0^\circ \le x \le 180^\circ$. \hfill [4]
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,20.6);
+  \foreach \y in {1,2,...,20} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 4: f(x) = a cos(bx) from a graph: a = 5, period pi, b = 2, f(pi/6) = 5/2 [7 marks] ---
+%--- Source: AA SL 2023 Nov P1 TZ2 Q01 ---
+\item[4.] [Maximum mark: 7]
+
+Consider the function $f(x) = a\cos(bx)$, with $a,\ b \in \mathbb{Z}^{+}$.
+The following diagram shows part of the graph of $f$.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+  axis lines=left, axis line style={draw=none},
+  xmin=-3.3, xmax=8.4, ymin=-5.9, ymax=5.6,
+  xtick={-3.1416,-2.3562,-1.5708,-0.7854,0,0.7854,1.5708,2.3562,3.1416,3.9270,4.7124,5.4978,6.2832,7.0686,7.8540},
+  xticklabels={$-\pi$,$-\frac{3\pi}{4}$,$-\frac{\pi}{2}$,$-\frac{\pi}{4}$,$0$,$\frac{\pi}{4}$,$\frac{\pi}{2}$,$\frac{3\pi}{4}$,$\pi$,$\frac{5\pi}{4}$,$\frac{3\pi}{2}$,$\frac{7\pi}{4}$,$2\pi$,$\frac{9\pi}{4}$,$\frac{5\pi}{2}$},
+  ytick={-5,-4,...,5},
+  major tick length=0pt,
+  grid=major, grid style={line width=0.2pt, gray!45},
+  tick label style={font=\footnotesize},
+  width=15cm, height=8.2cm, clip=false,
+]
+  % axes through the origin; tick labels sit on the frame edges so no label
+  % crosses the curve (source labels them on the axes)
+  \draw[->] (axis cs:-3.3,0) -- (axis cs:8.4,0) node[right] {$x$};
+  \draw[->] (axis cs:0,-5.9) -- (axis cs:0,5.6) node[above] {$y$};
+  % f(x) = 5 cos(2x), drawn from x = -0.8pi to x = 2.56pi as in the source
+  \addplot[thick, domain=-2.513:8.042, samples=300] {5*cos(deg(2*x))};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Write down the value of $a$. \hfill [1]
+  \item
+  \begin{enumerate}[label=(\roman*), itemsep=0.05cm]
+    \item Write down the period of $f$. \hfill [1]
+    \item Hence, find the value of $b$. \hfill [2]
+  \end{enumerate}
+  \item Find the value of $f\left(\dfrac{\pi}{6}\right)$. \hfill [3]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,8.4);
+  \foreach \y in {1,2,...,8} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 5: Sector with perimeter 10 and area 6.25: show 4r^2 - 20r + 25 = 0; r = 5/2, theta = 2 [8 marks] ---
+%--- Source: AA SL 2024 May P1 TZ1 Q04 ---
+\item[5.] [Maximum mark: 8] \hfill \textbf{Homework}
+
+Points $A$ and $B$ lie on the circumference of a circle of radius
+$r\,\text{cm}$ with centre at $O$. The sector $OAB$ is shown on the
+following diagram. The angle $A\hat{O}B$ is denoted as $\theta$ and is
+measured in radians.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (112:4.6);
+  \coordinate (B) at (8:4.6);
+  \fill[gray!45] (O) -- (8:0.75) arc (8:112:0.75) -- cycle;
+  \draw[thick] (B) -- (O) -- (A);
+  \draw[thick] (A) arc (112:8:4.6);
+  \fill (O) circle (2pt);
+  \node[below] at (O) {$O$};
+  \node[left] at (A) {$A$};
+  \node[right] at (B) {$B$};
+  \node at (60:1.15) {$\theta$};
+  \node[left] at (112:2.3) {$r\,\text{cm}$};
+  \node[below] at (8:2.4) {$r\,\text{cm}$};
+  \node[anchor=north east, font=\small\itshape] at (8.5,4.6) {diagram not to scale};
+\end{tikzpicture}
+\end{center}
+
+The perimeter of the sector is $10\,\text{cm}$ and the area of the sector
+is $6.25\,\text{cm}^{2}$.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Show that $4r^{2} - 20r + 25 = 0$. \hfill [4]
+  \item Hence, or otherwise, find the value of $r$ and the value of
+  $\theta$. \hfill [4]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,12.6);
+  \foreach \y in {1,2,...,13} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 6: g(x) = 4 sin(x - 3pi/2) + 2.5 + q from f(x) = 4 sin x + 2.5: two translations; g >= 7 gives smallest r = 15 [7 marks] ---
+%--- Source: AA SL 2022 May P1 TZ1 Q06 ---
+\item[6.] [Maximum mark: 7] \hfill \textbf{Homework}
+
+Consider $f(x) = 4\sin x + 2.5$ and
+$g(x) = 4\sin\left(x - \dfrac{3\pi}{2}\right) + 2.5 + q$, where
+$x \in \mathbb{R}$ and $q > 0$.
+
+The graph of $g$ is obtained by two transformations of the graph of $f$.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Describe these two transformations. \hfill [2]
+\end{enumerate}
+
+The $y$-intercept of the graph of $g$ is at $(0,\ r)$.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item[(b)] Given that $g(x) \ge 7$, find the smallest value of $r$. \hfill [5]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,17.0);
+  \foreach \y in {1,2,...,16} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\end{enumerate}
+\end{document}

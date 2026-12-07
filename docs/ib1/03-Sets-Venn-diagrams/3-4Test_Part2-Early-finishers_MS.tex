@@ -1,0 +1,87 @@
+\documentclass[12pt, twoside]{article}
+\input{../preamble}
+
+\fancyhead[LE]{\thepage}
+\fancyhead[RO]{Markscheme}
+\fancyhead[LO]{La Scuola d'Italia / Dr.\ Huson / IB Math 11 \\* 7 December 2026}
+
+\begin{document}
+\subsubsection*{3.4 Test, Part 2: Early Finishers --- Markscheme}
+
+\emph{Total: 12 marks.}
+
+\begin{enumerate}[itemsep=0.2cm]
+
+%--- Problem 1 [6 marks] ---
+\item[1.] [Maximum mark: 6]
+
+\textbf{(a)} $n(O \cup P) = 100\% - 20\% = 80\%$
+
+$55 + 30 - n(O \cap P) = 80$ \hfill \textbf{M1}
+
+$n(O \cap P) = 5\%$ \hfill \textbf{A1}
+
+\begin{center}
+\begin{venndiagram2sets}[labelA=$O$, labelB=$P$, labelOnlyA={$50$}, labelOnlyB={$25$}, labelAB={$5$}, labelNotAB={$20$}, tikzoptions={scale=0.9}]
+\end{venndiagram2sets}
+\end{center}
+
+\emph{M1 for $n(O \cup P) = 80\%$ used with the two totals, or a diagram with
+$20$ outside and the regions summing to $100$. The diagram is not marked
+separately. Wrong methods: $55 + 30 - 20 = 65$ or $100 - 55 - 30 = 15$:
+M0A0.}
+
+\textbf{(b)} $50\% + 25\% = 75\%$ \hfill \textbf{M1A1}
+
+\emph{M1 for adding the two one-set-only regions, or for $80 - 5$. FT from
+(a). Wrong methods: $55 + 30 = 85\%$ (the overlap counted twice) or $80\%$
+(the overlap included): M0A0.}
+
+\textbf{(c)} $\dfrac{5}{30} \times 100\%$ \hfill \textbf{M1}
+
+$= 16.7\% \quad (16.666\ldots\%)$ \hfill \textbf{A1}
+
+\emph{M1 for the overlap divided by the print total. A1 for $16.7\%$
+(3 s.f.), the display with an ellipsis, or the exact $\frac{50}{3}\%$;
+accept $\frac{1}{6}$. $16.67$ or $16.6$ with no ellipsis: A0. FT from (a).
+Wrong methods: $\frac{5}{55}$ (out of the online readers, $9.09\%$) or
+$5\%$ (out of all adults): M0A0.}
+
+\newpage
+
+%--- Problem 2 [6 marks] ---
+\item[2.] [Maximum mark: 6]
+
+Label the equations
+$\textcircled{1}\ 2x + 3y - z = 1$, \
+$\textcircled{2}\ x - 2y + 3z = 11$, \
+$\textcircled{3}\ 4x + y + 2z = 15$.
+
+\smallskip
+Eliminate $z$:
+
+$\textcircled{2} + 3 \times \textcircled{1}$: \ $7x + 7y = 14$, \ so
+$x + y = 2$ \hfill \textbf{M1A1}
+
+$\textcircled{3} + 2 \times \textcircled{1}$: \ $8x + 7y = 17$ \hfill
+\textbf{M1A1}
+
+Then $8x + 7y - 7(x + y) = 17 - 14$:
+
+$x = 3$, \quad $y = 2 - 3 = -1$ \hfill \textbf{A1}
+
+$z = 2x + 3y - 1 = 6 - 3 - 1 = 2$ \hfill \textbf{A1}
+
+Solution: $x = 3, \ y = -1, \ z = 2$
+
+\emph{M1 for each elimination of the same variable from a different pair
+of equations; A1 for each correct two-variable equation. Any order of
+elimination is fine (eliminating $x$ or $y$ first earns the same marks).
+A1 for both $x$ and $y$; A1 for $z$, FT from their two-variable equations.
+Answers with no elimination working (equation solver): no marks, because
+the question asks for elimination. Wrong method: eliminating different
+variables from the two pairs leaves two equations in three unknowns: M1A1
+for the first only.}
+
+\end{enumerate}
+\end{document}

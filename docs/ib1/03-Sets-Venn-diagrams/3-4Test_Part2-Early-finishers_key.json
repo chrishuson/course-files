@@ -1,0 +1,96 @@
+[
+  {
+    "problem_number": 1,
+    "topic_codes": [
+      "4.5"
+    ],
+    "total_marks": 6,
+    "answer_box_top_frac": 0.359,
+    "source": "Original. Survey percentages: 55% read news online (O), 30% read a printed newspaper (P), 20% neither. Both = 5%; exactly one = 75%; of print readers, 16.7% also read online. Percentage language, no probability.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Draw a Venn diagram and find the percentage who read both online and in print.",
+        "expected": {
+          "answer": "5%",
+          "regions": {
+            "O_only": 50,
+            "both": 5,
+            "P_only": 25,
+            "neither": 20
+          }
+        },
+        "tolerance": "Accept 5 or 5%.",
+        "notes": "M1 for n(O u P) = 100 - 20 = 80 used with the two totals (55 + 30 - both = 80), or a diagram with 20 outside and regions summing to 100. The diagram is not marked separately. Wrong methods: 55 + 30 - 20 = 65 or 100 - 55 - 30 = 15: M0A0."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Percentage who use exactly one of the two.",
+        "expected": {
+          "answer": "75%"
+        },
+        "tolerance": "Accept 75 or 75%.",
+        "notes": "M1 for adding the two one-set-only regions (50 + 25), or 80 - 5. Wrong methods: 55 + 30 = 85 (overlap counted twice) or 80 (overlap included): M0A0.",
+        "follow_through": "FT from (a): their one-set-only regions."
+      },
+      {
+        "label": "c",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Of the adults who read a printed newspaper, the percentage who also read online.",
+        "expected": {
+          "answer": "16.7%",
+          "full": "16.666...%"
+        },
+        "tolerance": "A1 for 16.7% (3 s.f.), the display with an ellipsis, or exact 50/3 %; accept 1/6. 16.67 or 16.6 with no ellipsis: A0.",
+        "notes": "M1 for the overlap divided by the print total (5/30). Wrong methods: 5/55 (out of online readers, 9.09%) or 5% (out of all adults): M0A0.",
+        "follow_through": "FT from (a): their overlap over 30."
+      }
+    ]
+  },
+  {
+    "problem_number": 2,
+    "topic_codes": [
+      "1.1"
+    ],
+    "total_marks": 6,
+    "answer_box_top_frac": 0.299,
+    "source": "Original. 3 x 3 system by elimination (no equation solver): 2x + 3y - z = 1, x - 2y + 3z = 11, 4x + y + 2z = 15; solution (3, -1, 2). Eliminating z: eq2 + 3 eq1 gives x + y = 2; eq3 + 2 eq1 gives 8x + 7y = 17. Topic code 1.1 stands in for prior-learning systems of equations, as in the Part 1 keys.",
+    "parts": [
+      {
+        "label": null,
+        "marks": 6,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "M1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "description": "Solve the 3 x 3 system by elimination, showing working.",
+        "expected": {
+          "x": 3,
+          "y": -1,
+          "z": 2
+        },
+        "tolerance": "Exact. Any order of elimination.",
+        "notes": "M1 for each elimination of the same variable from a different pair of equations; A1 for each correct two-variable equation (e.g. 7x + 7y = 14 and 8x + 7y = 17). A1 for both x = 3 and y = -1. A1 for z = 2. Answers with no elimination working (equation solver): no marks, since the question asks for elimination. Wrong method: eliminating different variables from the two pairs: M1A1 for the first only.",
+        "follow_through": "The last two A1 FT from their two-variable equations."
+      }
+    ]
+  }
+]

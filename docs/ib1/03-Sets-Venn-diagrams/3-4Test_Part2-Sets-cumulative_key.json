@@ -1,0 +1,413 @@
+[
+  {
+    "problem_number": 1,
+    "topic_codes": [
+      "4.5"
+    ],
+    "total_marks": 8,
+    "answer_box_top_frac": 0.17,
+    "source": "Original. Number sets true/false (i) 0.3 recurring in Q, (ii) pi in Q, (iii) sqrt16 in Z, (iv) Q subset Z; A = {x in Z | -3 < x <= 2}, B = {x in N | x < 4}: A n B and n(A u B); shade (A u B) n C' and A' n (B u C); expressions for A only + B only and A u (B n C). Answers to (c) are shaded on the printed diagrams above the answer box, so answer_box_top_frac is set by hand just above the problem label (0.17, well below the nickname box; see the 2026-12-03 Part 1 Q3 lesson).",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 2,
+        "mark_codes": [
+          "A1",
+          "A1"
+        ],
+        "description": "True or false: (i) 0.3 recurring in Q, (ii) pi in Q, (iii) sqrt(16) in Z, (iv) Q subset Z.",
+        "expected": {
+          "i": "True",
+          "ii": "False",
+          "iii": "True",
+          "iv": "False"
+        },
+        "tolerance": "True/False or T/F.",
+        "notes": "A2 for all four correct; A1 for three correct."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "A1",
+          "A1"
+        ],
+        "description": "A = {x in Z | -3 < x <= 2}, B = {x in N | x < 4}: list A n B and find n(A u B).",
+        "expected": {
+          "A_cap_B": "{0, 1, 2}",
+          "n_A_cup_B": 6
+        },
+        "tolerance": "Set braces optional; order does not matter. 0 is in N.",
+        "notes": "A1 for A n B = {0, 1, 2}. A1 for n(A u B) = 6 (A u B = {-2, -1, 0, 1, 2, 3}). Wrong methods: 0 left out of N gives A n B = {1, 2}: A0 for that mark (n(A u B) is still 6, since 0 is in A); -3 included in A gives 7: A0."
+      },
+      {
+        "label": "c",
+        "marks": 2,
+        "mark_codes": [
+          "A1",
+          "A1"
+        ],
+        "description": "Shade (i) (A u B) n C' and (ii) A' n (B u C) on printed three-set diagrams.",
+        "expected": {
+          "i": "A only, B only, and A n B outside C",
+          "ii": "B only, C only, and B n C outside A"
+        },
+        "tolerance": "Exact regions only.",
+        "notes": "A1 for each diagram with exactly the right three regions shaded. Common errors: (i) all of A u B shaded, including the parts inside C; (ii) B u C shaded without removing A, or all of A' shaded."
+      },
+      {
+        "label": "d",
+        "marks": 2,
+        "mark_codes": [
+          "A1",
+          "A1"
+        ],
+        "description": "Write expressions for (i) two-set diagram with A only and B only shaded; (ii) three-set diagram with A and B n C shaded.",
+        "expected": {
+          "i": "(A n B') u (A' n B)",
+          "ii": "A u (B n C)"
+        },
+        "tolerance": "Accept any correct equivalent: (i) (A u B) n (A n B)', (A u B) \\ (A n B); (ii) (B n C) u A.",
+        "notes": "A1 for each. Wrong methods: (i) A u B (overlap not shaded): A0; (ii) A u B n C with no brackets, or (A u B) n C: A0."
+      }
+    ]
+  },
+  {
+    "problem_number": 2,
+    "topic_codes": [
+      "4.5",
+      "4.6"
+    ],
+    "total_marks": 9,
+    "answer_box_top_frac": 0.125,
+    "source": "Original. Three-set Venn word problem, 60 students, bus (B) 29, subway (S) 22, on foot (W) 31; B n S 12, B n W 14, S n W 11; x all three; 10 none. x = 5; exactly one 23; P(W | S) = 1/2. Part (a) is answered on the printed diagram above the answer box (even page, no header), so answer_box_top_frac is set by hand to 0.125, just above the problem label.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 4,
+        "mark_codes": [
+          "A1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "description": "Complete the Venn diagram in terms of x.",
+        "expected": {
+          "centre": "x",
+          "B_S_only": "12 - x",
+          "B_W_only": "14 - x",
+          "S_W_only": "11 - x",
+          "B_only": "3 + x",
+          "S_only": "x - 1",
+          "W_only": "6 + x",
+          "none": 10
+        },
+        "tolerance": "Accept equivalent expressions in x (e.g. x + 3 for 3 + x).",
+        "notes": "A1 for x in the centre and the 'none' value outside the circles. A1 for the three two-set-only regions. A1A1 for the three one-set-only regions (A1 for two of the three). Wrong method: totals from the list written in the regions without subtracting: A0 for those regions."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Find x.",
+        "expected": {
+          "answer": 5
+        },
+        "tolerance": "Exact.",
+        "notes": "M1 for adding all eight regions (their expressions) and setting the sum equal to the group size. Wrong method: 45 + x = 60, x = 15 (the 10 outside left out): M0A0.",
+        "follow_through": "FT from (a): x found correctly from their region expressions."
+      },
+      {
+        "label": "c",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Number who used exactly one of the three.",
+        "expected": {
+          "answer": 23
+        },
+        "tolerance": "Exact.",
+        "notes": "M1 for adding their three one-set-only regions.",
+        "follow_through": "FT from (a) and (b)."
+      },
+      {
+        "label": "d",
+        "marks": 1,
+        "mark_codes": [
+          "A1"
+        ],
+        "description": "Given a student travelled by subway, probability they also travelled on foot.",
+        "expected": {
+          "answer": "1/2"
+        },
+        "tolerance": "Accept 11/22, 0.5.",
+        "notes": "A1. Wrong methods: 6/22 (S n W only), 11/31 (divided by n(W)), 11/60: A0.",
+        "follow_through": "FT from their diagram."
+      }
+    ]
+  },
+  {
+    "problem_number": 3,
+    "topic_codes": [
+      "1.2",
+      "1.3",
+      "1.8"
+    ],
+    "total_marks": 9,
+    "answer_box_top_frac": 0.395,
+    "source": "Original. Arithmetic u_3 = 17, u_8 = 42; spending multiplier 20 million euros, 75% re-spent: round 4, S_infinity, least rounds for total over 75 million.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Arithmetic sequence with u_3 = 17 and u_8 = 42: find d and u_1.",
+        "expected": {
+          "d": 5,
+          "u1": 7
+        },
+        "tolerance": "Exact.",
+        "notes": "M1 for two equations in u1 and d (a GDC solve counts when the equations are written), or for d = difference of terms over difference of positions. A1 d. A1 u1. Wrong method: u1 = 17 - 3(5) = 2: A0.",
+        "follow_through": "FT for u1 from their d."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Amount spent in round 4 (20 million, ratio 0.75), in million euros.",
+        "expected": {
+          "answer": "8.4375"
+        },
+        "tolerance": "Exact 8.4375 or 8.44 (3 s.f.).",
+        "notes": "M1 for a geometric term with the given ratio and power 3. Wrong method: 20(0.75)^4 = 6.33: M0A0."
+      },
+      {
+        "label": "c",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Total amount spent as the rounds continue indefinitely (sum to infinity).",
+        "expected": {
+          "answer": 80
+        },
+        "tolerance": "Exact (million euros).",
+        "notes": "M1 for substituting into u1/(1 - r). Wrong method: 20/0.75: M0A0."
+      },
+      {
+        "label": "d",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Least number of rounds for the total spent to exceed 75 million euros.",
+        "expected": {
+          "answer": 10
+        },
+        "tolerance": "Exact (a whole number of rounds).",
+        "notes": "M1 for the inequality or equation in S_n, or a GDC table of S_n showing the two values either side of the target. S_9 = 73.99..., S_10 = 75.49... Wrong method: 9 (rounding 9.63... down): A0.",
+        "follow_through": "FT from (c)."
+      }
+    ]
+  },
+  {
+    "problem_number": 4,
+    "topic_codes": [
+      "1.4"
+    ],
+    "total_marks": 8,
+    "answer_box_top_frac": 0.349,
+    "source": "Original. Elena, 5000 euros at 3.6% compounded monthly: value after 5 years; complete years to exceed 7000; Account B 3.7% compounded annually and Account C 4% simple after 5 years (C greatest).",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Value of 5000 euros at 3.6% compounded monthly after 5 years.",
+        "expected": {
+          "answer": "5984.47",
+          "full": "5984.4740..."
+        },
+        "tolerance": "Accept 2 d.p., 3 s.f. or the calculator display with an ellipsis; a value cut short otherwise earns A0 for accuracy.",
+        "notes": "M1 for the monthly rate with 60 periods, or a TVM entry with N = 60, P/Y = C/Y = 12. Wrong method: the annual rate with 60 periods: M0A0."
+      },
+      {
+        "label": "b",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Complete years until the value is first greater than 7000 euros.",
+        "expected": {
+          "answer": 10
+        },
+        "tolerance": "Exact (complete years).",
+        "notes": "M1 for the inequality or equation with the monthly rate, or TVM with the target FV, or a GDC table. A1 for the values either side of the target (or the solution for n). A1 for the whole number of years. After 9 years 6909.88..., after 10 years 7162.78...; n = 9.36... Wrong method: 9 (rounding down): A0. Note: annual compounding at 3.6% also gives 10 years, so the M1 needs the monthly working or TVM entry."
+      },
+      {
+        "label": "c",
+        "marks": 3,
+        "mark_codes": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "description": "Values after 5 years in Account B (3.7% compounded annually) and Account C (4% simple), and which of A, B, C is greatest.",
+        "expected": {
+          "B": "5996.03",
+          "B_full": "5996.0298...",
+          "C": "6000",
+          "greatest": "C"
+        },
+        "tolerance": "Accept 2 d.p., 3 s.f. or the calculator display with an ellipsis; a value cut short otherwise earns A0 for accuracy.",
+        "notes": "A1 for each value. The last A1 for the correct account, FT from their three values. Wrong method: simple interest treated as compound: A0 for C.",
+        "follow_through": "Final A1 FT from their values in (a) and (c)."
+      }
+    ]
+  },
+  {
+    "problem_number": 5,
+    "topic_codes": [
+      "2.1"
+    ],
+    "total_marks": 8,
+    "answer_box_top_frac": 0.355,
+    "source": "Original. L1: 2x + 5y = 20; gradient; L2 perpendicular through P(3, -3) in ax + by = d form; intersection by elimination (5, 2).",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Gradient of L1: 2x + 5y = 20.",
+        "expected": {
+          "answer": "-2/5"
+        },
+        "tolerance": "Accept the decimal.",
+        "notes": "M1 for rearranging to y = mx + c, or for -a/b. Wrong methods: 2/5 or -5/2: A0."
+      },
+      {
+        "label": "b",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "M1",
+          "A1"
+        ],
+        "description": "Equation of L2, perpendicular to L1 through P(3, -3), in the form ax + by = d with integers.",
+        "expected": {
+          "answer": "5x - 2y = 21"
+        },
+        "tolerance": "Accept any integer multiple, e.g. 10x - 4y = 42 or -5x + 2y = -21.",
+        "notes": "M1 for the negative reciprocal of their gradient. M1 for using their gradient with P. A1 for the form ax + by = d with integer coefficients.",
+        "follow_through": "FT from (a)."
+      },
+      {
+        "label": "c",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Solve the system to find where L1 and L2 meet.",
+        "expected": {
+          "x": 5,
+          "y": 2
+        },
+        "tolerance": "Accept the coordinate pair or x = , y = .",
+        "notes": "M1 for eliminating one variable (or substitution). A1 x. A1 y. A GDC answer with no working: M0A1A1.",
+        "follow_through": "FT from (b)."
+      }
+    ]
+  },
+  {
+    "problem_number": 6,
+    "topic_codes": [
+      "1.5",
+      "1.7"
+    ],
+    "total_marks": 8,
+    "answer_box_top_frac": 0.385,
+    "source": "Original. 10/sqrt5 + sqrt45 = 5 sqrt5; (sqrt3 + 1)/(sqrt3 - 1) = 2 + sqrt3; (16/81)^(-3/4) = 27/8; (1/9)^x = 27^(x + 5), x = -3. Exact answers.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Write 10/sqrt(5) + sqrt(45) in the form k sqrt(5).",
+        "expected": {
+          "answer": "5 sqrt(5)"
+        },
+        "tolerance": "Accept k = 5.",
+        "notes": "M1 for rationalizing 10/sqrt5 (= 2 sqrt5) or simplifying sqrt45 (= 3 sqrt5)."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Write (sqrt3 + 1)/(sqrt3 - 1) in the form a + b sqrt3.",
+        "expected": {
+          "answer": "2 + sqrt(3)"
+        },
+        "tolerance": "Accept a = 2, b = 1.",
+        "notes": "M1 for multiplying numerator and denominator by sqrt3 + 1."
+      },
+      {
+        "label": "c",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Exact value of (16/81)^(-3/4).",
+        "expected": {
+          "answer": "27/8"
+        },
+        "tolerance": "Accept 3.375 (exact).",
+        "notes": "M1 for the reciprocal (negative power) or the root. Wrong method: 8/27 (negative sign ignored): M0A0."
+      },
+      {
+        "label": "d",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Solve (1/9)^x = 27^(x + 5).",
+        "expected": {
+          "answer": -3
+        },
+        "tolerance": "Exact.",
+        "notes": "M1 for writing both sides with the same base correctly (both powers right); a wrong power of the base earns M0A0. 3^(-2x) = 3^(3x + 15). Wrong method: 1/9 written as 3^2 gives x = -15: M0A0."
+      }
+    ]
+  }
+]
