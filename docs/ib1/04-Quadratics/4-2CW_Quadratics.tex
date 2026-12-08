@@ -1,0 +1,160 @@
+\documentclass[12pt, twoside]{article}
+\input{../preamble}
+
+\fancyhead[LO]{La Scuola d'Italia / Dr.\ Huson / IB Math 11 \\* 8 December 2026}
+\fancyhead[RO]{\fbox{\begin{minipage}{6cm}\footnotesize Nickname:\\[0.5cm]\end{minipage}}}
+\fancyfoot[C]{\thepage}
+
+\begin{document}
+\subsubsection*{4.2 Classwork: Quadratics in Context}
+
+Use your GDC in this classwork. Write down what you entered, and give
+answers correct to three significant figures unless they are exact.
+
+\begin{enumerate}[itemsep=0.15cm]
+
+%--- Problem 1 (GDC): height of a kicked ball; c in context, maximum by GDC or -b/2a, landing time (positive root only), time above 8 m by intersection, domain [12 marks] ---
+%--- Source: Original (AA SL 2.4, 2.6); standard IB projectile model ---
+\item[1.]
+A ball is kicked up from the top of a low wall. Its height above the
+ground, $h$ metres, $t$ seconds after it is kicked, is modelled by
+\[
+h(t) = -4.9t^{2} + 14t + 1.2 .
+\]
+\begin{enumerate}[itemsep=0.1cm]
+  \item Write down the height of the wall. \vfill
+  \item Find the maximum height of the ball, and the time at which it
+  reaches it. \vfill
+  \item Find the time at which the ball hits the ground. \vfill
+  \item Find the length of time for which the ball is more than $8$ metres
+  above the ground. \vfill
+  \item Write down a suitable domain for the function $h$ in this model.
+  \vfill
+\end{enumerate}
+
+\newpage
+
+%--- Problem 2 (GDC): basketball path y = ax^2 + bx + c through three points; 3 x 3 system for a, b, c by GDC; maximum height; height at a defender's position (blocked, so comparing the maximum height gives the wrong conclusion); where it would land [13 marks] ---
+%--- Source: Original (AA SL 1.1 systems, 2.4, 2.6); links to the 3 x 3 systems of 2-10CW ---
+\item[2.]
+A basketball player throws the ball towards the hoop. The path of the ball
+is modelled by $y = ax^{2} + bx + c$, where $x$ is the horizontal distance
+from the player and $y$ is the height above the floor, both in metres.
+
+The ball leaves the player's hands at $(0,\ 2.2)$, passes through
+$(2,\ 3.8)$, and goes through the centre of the hoop at $(5,\ 3.05)$.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[axis lines=left, xlabel={$x$}, ylabel={$y$},
+  ylabel style={rotate=-90}, xmin=0, xmax=6, ymin=0, ymax=5,
+  xtick={1,2,...,5}, ytick={1,2,3,4},
+  width=11cm, height=6.2cm, samples=60, clip=false]
+  \addplot[thick, dashed, domain=0:5] {-0.21*x^2 + 1.22*x + 2.2};
+  \node[circle, fill, inner sep=1.5pt] at (axis cs:0,2.2) {};
+  \node[circle, fill, inner sep=1.5pt] at (axis cs:2,3.8) {};
+  \node[circle, fill, inner sep=1.5pt] at (axis cs:5,3.05) {};
+  \node[anchor=north west] at (axis cs:0.05,2.1) {$(0,\ 2.2)$};
+  \node[anchor=north] at (axis cs:2,3.6) {$(2,\ 3.8)$};
+  \node[anchor=north] at (axis cs:5,2.85) {hoop $(5,\ 3.05)$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Use the three points to write down three equations in $a$, $b$ and
+  $c$. \vfill
+  \item Use your GDC to find the values of $a$, $b$ and $c$. \vfill
+  \item Find the maximum height of the ball, and its horizontal distance
+  from the player at that moment. \vfill
+  \item A defender stands $1.2$ metres from the player and can reach a
+  height of $3.5$ metres. Determine whether the defender can block the
+  ball. \vfill
+  \item On another throw along the same path, the ball misses the hoop and
+  keeps going. Find the horizontal distance from the player at which it
+  hits the floor. \vfill
+\end{enumerate}
+
+\newpage
+
+%--- Problem 3: system of two quadratics; show the equation, solve by factorising, coordinates; sketch both on a grid; maximum vertical distance between the graphs; translated system solved with the GDC [16 marks] ---
+%--- Source: Original (AA SL 2.4, 2.6, 2.11); standard IB "intersection of two curves" format ---
+\item[3.]
+Let $f(x) = x^{2} - 4x + 1$ and $g(x) = -x^{2} + 2x + 9$.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Show that the $x$-coordinates of the points where the graphs of $f$
+  and $g$ intersect satisfy the equation $x^{2} - 3x - 4 = 0$. \vfill
+  \item Hence find the coordinates of the two points of intersection.
+  \vfill \vfill
+\end{enumerate}
+
+\newpage
+
+\noindent
+\begin{minipage}[t]{0.42\linewidth}
+\vspace{0pt}
+\begin{enumerate}[itemsep=0.1cm]
+  \item[(c)] Sketch the graphs of $f$ and $g$ on the grid. Label the
+  vertex of each graph and the two points of intersection. Use your GDC
+  to check.
+\end{enumerate}
+\end{minipage}%
+\begin{minipage}[t]{0.58\linewidth}
+\vspace{0pt}
+\begin{flushright}
+\begin{tikzpicture}[x=0.85cm, y=0.5cm]
+  \draw [thin, color=gray, xstep=1, ystep=1] (-2.5,-4.5) grid (5.5,11.5);
+  \foreach \x in {-2,-1,1,2,3,4,5}
+    \draw[shift={(\x,0)}, color=black] (0pt,-2pt) -- (0pt,2pt) node[below] {\small $\x$};
+  \foreach \y in {-4,-2,2,4,6,8,10}
+    \draw[shift={(0,\y)}, color=black] (2pt,0pt) -- (-2pt,0pt) node[left] {\small $\y$};
+  \draw [thick, ->] (-2.7,0) -- (5.9,0) node [right] {$x$};
+  \draw [thick, ->] (0,-4.7) -- (0,12) node [right] {$y$};
+  % solution curves: uncomment to check
+  % \draw[thick, domain=-1.3:5.3, samples=60] plot (\x, {\x*\x - 4*\x + 1});
+  % \draw[thick, dashed, domain=-1.6:3.6, samples=60] plot (\x, {-\x*\x + 2*\x + 9});
+\end{tikzpicture}
+\end{flushright}
+\end{minipage}
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item[(d)] For $-1 \le x \le 4$, the graph of $g$ is above the graph of
+  $f$. Find the greatest vertical distance between the two graphs in this
+  interval. \vfill
+  \item[(e)] The graph of $g$ is translated $3$ units down to give the
+  graph of $h$. Use your GDC to find the coordinates of the points where
+  the graphs of $f$ and $h$ intersect. \vfill
+\end{enumerate}
+
+\newpage
+
+%--- Problem 4: IB-style transformations; complete the square; vertex; describe y = x^2 -> f in words (stretch before downward translation); reflect then translate to give g in ax^2+bx+c; vertex and range of g; graphs of f and g touch (discriminant zero) [17 marks] ---
+%--- Source: Original (AA SL 2.6, 2.7, 2.11); structure of AA SL Paper 1 transformation questions ---
+\item[4.]
+Let $f(x) = 2x^{2} - 12x + 13$.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Write $f(x)$ in the form $a(x - h)^{2} + k$. \vfill
+  \item Write down the coordinates of the vertex of the graph of $f$.
+  \vfill
+  \item Describe fully a sequence of transformations that maps the graph of
+  $y = x^{2}$ onto the graph of $y = f(x)$. \vfill
+\end{enumerate}
+
+\newpage
+
+The graph of $f$ is reflected in the $x$-axis, and then translated by the
+vector $\begin{pmatrix} -4 \\ 6 \end{pmatrix}$, to give the graph of $g$.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item[(d)] Find $g(x)$, giving your answer in the form $ax^{2} + bx + c$.
+  \vfill \vfill
+  \item[(e)] Write down the coordinates of the vertex of the graph of $g$,
+  and the range of $g$. \vfill
+  \item[(f)] Show that the graphs of $f$ and $g$ meet at exactly one point,
+  and find the coordinates of this point. \vfill \vfill
+\end{enumerate}
+
+\end{enumerate}
+\end{document}

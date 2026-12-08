@@ -1,0 +1,149 @@
+\documentclass[12pt, twoside]{article}
+\input{../preamble}
+
+\fancyhead[LO]{La Scuola d'Italia / Dr.\ Huson / IB Math 12 \\* 9 December 2026}
+\fancyhead[RO]{\fbox{\begin{minipage}{6cm}\footnotesize Nickname:\\[0.5cm]\end{minipage}}}
+\fancyfoot[C]{\thepage}
+
+\begin{document}
+\subsubsection*{3.12 Test: Trigonometry}
+
+Problems 1 and 2: \textbf{no calculator}. Problems 3 and 4: a calculator is
+allowed. Give answers exactly, or correct to three significant figures.
+Angles are in radians unless they are given in degrees. Diagrams are not to
+scale.
+
+\begin{enumerate}[itemsep=0.15cm]
+
+%--- Problem 1: Triangle AB = 3, AC = 6, cos A = 1/3: sin A = 2 sqrt2/3, exact area 6 sqrt2, BC = sqrt33 [7 marks] ---
+%--- Source: Original (AA SL 3.2, 3.6); exact-triangle pattern of AA SL 2023 Nov P1 TZ2 Q05 ---
+\item[1.] [Maximum mark: 7] \hfill \textbf{No calculator}
+
+In triangle $ABC$, $AB = 3\,\text{cm}$, $AC = 6\,\text{cm}$ and
+$\cos B\hat{A}C = \dfrac{1}{3}$.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (1.0,2.83);
+  \coordinate (C) at (6,0);
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw (0.6,0) arc (0:70.5:0.6);
+  \node[left] at (A) {$A$};
+  \node[above] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[left] at (0.5,1.45) {$3\,\text{cm}$};
+  \node[below] at (3,0) {$6\,\text{cm}$};
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Find the exact value of $\sin B\hat{A}C$. \hfill [3]
+  \item Find the exact area of triangle $ABC$. \hfill [2]
+  \item Find the exact length of $BC$. \hfill [2]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,10.2);
+  \foreach \y in {1,2,...,9} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 2: Show 2 sin^2 x + 3 cos x = 3 is 2cos^2 x - 3cos x + 1 = 0; hence solve in degrees (0, 60, 300, 360); solve sqrt2 cos 2x = 1 on [0, pi] (pi/8, 7pi/8) [10 marks] ---
+%--- Source: Original (AA SL 3.6, 3.8); show-that-then-hence pattern of AA SL 2023 May P1 TZ1 Q04, degree interval as AA SL 2024 May P1 TZ2 Q02 ---
+\item[2.] [Maximum mark: 10] \hfill \textbf{No calculator}
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Show that the equation $2\sin^{2}x + 3\cos x = 3$ can be written in
+  the form\\ $2\cos^{2}x - 3\cos x + 1 = 0$. \hfill [2]
+  \item Hence solve the equation $2\sin^{2}x + 3\cos x = 3$ for
+  $0^\circ \le x \le 360^\circ$. \hfill [5]
+  \item Solve the equation $\sqrt{2}\cos 2x = 1$ for $0 \le x \le \pi$.
+  Give your answers as exact multiples of $\pi$. \hfill [3]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,18.4);
+  \foreach \y in {1,2,...,18} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 3: Bearings: 18 km on 040 to A, then 11 km on 115 to B; show angle PAB = 105 deg; PB = 23.4 km; bearing of B from P = 067 deg [8 marks] ---
+%--- Source: Original (AA SL 3.2, 3.3); bearings pattern of AA SL 2025 Nov P2 TZ3 Q02 and 3-5PQ problem 2 ---
+\item[3.] [Maximum mark: 8] \hfill \textbf{Calculator allowed}
+
+\begin{minipage}[t]{0.5\linewidth}
+A ship leaves port $P$ and sails $18\,\text{km}$ on a bearing of
+$040^\circ$ to point $A$. It then sails $11\,\text{km}$ on a bearing of
+$115^\circ$ to point $B$.
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.44\linewidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}[scale=0.26]
+  \coordinate (P) at (0,0);
+  \coordinate (A) at (11.570,13.789);
+  \coordinate (B) at (21.539,9.140);
+  \draw[->] (P) -- ++(0,5.5) node[above] {\footnotesize $N$};
+  \draw[->] (A) -- ++(0,4.5) node[above] {\footnotesize $N$};
+  \draw[thick] (P) -- (A) -- (B);
+  \draw[dashed] (P) -- (B);
+  \draw (0,2.6) arc (90:50:2.6);
+  \node at (72:4.1) {\footnotesize $40^\circ$};
+  \draw (11.570,16.289) arc (90:-25:2.5);
+  \node at (15.3,16.6) {\footnotesize $115^\circ$};
+  \fill (P) circle (5pt); \fill (A) circle (5pt); \fill (B) circle (5pt);
+  \node[left] at (P) {$P$};
+  \node[above left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above left, inner sep=2pt] at (5.79,6.89) {\footnotesize $18\,\text{km}$};
+  \node[below left, inner sep=2pt] at (16.55,11.46) {\footnotesize $11\,\text{km}$};
+\end{tikzpicture}
+\end{minipage}
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Show that $P\hat{A}B = 105^\circ$. \hfill [2]
+  \item Find the distance $PB$. \hfill [3]
+  \item Find the bearing of $B$ from $P$. \hfill [3]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,12.4);
+  \foreach \y in {1,2,...,12} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\newpage
+
+%--- Problem 4: Greenhouse temperature T(t) = a sin(b(t - c)) + d, max 24 at 15:00, min 8 at 03:00: a = 8, d = 16, show b = pi/12, c = 9, T(10) = 18.1, time above 21 deg C = 6.84 h [11 marks] ---
+%--- Source: Original (AA SL 3.7, 3.8); modelling pattern of AA SL 2021 Nov P2 Q08 and 3-6Q problem 4 ---
+\item[4.] [Maximum mark: 11] \hfill \textbf{Calculator allowed}
+
+The temperature in a greenhouse, $T\,^\circ\text{C}$, $t$ hours after
+midnight, is modelled by
+\[
+  T(t) = a\sin\bigl(b(t - c)\bigr) + d, \qquad 0 \le t \le 24,
+\]
+where $a,\ b,\ d > 0$ and $0 < c < 12$. The maximum temperature,
+$24\,^\circ\text{C}$, occurs at 15:00, and the minimum temperature,
+$8\,^\circ\text{C}$, occurs at 03:00.
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Find the value of $a$ and the value of $d$. \hfill [2]
+  \item Show that $b = \dfrac{\pi}{12}$. \hfill [2]
+  \item Find the value of $c$. \hfill [2]
+  \item Find the temperature at 10:00. \hfill [2]
+  \item A fan switches on when the temperature is above
+  $21\,^\circ\text{C}$. Find the length of time each day for which the fan
+  is on. \hfill [3]
+\end{enumerate}
+
+\begin{tikzpicture}
+  \draw (-0.6,0) rectangle (14.6,14.2);
+  \foreach \y in {1,2,...,13} \draw[dotted] (0,\y)--(14.1,\y);
+\end{tikzpicture}
+
+\end{enumerate}
+\end{document}

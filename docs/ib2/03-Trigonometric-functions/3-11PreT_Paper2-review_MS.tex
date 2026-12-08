@@ -1,0 +1,164 @@
+\documentclass[12pt, twoside]{article}
+\input{../preamble}
+
+\fancyhead[LE]{\thepage}
+\fancyhead[RO]{Markscheme}
+\fancyhead[LO]{La Scuola d'Italia / Dr.\ Huson / IB Math 12 \\* 8 December 2026}
+
+\begin{document}
+\subsubsection*{3.11 Pre-Test: Paper 2 Review --- Markscheme}
+
+% All four problems are past IB Paper 2 items with their original numbers and
+% IB mark allocations. Wrong-method check (markscheme-spec.md section 23):
+% numbers kept as set by the IB on purpose; likely wrong methods are noted.
+
+\textbf{GDC habits for Paper 2.} Set the mode before you start: radians
+unless the question uses degrees. Solve $f(t) = k$ by graphing
+$y = f(t)$ and $y = k$ and using \emph{intersect}; a length of time is the
+difference of two intersection values. Store intermediate values in the
+calculator and round only the final answer to $3$ s.f.
+
+\begin{enumerate}[itemsep=0.1cm]
+
+%--- Problem 1: Ambiguous case, smallest perimeter [5 marks] ---
+\item[1.] [Maximum mark: 5]
+
+$AC = 12$, $CB = 7$, $B\hat{A}C = 25^\circ$. Two triangles fit these data
+($CB < AC$, and $CB > 12\sin 25^\circ = 5.07$).
+
+\textbf{Either} (cosine rule, $AB = x$)
+
+$7^{2} = 12^{2} + x^{2} - 2 \times 12 \times x\cos 25^\circ$ \hfill
+\textbf{(M1)(A1)}
+
+$x^{2} - 21.7513\ldots x + 95 = 0$
+
+$x = 6.05068\ldots$ \quad or \quad $x = 15.7007\ldots$ \hfill \textbf{(A1)}
+
+smaller value: perimeter $= 12 + 7 + 6.05068\ldots$ \hfill \textbf{(M1)}
+
+\textbf{Or} (sine rule)
+
+$\dfrac{\sin \hat{B}}{12} = \dfrac{\sin 25^\circ}{7}$, \quad
+$\hat{B} = 46.4263\ldots^\circ$ or $133.573\ldots^\circ$ \hfill
+\textbf{(M1)(A1)}
+
+$\hat{C} = 108.573\ldots^\circ$ or $21.4263\ldots^\circ$ \hfill
+\textbf{(A1)}
+
+acute $\hat{C}$: $AB = \dfrac{7\sin 21.4263\ldots^\circ}{\sin 25^\circ}
+= 6.05068\ldots$ \hfill \textbf{(M1)}
+
+\textbf{Then} perimeter $= 25.0506\ldots = 25.1$ \hfill \textbf{A1}
+
+\emph{The smallest perimeter comes from the shorter side $AB$, which goes
+with the obtuse angle at $B$. Wrong method: only the acute
+$\hat{B} = 46.4^\circ$ gives $AB = 15.7$ and perimeter $34.7$: (M1)(A1)(A1)
+(M0)A0. Radian mode in the sine rule gives nonsense values.}
+
+\newpage
+
+%--- Problem 2: Dungeness harbour tide [13 marks] ---
+\item[2.] [Maximum mark: 13]
+
+$H(t) = a\sin\bigl(b(t - c)\bigr) + d$; high tides at $t = 4.5$ and
+$t = 16.5$; $2.2 \le H \le 6.8$.
+
+\textbf{(a)} $12 = \dfrac{2\pi}{b}$ \quad or \quad $b = \dfrac{2\pi}{12}$
+\hfill \textbf{A1}
+
+$b = \dfrac{\pi}{6}$ \hfill \textbf{AG}
+
+\textbf{(b)} $a = \dfrac{6.8 - 2.2}{2}$ \hfill \textbf{(M1)}
+
+$a = 2.3$ (m) \hfill \textbf{A1}
+
+\textbf{(c)} $d = \dfrac{6.8 + 2.2}{2}$ \hfill \textbf{(M1)}
+
+$d = 4.5$ (m) \hfill \textbf{A1}
+
+\textbf{(d)} \textbf{Method 1} \quad
+$6.8 = 2.3\sin\left(\dfrac{\pi}{6}(4.5 - c)\right) + 4.5$ \hfill
+\textbf{(A1)}
+
+attempt to solve, e.g.\ $\dfrac{\pi}{6}(4.5 - c) = \dfrac{\pi}{2}$ \hfill
+\textbf{(M1)}
+
+$c = 1.5$ \hfill \textbf{A1}
+
+\emph{Method 2: a sine curve reaches its maximum a quarter period after it
+crosses the midline going up. A quarter period is $\frac{12}{4} = 3$, so
+$4.5 - c = 3$, (M1)(A1), and $c = 1.5$, A1.}
+
+\emph{Wrong method: $c = 4.5$ (the time of the maximum, as for a cosine
+model) gives $H(4.5) = 4.5$, not $6.8$: A0M0A0.}
+
+\textbf{(e)} $H(12) = 2.3\sin\left(\dfrac{\pi}{6}(12 - 1.5)\right) + 4.5$
+\hfill \textbf{(M1)}
+
+$= 2.87365\ldots = 2.87$ (m) \hfill \textbf{A1}
+
+\emph{Wrong method: degree mode gives $H(12) = 4.72$, M1A0.}
+
+\textbf{(f)} $2.3\sin\left(\dfrac{\pi}{6}(t - 1.5)\right) + 4.5 = 5$
+\hfill \textbf{(M1)}
+
+$t = 1.91852\ldots,\ 7.08147\ldots$ (and $13.9185\ldots,\ 19.0814\ldots$)
+\hfill \textbf{(A1)}
+
+total time $= 2 \times (7.08147\ldots - 1.91852\ldots) = 10.3258\ldots$
+
+$= 10.3$ hours \hfill \textbf{A1}
+
+\emph{Accept $10$. A $24$-hour day holds two periods. Wrong method: one
+interval only, $5.16$ hours, (M1)(A1)A0.}
+
+\newpage
+
+%--- Problem 3: Logo segments [6 marks] ---
+\item[3.] [Maximum mark: 6]
+
+\textbf{(a)} segment $=$ sector $-$ triangle:
+$\dfrac{1}{2}(2)^{2}\theta - \dfrac{1}{2}(2)^{2}\sin\theta$ \hfill
+\textbf{(M1)(A1)}
+
+area $= 2\theta - 2\sin\theta$ \hfill \textbf{A1}
+
+\textbf{(b)} \textbf{Either} \quad $5 \times 4 - 2(2\theta - 2\sin\theta)
+= 13.4$ \hfill \textbf{(M1)(A1)}
+
+\textbf{Or} \quad one segment $= \dfrac{20 - 13.4}{2} = 3.3$, so
+$2\theta - 2\sin\theta = 3.3$ \hfill \textbf{(M1)(A1)}
+
+$\theta = 2.35672\ldots = 2.36$ \hfill \textbf{A1}
+
+\emph{Solve with the GDC (graph both sides and intersect, or the numerical
+solver), in radian mode. Do not accept an answer in degrees. Award
+(M1)(A1)A0 if there is more than one solution. Degree mode gives
+$135.030\ldots$: (M1)(A1 FT)A0.}
+
+\bigskip \hrule \bigskip
+
+%--- Problem 4: Bearings, sine rule [5 marks] ---
+\item[4.] [Maximum mark: 5]
+
+\textbf{(a)} $L\hat{P}B = 90^\circ - 56^\circ = 34^\circ$ \hfill
+\textbf{A1}
+
+\textbf{(b)} $L\hat{B}P = 290^\circ - 270^\circ = 20^\circ$ \hfill
+\textbf{(A1)}
+
+\emph{$BP$ points due west, bearing $270^\circ$; $BL$ is on a bearing of
+$290^\circ$.}
+
+$\dfrac{LB}{\sin 34^\circ} = \dfrac{5}{\sin 20^\circ}$ \hfill
+\textbf{(M1)(A1)}
+
+$LB = 8.17485\ldots = 8.17$ (km) \hfill \textbf{A1}
+
+\emph{Wrong methods: pairing $5$ with $\sin 34^\circ$ (the wrong opposite
+angle) gives $LB = 3.06$: (M1)(A0)A0. Using $L\hat{B}P = 70^\circ$
+($360^\circ - 290^\circ$) gives $2.98$: (A0)(M1)(A1 FT)A0 FT.}
+
+\end{enumerate}
+\end{document}
