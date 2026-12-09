@@ -1,0 +1,105 @@
+\documentclass[12pt, twoside]{article}
+\input{../preamble}
+
+\fancyhead[LO]{La Scuola d'Italia / Dr.\ Huson / IB Math 11 \\* 9 December 2026}
+\fancyhead[RO]{\fbox{\begin{minipage}{6cm}\footnotesize Nickname:\\[0.5cm]\end{minipage}}}
+\fancyfoot[C]{\thepage}
+
+\begin{document}
+\subsubsection*{4.3 Classwork: Quadratic Models}
+
+You may use your GDC. Give answers correct to three significant figures
+unless they are exact.
+
+\begin{enumerate}[itemsep=0.15cm]
+
+%--- Problem 1: ball thrown up from a roof, integer model -5(t - 7)(t + 1); c, vertex (h, k) and intercepts p, q read against a labelled sketch; meaning of the negative intercept; domain and range [16 marks] ---
+%--- Source: Original (AA SL 2.4, 2.6); easier companion to 4-2CW Problem 1 ---
+\item[1.]
+\begin{minipage}[t]{0.56\linewidth}
+A ball is thrown upwards from the roof of a building. Its height above the
+ground, $y$ metres, $t$ seconds after it is thrown, is modelled by
+\[
+y = -5t^{2} + 30t + 35 .
+\]
+The sketch shows the graph, with the $y$-intercept $(0,\ c)$, the vertex
+$(h,\ k)$, and the intercepts $(p,\ 0)$ and $(q,\ 0)$ on the $t$-axis.
+\end{minipage}%
+\begin{minipage}[t]{0.44\linewidth}
+\vspace{0pt}
+\begin{flushright}
+\begin{tikzpicture}
+\begin{axis}[axis lines=middle, xlabel={$t$}, ylabel={$y$},
+  xtick=\empty, ytick=\empty, xmin=-2, xmax=8.6, ymin=-12, ymax=98,
+  width=6.6cm, height=5.6cm, samples=80, clip=false]
+  \addplot[thick, domain=-1.25:7.2] {-5*x^2 + 30*x + 35};
+  \node[circle, fill, inner sep=1.5pt] at (axis cs:0,35) {};
+  \node[anchor=east] at (axis cs:-0.1,44) {$(0,\ c)$};
+  \node[circle, fill, inner sep=1.5pt] at (axis cs:3,80) {};
+  \node[anchor=south] at (axis cs:3,81) {$(h,\ k)$};
+  \node[circle, fill, inner sep=1.5pt] at (axis cs:7,0) {};
+  \node[anchor=north east] at (axis cs:7,-1) {$(p,\ 0)$};
+  \node[circle, fill, inner sep=1.5pt] at (axis cs:-1,0) {};
+  \node[anchor=north east] at (axis cs:-1,-1) {$(q,\ 0)$};
+\end{axis}
+\end{tikzpicture}
+
+{\footnotesize diagram not to scale}
+\end{flushright}
+\end{minipage}
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Write down the value of $c$. Explain what $c$ represents in this
+  situation. \vfill
+  \item Find $h$ and $k$. Explain what $k$ represents. \vfill
+  \item Show that $y = -5(t - 7)(t + 1)$. Hence write down the values of
+  $p$ and $q$. \vfill
+  \item Write down the time at which the ball hits the ground. \vfill
+  \item The intercept $(q,\ 0)$ has a negative value of $t$. Explain what
+  it would represent, and why it is not part of this model. \vfill
+  \item Write down the domain and the range of the model. \vfill
+\end{enumerate}
+
+\newpage
+
+%--- Problem 2 (GDC): diver from a 3 m springboard, decimal model; c, vertex and zeros by GDC; meaning of the negative zero; sketch with the model part solid and the rest dashed [12 marks] ---
+%--- Source: Original (AA SL 2.4, 2.6); easier companion to 4-2CW Problem 1 ---
+\item[2.]
+A diver jumps up from a springboard above a swimming pool. The diver's height above
+the water, $y$ metres, $t$ seconds after leaving the board, is modelled
+by
+\[
+y = -4.9t^{2} + 4t + 3 .
+\]
+
+\begin{enumerate}[itemsep=0.1cm]
+  \item Write down the height of the springboard above the water. \vfill
+  \item Use your GDC to find the vertex $(h,\ k)$ of the graph. Explain
+  what $h$ and $k$ represent. \vfill
+  \item Use your GDC to find the two intercepts on the $t$-axis. Which one
+  gives the time at which the diver enters the water? \vfill
+  \item Explain what the other intercept would represent, and why it is
+  not part of this model. \vfill
+  \item Sketch the graph on the grid. Label the $y$-intercept, the vertex
+  and both $t$-intercepts with their coordinates. Draw the part of the
+  graph that models the dive with a solid line, and the rest with a dashed
+  line.
+
+  \begin{center}
+  \begin{tikzpicture}[x=5.6cm, y=1.1cm]
+    \draw [thin, color=gray, xstep=0.1, ystep=0.5] (-0.6,-0.5) grid (1.4,4.5);
+    \foreach \x in {-0.6,-0.4,-0.2,0.2,0.4,0.6,0.8,1.0,1.2,1.4}
+      \draw[shift={(\x,0)}, color=black] (0pt,-2pt) -- (0pt,2pt) node[below] {\small $\x$};
+    \foreach \y in {1,2,3,4}
+      \draw[shift={(0,\y)}, color=black] (2pt,0pt) -- (-2pt,0pt) node[left] {\small $\y$};
+    \draw [thick, ->] (-0.63,0) -- (1.47,0) node [right] {$t$};
+    \draw [thick, ->] (0,-0.6) -- (0,4.8) node [right] {$y$};
+    % solution curve: uncomment to check
+    % \draw[thick, domain=0:1.29, samples=60] plot (\x, {-4.9*\x*\x + 4*\x + 3});
+    % \draw[thick, dashed, domain=-0.474:0, samples=30] plot (\x, {-4.9*\x*\x + 4*\x + 3});
+  \end{tikzpicture}
+  \end{center}
+\end{enumerate}
+
+\end{enumerate}
+\end{document}

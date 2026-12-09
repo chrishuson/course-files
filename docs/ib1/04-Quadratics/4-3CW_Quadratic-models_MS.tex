@@ -1,0 +1,134 @@
+\documentclass[12pt, twoside]{article}
+\input{../preamble}
+
+\fancyhead[LE]{\thepage}
+\fancyhead[RO]{Markscheme}
+\fancyhead[LO]{La Scuola d'Italia / Dr.\ Huson / IB Math 11 \\* 9 December 2026}
+
+\begin{document}
+\subsubsection*{4.3 Classwork: Quadratic Models --- Markscheme}
+
+\emph{Total: 28 marks. GDC allowed. Non-exact answers: A1 for 3 s.f., the
+exact value, or the calculator display written with an ellipsis; a value
+cut short with no ellipsis earns A0.}
+
+\begin{enumerate}[itemsep=0.3cm]
+
+%--- Problem 1 [16 marks] ---
+\item[1.] [Maximum mark: 16]
+
+\textbf{(a)} $c = 35$ \hfill \textbf{A1}
+
+The height of the roof: the ball is $35$ metres above the ground when it is
+thrown, at $t = 0$. \hfill \textbf{R1}
+
+\textbf{(b)} $h = -\dfrac{30}{2(-5)} = 3$ \hfill \textbf{M1A1}
+
+$k = -5(3)^{2} + 30(3) + 35 = 80$ \hfill \textbf{A1}
+
+$k$ is the maximum height of the ball, $80$ metres, reached $3$ seconds
+after it is thrown. \hfill \textbf{R1}
+
+\emph{Accept the GDC maximum $(3,\ 80)$ for M1A1A1. Common error:
+$h = -3$, $k = -100$ from $\frac{b}{2a}$: M0A0A0. ``The vertex'' alone
+earns R0.}
+
+\textbf{(c)} $-5(t - 7)(t + 1) = -5(t^{2} - 6t - 7)$ \hfill \textbf{M1}
+
+$= -5t^{2} + 30t + 35$ \hfill \textbf{A1AG}
+
+$p = 7$, \quad $q = -1$ \hfill \textbf{A1A1}
+
+\emph{The expansion must be seen. Common error: $p = -7$, $q = 1$, the
+signs read from the brackets: A0A0. $p = -1$, $q = 7$ (swapped) earns
+A1A0.}
+
+\textbf{(d)} $t = 7$ seconds \hfill \textbf{A1}
+
+\emph{FT from (c).}
+
+\textbf{(e)} $t = -1$ is $1$ second before the ball was thrown. It is the
+time at which a ball moving along the same curve would have left the
+ground. \hfill \textbf{R1}
+
+The model only describes the ball's flight, which starts at $t = 0$; before
+that the ball was in the thrower's hand, so negative times are not part of
+the model. \hfill \textbf{R1}
+
+\emph{Accept equivalent wording. ``Time cannot be negative'' with no
+reason earns R0 for the second R1.}
+
+\textbf{(f)} domain $0 \le t \le 7$ \hfill \textbf{A1}
+
+range $0 \le y \le 80$ \hfill \textbf{A1A1}
+
+\emph{Range: A1 for each end. $35 \le y \le 80$ earns A0A1: the ball
+falls past the roof to the ground. FT from (b) and (c).}
+
+\newpage
+
+%--- Problem 2 [12 marks] ---
+\item[2.] [Maximum mark: 12]
+
+\textbf{(a)} $3$ metres \hfill \textbf{A1}
+
+\textbf{(b)} $(0.408,\ 3.82)$ \quad $(0.408163\ldots,\ 3.81632\ldots)$
+\hfill \textbf{A1A1}
+
+$h$ is the time, $0.408$ seconds after leaving the board, at which the
+diver is highest; $k$ is the maximum height, $3.82$ metres above the water.
+\hfill \textbf{R1}
+
+\emph{GDC: Graphs, f1(x) $= -4.9x^{2} + 4x + 3$; Menu, Analyze Graph,
+Maximum. Accept the exact $h = \frac{20}{49}$ and $k = \frac{187}{49}$.
+The R1 needs both meanings.}
+
+\textbf{(c)} $t = 1.29$ \quad $(1.29068\ldots)$ \quad and \quad
+$t = -0.474$ \quad $(-0.474357\ldots)$ \hfill \textbf{A1A1}
+
+The diver enters the water at $t = 1.29$ seconds. \hfill \textbf{A1}
+
+\emph{GDC: Analyze Graph, Zero, or Polynomial Tools, Find Roots.}
+
+\textbf{(d)} $t = -0.474$ is $0.474$ seconds before the diver left the
+board, when a body moving along the same curve would have been at water
+level. \hfill \textbf{R1}
+
+The model starts at $t = 0$, when the diver leaves the board, so negative
+times are not part of it. \hfill \textbf{R1}
+
+\emph{Accept equivalent wording, as in 1(e).}
+
+\textbf{(e)}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[axis lines=middle, xlabel={$t$}, ylabel={$y$},
+  xmin=-0.7, xmax=1.65, ymin=-0.5, ymax=4.6,
+  xtick={0.4,0.8,1.2}, ytick={1,2,3,4},
+  width=9cm, height=6.5cm, samples=80, clip=false]
+  \addplot[thick, domain=0:1.2907] {-4.9*x^2 + 4*x + 3};
+  \addplot[thick, dashed, domain=-0.4744:0] {-4.9*x^2 + 4*x + 3};
+  \node[circle, fill, inner sep=1.5pt] at (axis cs:0,3) {};
+  \node[anchor=north west] at (axis cs:0.02,2.95) {$(0,\ 3)$};
+  \node[circle, fill, inner sep=1.5pt] at (axis cs:0.408,3.816) {};
+  \node[anchor=south west] at (axis cs:0.42,3.85) {$(0.408,\ 3.82)$};
+  \node[circle, fill, inner sep=1.5pt] at (axis cs:1.2907,0) {};
+  \node[anchor=south west] at (axis cs:1.3,0.3) {$(1.29,\ 0)$};
+  \node[circle, fill, inner sep=1.5pt] at (axis cs:-0.4744,0) {};
+  \node[anchor=south east] at (axis cs:-0.49,0.1) {$(-0.474,\ 0)$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+Concave-down parabola through the four labelled points \hfill \textbf{A1}
+
+$y$-intercept, vertex and both $t$-intercepts labelled with coordinates
+\hfill \textbf{A1}
+
+Solid for $0 \le t \le 1.29$, dashed for $-0.474 \le t < 0$ \hfill \textbf{A1}
+
+\emph{FT from (b) and (c).}
+
+\end{enumerate}
+\end{document}

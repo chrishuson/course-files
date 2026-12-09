@@ -1,0 +1,256 @@
+[
+  {
+    "problem_number": 1,
+    "topic_codes": [
+      "3.2",
+      "3.6"
+    ],
+    "total_marks": 7,
+    "answer_box_top_frac": 0.537,
+    "source": "Original (authored 2026-12-08, no calculator). Triangle ABC with AB = 3 cm, AC = 6 cm, cos BAC = 1/3. Version a.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Find the exact value of sin BAC, given cos BAC = 1/3.",
+        "expected": {
+          "answer": "sin BAC = 2 sqrt(2)/3"
+        },
+        "tolerance": "Accept sqrt(8)/3 or 2 sqrt(2)/3. A decimal value earns the final A0 (exact value required).",
+        "notes": "M1 for using sin^2 + cos^2 = 1 with cos = 1/3 (or a right triangle with adjacent 1 and hypotenuse 3). A1 for sin^2 BAC = 8/9 (or the opposite side found). A1 for 2 sqrt(2)/3. No reason is needed for the positive root (angle of a triangle). Wrong method: sin A = 1 - 1/3 = 2/3 earns M0A0A0. A bare correct answer with no working earns A1 only for the final value (M0A0A1)."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Find the exact area of triangle ABC.",
+        "expected": {
+          "answer": "6 sqrt(2) cm^2"
+        },
+        "tolerance": "Accept 3 sqrt(8), 6 sqrt(2) or sqrt(72). A decimal (8.49) earns A0: exact area required.",
+        "notes": "M1 for (1/2)(3)(6) sin BAC with the candidate's sine. A1 for 6 sqrt(2). Wrong method: cos A in the area formula gives 3, M0A0.",
+        "follow_through": "FT from the candidate's sin BAC in (a): M1A1 FT for a correct exact area from their value."
+      },
+      {
+        "label": "c",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Find the exact length of BC (cosine rule).",
+        "expected": {
+          "answer": "BC = sqrt(33) cm"
+        },
+        "tolerance": "Accept BC^2 = 33 followed by sqrt(33). A decimal earns A0.",
+        "notes": "M1 for a correct cosine-rule substitution BC^2 = 3^2 + 6^2 - 2(3)(6)(1/3). A1 for sqrt(33). Wrong methods: +2ab cos C gives sqrt(57), M0A0; sin BAC in place of cos BAC gives sqrt(45 - 24 sqrt(2)), M0A0."
+      }
+    ]
+  },
+  {
+    "problem_number": 2,
+    "topic_codes": [
+      "3.6",
+      "3.8"
+    ],
+    "total_marks": 10,
+    "answer_box_top_frac": 0.286,
+    "source": "Original (authored 2026-12-08, no calculator). Show-that-then-hence quadratic in a trig ratio, degree interval; double-angle equation on [0, pi]. Version a.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Show that the equation 2 sin^2 x + 3 cos x = 3 can be written as 2 cos^2 x - 3 cos x + 1 = 0.",
+        "expected": {
+          "answer": "2 cos^2 x - 3 cos x + 1 = 0"
+        },
+        "tolerance": "Show that (answer given). The response need not restate the AG line.",
+        "notes": "M1 for replacing sin^2 x with 1 - cos^2 x. A1 for a correct expanded equation with all terms on one side, e.g. 2 - 2 cos^2 x + 3 cos x - 3 = 0, leading to the given form. Working backwards from the given equation to the original is also valid if every step is correct. Checking a single value of x proves nothing: M0A0."
+      },
+      {
+        "label": "b",
+        "marks": 5,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "description": "Hence solve 2 sin^2 x + 3 cos x = 3 for 0 <= x <= 360 degrees.",
+        "expected": {
+          "answer": "x = 0, 60, 300, 360 degrees"
+        },
+        "tolerance": "Degree symbols optional. All marks are available if (a) was not shown (the candidate may use the given quadratic).",
+        "notes": "(M1) for solving the quadratic (factorising (2cos x - 1)(cos x - 1) = 0 or the formula). A1 for both cos x = 1/2 and cos x = 1. A1 for x = 60. A1 for x = 300. A1 for both x = 0 and x = 360 (both end points needed for this mark). Deduct the last A1 if any extra value is given. Answers in radians (pi/3, 5pi/3, 0, 2pi): A0 once, then FT. Wrong method: giving only 60 from the calculator (missing the quadrant IV value and the end points)."
+      },
+      {
+        "label": "c",
+        "marks": 3,
+        "mark_codes": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "description": "Solve sqrt(2) cos 2x = 1 for 0 <= x <= pi, exact multiples of pi.",
+        "expected": {
+          "answer": "x = pi/8, 7pi/8"
+        },
+        "tolerance": "Exact answers required; decimals (radians) earn the final A0.",
+        "notes": "(A1) for cos 2x = 1/sqrt(2) with reference angle pi/4 (2x = pi/4 seen). (M1) for a second value of 2x in quadrant IV, 2x = 7pi/4, from extending the interval to 0 <= 2x <= 2pi. A1 for both x = pi/8 and x = 7pi/8 and no others. Wrong methods: not halving (pi/4, 7pi/4): (A1)(M1)A0; only pi/8: (A1)(M0)A0; sine pattern 2x = pi - pi/4 giving 3pi/8: (A1)(M0)A0."
+      }
+    ]
+  },
+  {
+    "problem_number": 3,
+    "topic_codes": [
+      "3.2",
+      "3.3"
+    ],
+    "total_marks": 8,
+    "answer_box_top_frac": 0.473,
+    "source": "Original (authored 2026-12-08, calculator). Ship: 18 km on 040 from P to A, then 11 km on 115 to B. Version a.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Show that angle PAB = 105 degrees.",
+        "expected": {
+          "answer": "PAB = 105 degrees"
+        },
+        "tolerance": "Show that (answer given).",
+        "notes": "M1 for a valid angle method at A: the back bearing 040 + 180 = 220 (bearing of P from A), or co-interior angles with the north lines (180 - 40 at A between north and AP). A1 for 220 - 115 = 105, or 360 - 140 - 115 = 105, reaching the given value. Stating 105 with no method: M0A0."
+      },
+      {
+        "label": "b",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Find the distance PB.",
+        "expected": {
+          "answer": "PB = 23.4 km (23.3985...)"
+        },
+        "tolerance": "Final-answer precision (markscheme-spec section 21): the A1 needs the value correct to 3 s.f., exact, or the calculator display with an ellipsis; a value cut short without an ellipsis earns A0. Accept 23.4 or 23.3985....",
+        "notes": "M1 for using the cosine rule with the angle 105. A1 for a correct substitution PB^2 = 18^2 + 11^2 - 2(18)(11) cos 105 (PB^2 = 547.492... implies it). A1 for 23.4. Wrong methods: radian mode gives 23.2, M1A1A0; cos 75 gives 18.5, M1A0A0."
+      },
+      {
+        "label": "c",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Find the bearing of B from P.",
+        "expected": {
+          "answer": "067 degrees (angle APB = 27.0)"
+        },
+        "tolerance": "Accept any value consistent with the candidate's own correctly-rounded intermediate - including 27.0067... and 27.0. Award full marks when the method is correct and the value follows from the candidate's earlier rounding; note precision separately (premature_rounding) rather than withholding the accuracy mark. Accept 067, 067.0 or 67 degrees.",
+        "notes": "M1 for the sine rule (or cosine rule) to find angle APB using the candidate's PB. A1 for APB = 27.0 degrees. A1 for the bearing 040 + APB = 067. Wrong methods: 040 - 27 = 013, or 027 alone: M1A1A0.",
+        "follow_through": "FT from the candidate's PB in (b)."
+      }
+    ]
+  },
+  {
+    "problem_number": 4,
+    "topic_codes": [
+      "3.7",
+      "3.8"
+    ],
+    "total_marks": 11,
+    "answer_box_top_frac": 0.44,
+    "source": "Original (authored 2026-12-08, calculator). Greenhouse T(t) = a sin(b(t - c)) + d, max 24 C at 15:00, min 8 C at 03:00, 0 < c < 12. Version a.",
+    "parts": [
+      {
+        "label": "a",
+        "marks": 2,
+        "mark_codes": [
+          "A1",
+          "A1"
+        ],
+        "description": "Find the value of a and the value of d.",
+        "expected": {
+          "answer": "a = 8, d = 16"
+        },
+        "notes": "A1 for a = (24 - 8)/2 = 8. A1 for d = (24 + 8)/2 = 16. A bare correct value earns its A1. Wrong method: a = 16 (max minus min): A0."
+      },
+      {
+        "label": "b",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Show that b = pi/12.",
+        "expected": {
+          "answer": "period 24 hours, b = 2pi/24 = pi/12"
+        },
+        "tolerance": "Show that (answer given).",
+        "notes": "M1 for the period = 24 hours from twice the time from minimum to maximum, 2(15 - 3) (or 'the pattern repeats daily'). A1 for b = 2pi/24 (or 24 = 2pi/b), reaching pi/12. Wrong method: period = 12 (min to max is half a period) gives pi/6: M0A0. Writing b = pi/12 with no link to a period of 24: M0A0."
+      },
+      {
+        "label": "c",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Find the value of c, 0 < c < 12.",
+        "expected": {
+          "answer": "c = 9"
+        },
+        "notes": "M1 for a valid method: (pi/12)(15 - c) = pi/2 (sine is at its maximum at a quarter period), or the midline crossing going up is a quarter period (6 h) before the maximum (15 - 6), or substituting T(15) = 24 and solving. A1 for c = 9. A bare c = 9 earns M0A1. Wrong methods: c = 15 (as for a cosine model) or c = 3 both give T(15) = 16, not 24: M0A0."
+      },
+      {
+        "label": "d",
+        "marks": 2,
+        "mark_codes": [
+          "M1",
+          "A1"
+        ],
+        "description": "Find the temperature at 10:00.",
+        "expected": {
+          "answer": "T(10) = 18.1 C (18.0705...)"
+        },
+        "tolerance": "Final-answer precision (markscheme-spec section 21): the A1 needs the value correct to 3 s.f., exact, or the calculator display with an ellipsis; a value cut short without an ellipsis earns A0. Accept 18.1 or 18.0705....",
+        "notes": "M1 for substituting t = 10 into the candidate's model. A1 for 18.1. Wrong method: degree mode gives 16.0, M1A0.",
+        "follow_through": "FT from the candidate's a, c and d (b = pi/12 is given)."
+      },
+      {
+        "label": "e",
+        "marks": 3,
+        "mark_codes": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "description": "Length of time each day for which T > 21 C.",
+        "expected": {
+          "answer": "6.84 hours (6.8423...; t = 11.5788... to 18.4211...)"
+        },
+        "tolerance": "Final-answer precision (markscheme-spec section 21): the A1 needs the value correct to 3 s.f., exact, or the calculator display with an ellipsis; a value cut short without an ellipsis earns A0. Accept any value consistent with the candidate's own correctly-rounded intermediate - including 6.8423... and 6.84. Award full marks when the method is correct and the value follows from the candidate's earlier rounding; note precision separately (premature_rounding) rather than withholding the accuracy mark. Accept the answer in hours and minutes if equivalent.",
+        "notes": "M1 for setting the model equal to 21 (equation, graph with intersect, or inequality). A1 for both times t = 11.5788... and 18.4211... (to 3 s.f. or better). A1 for the difference 6.84. Wrong methods: one time only: (M1)(A0)A0; the time below 21 C (17.2 hours): M1A1A0.",
+        "follow_through": "FT from the candidate's model from (a)-(c)."
+      }
+    ]
+  }
+]
