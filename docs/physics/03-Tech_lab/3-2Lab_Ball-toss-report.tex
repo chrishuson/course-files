@@ -1,0 +1,196 @@
+% context: 9th-grade physics, second ball-toss sheet; two 45-minute classes (10 and
+%        11 December 2026). Students clean the raw .gambl files their stations saved
+%        on 4 December, fit the flight in Graphical Analysis, and draft a lab report
+% topic: deleting bad runs (Plot Manager), selecting the flight, quadratic fit of
+%        position (a = 2A) and linear fit of velocity (slope = a); first formal lab report
+% structure: four pages. Pages 1-2 are brief tool instructions (two annotated
+%        screenshots); pages 3-4 are the paper draft of the report, section for section
+%        the same as the Google Docs template 3-2Lab_Report-template in
+%        Resources/Physics/3-Tech_lab, which students type up as the second step.
+%        Numerical data are not copied into the report, only the fit coefficients
+% graphics: ../graphics/ga-plot-manager.png (graphicalanalysis.app 6.3, December 2026,
+%        a five-run file with the flight selected) and ../graphics/ga-quadratic-fit.png
+%        (the 3-1Lab screenshot)
+% data: each student keeps and fits one good run of their own; the teacher gives each student
+%        a range of runs, since group files hold every partner's tosses
+\documentclass[12pt, twoside]{article}
+\input{../preamble}
+\usepackage{float}
+
+\title{Physics}
+\author{Chris Huson}
+\date{December 2026}
+
+\fancyhead[LE]{\thepage}
+\fancyhead[RO]{\thepage \\ Nickname: \hspace{2.25cm} \,\\ \,}
+\fancyhead[LO]{La Scuola d'Italia / Huson / Physics \\* 10 December 2026}
+
+\newcommand{\answerbox}[1]{\par\noindent\framebox[\linewidth]{\rule{0pt}{#1}}\par}
+\newcommand{\marker}[2]{\node at (#1) {#2};}
+
+\begin{document}
+
+\subsubsection*{3.2 Lab: Ball Toss Analysis and Report}
+
+Over two classes you will (A) clean up the data file your station saved, (B) fit
+algebraic models to your best tosses, and (C) draft a lab report on paper, then type it
+into your own copy of the Google Docs report template.
+
+\textbf{Part A. Clean up your file}
+
+\begin{center}
+\begin{tikzpicture}
+  \node[anchor=south west, inner sep=0] (img)
+    {\includegraphics[width=0.95\textwidth]{../graphics/ga-plot-manager.png}};
+  \draw[gray] (img.south west) rectangle (img.north east);
+  \begin{scope}[x={(img.south east)}, y={(img.north west)},
+      every node/.style={circle, fill=black, text=white, inner sep=1.2pt,
+      font=\scriptsize\bfseries}]
+    \marker{0.020,0.280}{1}
+    \marker{0.292,0.703}{2}
+    \marker{0.187,0.305}{3}
+    \marker{0.247,0.305}{4}
+    \marker{0.470,0.880}{5}
+    \marker{0.470,0.148}{6}
+    \marker{0.115,0.043}{7}
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}[label=\textbf{A\arabic*.}, itemsep=0.1cm, leftmargin=1cm]
+  \item In Chrome, go to \texttt{graphicalanalysis.app}, click \textbf{Choose File}, and
+    open your file from your folder in \emph{Students}.
+  \item \textbf{Save a copy first} as \texttt{3-2Lab\_}\emph{nickname}\texttt{.gambl}
+    in your folder. Work on the copy. Your raw file stays as it was.
+  \item Click the \textbf{Position} axis label \textbf{(1)}. The Plot Manager lists every
+    run (\emph{Data Set}) in the file. Your station kept adding runs, so the file also
+    holds your partners' tosses. Your teacher will tell you which runs are yours.
+  \item Click \textbf{Expand All Data Sets} \textbf{(2)} and switch on Position for one
+    run at a time. The eye \textbf{(3)} hides or shows a run.
+  \item A good run shows one smooth hill, with no spikes inside it. Spikes before or
+    after the hill do not matter. Delete the runs you will not use with the trash can
+    \textbf{(4)}, then \textbf{Delete}. This cannot be undone. Keep only your best run.
+  \item Autoscale makes the spikes fill the graph. Click the end numbers of each axis
+    and type the limits: Position 0 to 2 m, Velocity $-6$ to 6 m/s.
+  \item Save the file.
+\end{enumerate}
+
+\newpage
+
+\textbf{Part B. Fit the flight}
+
+\begin{enumerate}[label=\textbf{B\arabic*.}, itemsep=0.1cm, leftmargin=1cm]
+  \item Show \textbf{one run only}. Graphical Analysis fits every run that is showing.
+  \item Drag across the Position graph from release to catch \textbf{(5)}. Drag the
+    time handles \textbf{(6)} until only the hill is shaded: start just after the ball
+    leaves the hands and stop just before the catch.
+  \item Graph Tools \textbf{(7)} $\rightarrow$ \textbf{Apply Curve Fit} $\rightarrow$
+    \textbf{Quadratic} $\rightarrow$ \textbf{Apply}. Copy $A$, $B$ and $C$ into the
+    table on page 4. (Graphical Analysis calls them $a$, $b$, $c$.)
+  \item On the Velocity graph, select the same times and apply a \textbf{Linear} fit.
+    Record the slope $m$.
+  \item Save the file again.
+  \item For the report, take a screenshot of each graph with its fit.
+    Mac: \textbf{Cmd-Shift-4}, then drag. Windows: \textbf{Windows-Shift-S}.
+\end{enumerate}
+
+\begin{center}
+\begin{tikzpicture}
+  \node[anchor=south west, inner sep=0] (img)
+    {\includegraphics[width=0.9\textwidth]{../graphics/ga-quadratic-fit.png}};
+  \draw[gray] (img.south west) rectangle (img.north east);
+  \begin{scope}[x={(img.south east)}, y={(img.north west)},
+      every node/.style={circle, fill=black, text=white, inner sep=1.2pt,
+      font=\scriptsize\bfseries}]
+    \marker{0.250,0.700}{5}
+    \marker{0.015,0.125}{7}
+    \marker{0.090,0.879}{D}
+    \marker{0.548,0.395}{F}
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\vspace{-0.2cm}
+{\small \textbf{D}: click an end number to type a new axis limit. \quad
+\textbf{F}: the fit and its coefficients. $-8.578\text{e-}18$ means
+$-8.578 \times 10^{-18}$, which is zero. RMSE is the typical distance of the points
+from the curve: smaller is a better fit.}
+
+\newpage
+
+\textbf{Part C. Draft your report}
+
+Write short answers here. They are your first draft. Next you will type the full
+report into your own copy of the template \texttt{3-2Lab\_Report-template} (Resources $\rightarrow$
+Physics $\rightarrow$ 3-Tech\_lab). Open it, choose \textbf{File $\rightarrow$ Make a
+copy}, and save the copy in your own folder as \texttt{3-2Lab\_Report\_}\emph{nickname}.
+
+\textbf{1. Purpose.} What question does this experiment answer?
+\answerbox{1.6cm}
+
+\textbf{2. Background.} For motion with constant acceleration (Giancoli, 2014):
+\[
+  v = v_0 + at \qquad\qquad y = y_0 + v_0 t + \tfrac{1}{2}at^2
+\]
+Graphical Analysis fits $y = At^2 + Bt + C$. Matching the two equations,
+$A = $ \rule{2cm}{0.4pt}, so $a = $ \rule{2cm}{0.4pt}.
+The slope of the velocity graph equals \rule{3cm}{0.4pt}.
+
+\textbf{3. Equipment and procedure.} List the equipment, then describe how you collected
+the data so that another class could repeat it.
+\answerbox{3.2cm}
+
+\textbf{4. Data.} Sketch your best run. Shade the part you fitted. Label the axes with
+units.
+
+\begin{center}
+\begin{tikzpicture}[x=1.2cm, y=1.0cm]
+  \draw[->, thick] (0,0) -- (5.3,0) node[below left]{\small $t$ (s)};
+  \draw[->, thick] (0,0) -- (0,2.4) node[left]{\small $y$ (m)};
+  \node[above] at (2.6,2.4) {\small Position};
+  \foreach \t in {1,2,3,4,5} \draw (\t,0.06) -- (\t,-0.06) node[below]{\scriptsize \t};
+\end{tikzpicture}
+\hfill
+\begin{tikzpicture}[x=1.2cm, y=0.5cm]
+  \draw[->, thick] (0,0) -- (5.3,0) node[above left]{\small $t$ (s)};
+  \draw[->, thick] (0,-3.3) -- (0,3.3) node[left]{\small $v$ (m/s)};
+  \node[above] at (2.6,3.3) {\small Velocity};
+  \foreach \t in {1,2,3,4,5} \draw (\t,0.15) -- (\t,-0.15) node[below]{\scriptsize \t};
+\end{tikzpicture}
+\end{center}
+
+\newpage
+
+\textbf{5. Results.} Give each value to three significant figures, with units in the
+column headings.
+
+{\renewcommand{\arraystretch}{2.0}
+\begin{center}
+\small
+\begin{tabular}{|c|c|c|c|c|c|c|}
+  \hline
+  Run & From--to (s) & $A$ (m/s$^2$) & $B$ (m/s) & $C$ (m) & $a = 2A$ (m/s$^2$)
+    & $v$ slope (m/s$^2$) \\ \hline
+  \hspace{0.6cm} & \hspace{1.6cm} & \hspace{1.5cm} & \hspace{1.5cm} & \hspace{1.2cm}
+    & & \\ \hline
+\end{tabular}
+\end{center}}
+
+\textbf{6. Analysis.}
+\begin{enumerate}[label=(\alph*), itemsep=0.1cm]
+  \item The accepted value is $a = -9.80$ m/s$^2$. Find the percent difference of your
+    value of $2A$: $\dfrac{|\text{yours} - \text{accepted}|}{9.80} \times 100\%$.
+    \answerbox{1.8cm}
+  \item Do $2A$ and the velocity slope agree? Should they?
+    \answerbox{1.8cm}
+  \item What does your data show for the acceleration at the top of the flight? Why
+    is it not zero?
+    \answerbox{1.8cm}
+  \item Name two things that could make your value differ from $-9.80$ m/s$^2$.
+    \answerbox{1.8cm}
+\end{enumerate}
+
+\textbf{7. Conclusion.} Answer your Purpose question with your result and its units.
+\answerbox{2.4cm}
+
+\end{document}
